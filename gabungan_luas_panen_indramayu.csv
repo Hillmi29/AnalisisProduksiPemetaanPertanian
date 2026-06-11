@@ -1,0 +1,6449 @@
+Kecamatan,Tahun,Jenis Tanaman,Luas Panen
+Haurgeulis,2018,Bawang Daun,0.0
+Gantar,2018,Bawang Daun,0.0
+Kroya,2018,Bawang Daun,0.0
+Gabuswetan,2018,Bawang Daun,0.0
+Cikedung,2018,Bawang Daun,0.0
+Terisi,2018,Bawang Daun,0.0
+Lelea,2018,Bawang Daun,0.0
+Bangodua,2018,Bawang Daun,0.0
+Tukdana,2018,Bawang Daun,0.0
+Widasari,2018,Bawang Daun,0.0
+Kertasemaya,2018,Bawang Daun,0.0
+Sukagumiwang,2018,Bawang Daun,0.0
+Krangkeng,2018,Bawang Daun,0.0
+Karangampel,2018,Bawang Daun,0.0
+Kedokan Bunder,2018,Bawang Daun,0.0
+Juntinyuat,2018,Bawang Daun,0.0
+Sliyeg,2018,Bawang Daun,0.0
+Jatibarang,2018,Bawang Daun,0.0
+Balongan,2018,Bawang Daun,0.0
+Indramayu,2018,Bawang Daun,0.0
+Sindang,2018,Bawang Daun,0.0
+Cantigi,2018,Bawang Daun,0.0
+Pasekan,2018,Bawang Daun,0.0
+Lohbener,2018,Bawang Daun,0.0
+Arahan,2018,Bawang Daun,0.0
+Losarang,2018,Bawang Daun,0.0
+Kandanghaur,2018,Bawang Daun,0.0
+Bongas,2018,Bawang Daun,0.0
+Anjatan,2018,Bawang Daun,0.0
+Sukra,2018,Bawang Daun,0.0
+Patrol,2018,Bawang Daun,0.0
+Haurgeulis,2018,Bawang Merah,0.0
+Gantar,2018,Bawang Merah,0.0
+Kroya,2018,Bawang Merah,0.0
+Gabuswetan,2018,Bawang Merah,2600.0
+Cikedung,2018,Bawang Merah,0.0
+Terisi,2018,Bawang Merah,0.0
+Lelea,2018,Bawang Merah,0.0
+Bangodua,2018,Bawang Merah,600.0
+Tukdana,2018,Bawang Merah,0.0
+Widasari,2018,Bawang Merah,500.0
+Kertasemaya,2018,Bawang Merah,0.0
+Sukagumiwang,2018,Bawang Merah,0.0
+Krangkeng,2018,Bawang Merah,1100.0
+Karangampel,2018,Bawang Merah,1800.0
+Kedokan Bunder,2018,Bawang Merah,200.0
+Juntinyuat,2018,Bawang Merah,400.0
+Sliyeg,2018,Bawang Merah,1100.0
+Jatibarang,2018,Bawang Merah,100.0
+Balongan,2018,Bawang Merah,200.0
+Indramayu,2018,Bawang Merah,1100.0
+Sindang,2018,Bawang Merah,0.0
+Cantigi,2018,Bawang Merah,0.0
+Pasekan,2018,Bawang Merah,0.0
+Lohbener,2018,Bawang Merah,0.0
+Arahan,2018,Bawang Merah,0.0
+Losarang,2018,Bawang Merah,6100.0
+Kandanghaur,2018,Bawang Merah,0.0
+Bongas,2018,Bawang Merah,3800.0
+Anjatan,2018,Bawang Merah,6100.0
+Sukra,2018,Bawang Merah,0.0
+Patrol,2018,Bawang Merah,10700.0
+Haurgeulis,2018,Bawang Putih,0.0
+Gantar,2018,Bawang Putih,0.0
+Kroya,2018,Bawang Putih,0.0
+Gabuswetan,2018,Bawang Putih,0.0
+Cikedung,2018,Bawang Putih,0.0
+Terisi,2018,Bawang Putih,0.0
+Lelea,2018,Bawang Putih,0.0
+Bangodua,2018,Bawang Putih,0.0
+Tukdana,2018,Bawang Putih,0.0
+Widasari,2018,Bawang Putih,0.0
+Kertasemaya,2018,Bawang Putih,0.0
+Sukagumiwang,2018,Bawang Putih,0.0
+Krangkeng,2018,Bawang Putih,0.0
+Karangampel,2018,Bawang Putih,0.0
+Kedokan Bunder,2018,Bawang Putih,0.0
+Juntinyuat,2018,Bawang Putih,0.0
+Sliyeg,2018,Bawang Putih,0.0
+Jatibarang,2018,Bawang Putih,0.0
+Balongan,2018,Bawang Putih,0.0
+Indramayu,2018,Bawang Putih,0.0
+Sindang,2018,Bawang Putih,0.0
+Cantigi,2018,Bawang Putih,0.0
+Pasekan,2018,Bawang Putih,0.0
+Lohbener,2018,Bawang Putih,0.0
+Arahan,2018,Bawang Putih,0.0
+Losarang,2018,Bawang Putih,0.0
+Kandanghaur,2018,Bawang Putih,0.0
+Bongas,2018,Bawang Putih,0.0
+Anjatan,2018,Bawang Putih,0.0
+Sukra,2018,Bawang Putih,0.0
+Patrol,2018,Bawang Putih,0.0
+Haurgeulis,2018,Bayam,0.0
+Gantar,2018,Bayam,0.0
+Kroya,2018,Bayam,0.0
+Gabuswetan,2018,Bayam,0.0
+Cikedung,2018,Bayam,0.0
+Terisi,2018,Bayam,0.0
+Lelea,2018,Bayam,0.0
+Bangodua,2018,Bayam,0.0
+Tukdana,2018,Bayam,0.0
+Widasari,2018,Bayam,0.0
+Kertasemaya,2018,Bayam,0.0
+Sukagumiwang,2018,Bayam,0.0
+Krangkeng,2018,Bayam,0.0
+Karangampel,2018,Bayam,0.0
+Kedokan Bunder,2018,Bayam,0.0
+Juntinyuat,2018,Bayam,0.0
+Sliyeg,2018,Bayam,0.0
+Jatibarang,2018,Bayam,0.0
+Balongan,2018,Bayam,0.0
+Indramayu,2018,Bayam,0.0
+Sindang,2018,Bayam,0.0
+Cantigi,2018,Bayam,0.0
+Pasekan,2018,Bayam,0.0
+Lohbener,2018,Bayam,0.0
+Arahan,2018,Bayam,0.0
+Losarang,2018,Bayam,0.0
+Kandanghaur,2018,Bayam,0.0
+Bongas,2018,Bayam,0.0
+Anjatan,2018,Bayam,0.0
+Sukra,2018,Bayam,0.0
+Patrol,2018,Bayam,0.0
+Haurgeulis,2018,Blewah,0.0
+Gantar,2018,Blewah,0.0
+Kroya,2018,Blewah,0.0
+Gabuswetan,2018,Blewah,0.0
+Cikedung,2018,Blewah,0.0
+Terisi,2018,Blewah,0.0
+Lelea,2018,Blewah,0.0
+Bangodua,2018,Blewah,0.0
+Tukdana,2018,Blewah,200.0
+Widasari,2018,Blewah,0.0
+Kertasemaya,2018,Blewah,0.0
+Sukagumiwang,2018,Blewah,0.0
+Krangkeng,2018,Blewah,800.0
+Karangampel,2018,Blewah,400.0
+Kedokan Bunder,2018,Blewah,0.0
+Juntinyuat,2018,Blewah,700.0
+Sliyeg,2018,Blewah,0.0
+Jatibarang,2018,Blewah,0.0
+Balongan,2018,Blewah,0.0
+Indramayu,2018,Blewah,1300.0
+Sindang,2018,Blewah,0.0
+Cantigi,2018,Blewah,0.0
+Pasekan,2018,Blewah,0.0
+Lohbener,2018,Blewah,0.0
+Arahan,2018,Blewah,0.0
+Losarang,2018,Blewah,0.0
+Kandanghaur,2018,Blewah,0.0
+Bongas,2018,Blewah,0.0
+Anjatan,2018,Blewah,0.0
+Sukra,2018,Blewah,0.0
+Patrol,2018,Blewah,0.0
+Haurgeulis,2018,Buncis,0.0
+Gantar,2018,Buncis,0.0
+Kroya,2018,Buncis,0.0
+Gabuswetan,2018,Buncis,0.0
+Cikedung,2018,Buncis,0.0
+Terisi,2018,Buncis,0.0
+Lelea,2018,Buncis,0.0
+Bangodua,2018,Buncis,0.0
+Tukdana,2018,Buncis,0.0
+Widasari,2018,Buncis,0.0
+Kertasemaya,2018,Buncis,0.0
+Sukagumiwang,2018,Buncis,0.0
+Krangkeng,2018,Buncis,0.0
+Karangampel,2018,Buncis,0.0
+Kedokan Bunder,2018,Buncis,0.0
+Juntinyuat,2018,Buncis,0.0
+Sliyeg,2018,Buncis,0.0
+Jatibarang,2018,Buncis,0.0
+Balongan,2018,Buncis,0.0
+Indramayu,2018,Buncis,0.0
+Sindang,2018,Buncis,0.0
+Cantigi,2018,Buncis,0.0
+Pasekan,2018,Buncis,0.0
+Lohbener,2018,Buncis,0.0
+Arahan,2018,Buncis,0.0
+Losarang,2018,Buncis,0.0
+Kandanghaur,2018,Buncis,0.0
+Bongas,2018,Buncis,0.0
+Anjatan,2018,Buncis,0.0
+Sukra,2018,Buncis,0.0
+Patrol,2018,Buncis,0.0
+Haurgeulis,2018,Cabai Besar,0.0
+Gantar,2018,Cabai Besar,8200.0
+Kroya,2018,Cabai Besar,12500.0
+Gabuswetan,2018,Cabai Besar,2700.0
+Cikedung,2018,Cabai Besar,300.0
+Terisi,2018,Cabai Besar,4000.0
+Lelea,2018,Cabai Besar,500.0
+Bangodua,2018,Cabai Besar,300.0
+Tukdana,2018,Cabai Besar,0.0
+Widasari,2018,Cabai Besar,600.0
+Kertasemaya,2018,Cabai Besar,0.0
+Sukagumiwang,2018,Cabai Besar,1100.0
+Krangkeng,2018,Cabai Besar,200.0
+Karangampel,2018,Cabai Besar,0.0
+Kedokan Bunder,2018,Cabai Besar,0.0
+Juntinyuat,2018,Cabai Besar,0.0
+Sliyeg,2018,Cabai Besar,1200.0
+Jatibarang,2018,Cabai Besar,0.0
+Balongan,2018,Cabai Besar,500.0
+Indramayu,2018,Cabai Besar,700.0
+Sindang,2018,Cabai Besar,0.0
+Cantigi,2018,Cabai Besar,0.0
+Pasekan,2018,Cabai Besar,0.0
+Lohbener,2018,Cabai Besar,0.0
+Arahan,2018,Cabai Besar,0.0
+Losarang,2018,Cabai Besar,200.0
+Kandanghaur,2018,Cabai Besar,0.0
+Bongas,2018,Cabai Besar,500.0
+Anjatan,2018,Cabai Besar,5900.0
+Sukra,2018,Cabai Besar,0.0
+Patrol,2018,Cabai Besar,0.0
+Haurgeulis,2018,Cabai Rawit,0.0
+Gantar,2018,Cabai Rawit,100.0
+Kroya,2018,Cabai Rawit,0.0
+Gabuswetan,2018,Cabai Rawit,0.0
+Cikedung,2018,Cabai Rawit,0.0
+Terisi,2018,Cabai Rawit,1300.0
+Lelea,2018,Cabai Rawit,0.0
+Bangodua,2018,Cabai Rawit,0.0
+Tukdana,2018,Cabai Rawit,0.0
+Widasari,2018,Cabai Rawit,0.0
+Kertasemaya,2018,Cabai Rawit,0.0
+Sukagumiwang,2018,Cabai Rawit,100.0
+Krangkeng,2018,Cabai Rawit,0.0
+Karangampel,2018,Cabai Rawit,600.0
+Kedokan Bunder,2018,Cabai Rawit,0.0
+Juntinyuat,2018,Cabai Rawit,0.0
+Sliyeg,2018,Cabai Rawit,1500.0
+Jatibarang,2018,Cabai Rawit,900.0
+Balongan,2018,Cabai Rawit,0.0
+Indramayu,2018,Cabai Rawit,600.0
+Sindang,2018,Cabai Rawit,0.0
+Cantigi,2018,Cabai Rawit,0.0
+Pasekan,2018,Cabai Rawit,0.0
+Lohbener,2018,Cabai Rawit,0.0
+Arahan,2018,Cabai Rawit,0.0
+Losarang,2018,Cabai Rawit,0.0
+Kandanghaur,2018,Cabai Rawit,0.0
+Bongas,2018,Cabai Rawit,100.0
+Anjatan,2018,Cabai Rawit,6800.0
+Sukra,2018,Cabai Rawit,0.0
+Patrol,2018,Cabai Rawit,0.0
+Haurgeulis,2018,Jamur,0.0
+Gantar,2018,Jamur,0.0
+Kroya,2018,Jamur,0.0
+Gabuswetan,2018,Jamur,0.0
+Cikedung,2018,Jamur,0.0
+Terisi,2018,Jamur,0.0
+Lelea,2018,Jamur,0.0
+Bangodua,2018,Jamur,0.0
+Tukdana,2018,Jamur,0.0
+Widasari,2018,Jamur,0.0
+Kertasemaya,2018,Jamur,34.86
+Sukagumiwang,2018,Jamur,0.0
+Krangkeng,2018,Jamur,0.0
+Karangampel,2018,Jamur,0.0
+Kedokan Bunder,2018,Jamur,0.0
+Juntinyuat,2018,Jamur,0.0
+Sliyeg,2018,Jamur,0.0
+Jatibarang,2018,Jamur,0.0
+Balongan,2018,Jamur,0.0
+Indramayu,2018,Jamur,70000.0
+Sindang,2018,Jamur,0.0
+Cantigi,2018,Jamur,0.0
+Pasekan,2018,Jamur,0.0
+Lohbener,2018,Jamur,0.0
+Arahan,2018,Jamur,0.0
+Losarang,2018,Jamur,0.0
+Kandanghaur,2018,Jamur,0.0
+Bongas,2018,Jamur,0.0
+Anjatan,2018,Jamur,0.0
+Sukra,2018,Jamur,0.0
+Patrol,2018,Jamur,0.0
+Haurgeulis,2018,Kacang Merah,0.0
+Gantar,2018,Kacang Merah,0.0
+Kroya,2018,Kacang Merah,0.0
+Gabuswetan,2018,Kacang Merah,0.0
+Cikedung,2018,Kacang Merah,0.0
+Terisi,2018,Kacang Merah,0.0
+Lelea,2018,Kacang Merah,0.0
+Bangodua,2018,Kacang Merah,0.0
+Tukdana,2018,Kacang Merah,0.0
+Widasari,2018,Kacang Merah,0.0
+Kertasemaya,2018,Kacang Merah,0.0
+Sukagumiwang,2018,Kacang Merah,0.0
+Krangkeng,2018,Kacang Merah,0.0
+Karangampel,2018,Kacang Merah,0.0
+Kedokan Bunder,2018,Kacang Merah,0.0
+Juntinyuat,2018,Kacang Merah,0.0
+Sliyeg,2018,Kacang Merah,0.0
+Jatibarang,2018,Kacang Merah,0.0
+Balongan,2018,Kacang Merah,0.0
+Indramayu,2018,Kacang Merah,0.0
+Sindang,2018,Kacang Merah,0.0
+Cantigi,2018,Kacang Merah,0.0
+Pasekan,2018,Kacang Merah,0.0
+Lohbener,2018,Kacang Merah,0.0
+Arahan,2018,Kacang Merah,0.0
+Losarang,2018,Kacang Merah,0.0
+Kandanghaur,2018,Kacang Merah,0.0
+Bongas,2018,Kacang Merah,0.0
+Anjatan,2018,Kacang Merah,0.0
+Sukra,2018,Kacang Merah,0.0
+Patrol,2018,Kacang Merah,0.0
+Haurgeulis,2018,Kacang Panjang,300.0
+Gantar,2018,Kacang Panjang,500.0
+Kroya,2018,Kacang Panjang,300.0
+Gabuswetan,2018,Kacang Panjang,500.0
+Cikedung,2018,Kacang Panjang,1000.0
+Terisi,2018,Kacang Panjang,3300.0
+Lelea,2018,Kacang Panjang,500.0
+Bangodua,2018,Kacang Panjang,0.0
+Tukdana,2018,Kacang Panjang,0.0
+Widasari,2018,Kacang Panjang,0.0
+Kertasemaya,2018,Kacang Panjang,700.0
+Sukagumiwang,2018,Kacang Panjang,800.0
+Krangkeng,2018,Kacang Panjang,700.0
+Karangampel,2018,Kacang Panjang,2700.0
+Kedokan Bunder,2018,Kacang Panjang,2500.0
+Juntinyuat,2018,Kacang Panjang,2200.0
+Sliyeg,2018,Kacang Panjang,2500.0
+Jatibarang,2018,Kacang Panjang,1600.0
+Balongan,2018,Kacang Panjang,700.0
+Indramayu,2018,Kacang Panjang,700.0
+Sindang,2018,Kacang Panjang,0.0
+Cantigi,2018,Kacang Panjang,0.0
+Pasekan,2018,Kacang Panjang,0.0
+Lohbener,2018,Kacang Panjang,0.0
+Arahan,2018,Kacang Panjang,0.0
+Losarang,2018,Kacang Panjang,300.0
+Kandanghaur,2018,Kacang Panjang,0.0
+Bongas,2018,Kacang Panjang,800.0
+Anjatan,2018,Kacang Panjang,8200.0
+Sukra,2018,Kacang Panjang,0.0
+Patrol,2018,Kacang Panjang,0.0
+Haurgeulis,2018,Kangkung,300.0
+Gantar,2018,Kangkung,0.0
+Kroya,2018,Kangkung,0.0
+Gabuswetan,2018,Kangkung,200.0
+Cikedung,2018,Kangkung,0.0
+Terisi,2018,Kangkung,1100.0
+Lelea,2018,Kangkung,0.0
+Bangodua,2018,Kangkung,0.0
+Tukdana,2018,Kangkung,0.0
+Widasari,2018,Kangkung,0.0
+Kertasemaya,2018,Kangkung,0.0
+Sukagumiwang,2018,Kangkung,0.0
+Krangkeng,2018,Kangkung,0.0
+Karangampel,2018,Kangkung,800.0
+Kedokan Bunder,2018,Kangkung,1400.0
+Juntinyuat,2018,Kangkung,0.0
+Sliyeg,2018,Kangkung,500.0
+Jatibarang,2018,Kangkung,800.0
+Balongan,2018,Kangkung,0.0
+Indramayu,2018,Kangkung,800.0
+Sindang,2018,Kangkung,0.0
+Cantigi,2018,Kangkung,0.0
+Pasekan,2018,Kangkung,0.0
+Lohbener,2018,Kangkung,0.0
+Arahan,2018,Kangkung,0.0
+Losarang,2018,Kangkung,0.0
+Kandanghaur,2018,Kangkung,0.0
+Bongas,2018,Kangkung,0.0
+Anjatan,2018,Kangkung,800.0
+Sukra,2018,Kangkung,0.0
+Patrol,2018,Kangkung,0.0
+Haurgeulis,2018,Kembang Kol,0.0
+Gantar,2018,Kembang Kol,0.0
+Kroya,2018,Kembang Kol,0.0
+Gabuswetan,2018,Kembang Kol,0.0
+Cikedung,2018,Kembang Kol,0.0
+Terisi,2018,Kembang Kol,0.0
+Lelea,2018,Kembang Kol,0.0
+Bangodua,2018,Kembang Kol,0.0
+Tukdana,2018,Kembang Kol,0.0
+Widasari,2018,Kembang Kol,0.0
+Kertasemaya,2018,Kembang Kol,0.0
+Sukagumiwang,2018,Kembang Kol,0.0
+Krangkeng,2018,Kembang Kol,0.0
+Karangampel,2018,Kembang Kol,0.0
+Kedokan Bunder,2018,Kembang Kol,800.0
+Juntinyuat,2018,Kembang Kol,0.0
+Sliyeg,2018,Kembang Kol,0.0
+Jatibarang,2018,Kembang Kol,0.0
+Balongan,2018,Kembang Kol,0.0
+Indramayu,2018,Kembang Kol,0.0
+Sindang,2018,Kembang Kol,0.0
+Cantigi,2018,Kembang Kol,0.0
+Pasekan,2018,Kembang Kol,0.0
+Lohbener,2018,Kembang Kol,0.0
+Arahan,2018,Kembang Kol,0.0
+Losarang,2018,Kembang Kol,100.0
+Kandanghaur,2018,Kembang Kol,0.0
+Bongas,2018,Kembang Kol,0.0
+Anjatan,2018,Kembang Kol,0.0
+Sukra,2018,Kembang Kol,0.0
+Patrol,2018,Kembang Kol,0.0
+Haurgeulis,2018,Kentang,0.0
+Gantar,2018,Kentang,0.0
+Kroya,2018,Kentang,0.0
+Gabuswetan,2018,Kentang,0.0
+Cikedung,2018,Kentang,0.0
+Terisi,2018,Kentang,0.0
+Lelea,2018,Kentang,0.0
+Bangodua,2018,Kentang,0.0
+Tukdana,2018,Kentang,0.0
+Widasari,2018,Kentang,0.0
+Kertasemaya,2018,Kentang,0.0
+Sukagumiwang,2018,Kentang,0.0
+Krangkeng,2018,Kentang,0.0
+Karangampel,2018,Kentang,0.0
+Kedokan Bunder,2018,Kentang,0.0
+Juntinyuat,2018,Kentang,0.0
+Sliyeg,2018,Kentang,0.0
+Jatibarang,2018,Kentang,0.0
+Balongan,2018,Kentang,0.0
+Indramayu,2018,Kentang,0.0
+Sindang,2018,Kentang,0.0
+Cantigi,2018,Kentang,0.0
+Pasekan,2018,Kentang,0.0
+Lohbener,2018,Kentang,0.0
+Arahan,2018,Kentang,0.0
+Losarang,2018,Kentang,0.0
+Kandanghaur,2018,Kentang,0.0
+Bongas,2018,Kentang,0.0
+Anjatan,2018,Kentang,0.0
+Sukra,2018,Kentang,0.0
+Patrol,2018,Kentang,0.0
+Haurgeulis,2018,Ketimun,200.0
+Gantar,2018,Ketimun,800.0
+Kroya,2018,Ketimun,200.0
+Gabuswetan,2018,Ketimun,900.0
+Cikedung,2018,Ketimun,2000.0
+Terisi,2018,Ketimun,3100.0
+Lelea,2018,Ketimun,400.0
+Bangodua,2018,Ketimun,0.0
+Tukdana,2018,Ketimun,0.0
+Widasari,2018,Ketimun,0.0
+Kertasemaya,2018,Ketimun,600.0
+Sukagumiwang,2018,Ketimun,900.0
+Krangkeng,2018,Ketimun,300.0
+Karangampel,2018,Ketimun,1500.0
+Kedokan Bunder,2018,Ketimun,2200.0
+Juntinyuat,2018,Ketimun,600.0
+Sliyeg,2018,Ketimun,1500.0
+Jatibarang,2018,Ketimun,900.0
+Balongan,2018,Ketimun,400.0
+Indramayu,2018,Ketimun,500.0
+Sindang,2018,Ketimun,0.0
+Cantigi,2018,Ketimun,0.0
+Pasekan,2018,Ketimun,0.0
+Lohbener,2018,Ketimun,0.0
+Arahan,2018,Ketimun,0.0
+Losarang,2018,Ketimun,0.0
+Kandanghaur,2018,Ketimun,0.0
+Bongas,2018,Ketimun,900.0
+Anjatan,2018,Ketimun,10600.0
+Sukra,2018,Ketimun,0.0
+Patrol,2018,Ketimun,0.0
+Haurgeulis,2018,Kubis,0.0
+Gantar,2018,Kubis,0.0
+Kroya,2018,Kubis,0.0
+Gabuswetan,2018,Kubis,0.0
+Cikedung,2018,Kubis,0.0
+Terisi,2018,Kubis,0.0
+Lelea,2018,Kubis,0.0
+Bangodua,2018,Kubis,0.0
+Tukdana,2018,Kubis,0.0
+Widasari,2018,Kubis,0.0
+Kertasemaya,2018,Kubis,0.0
+Sukagumiwang,2018,Kubis,0.0
+Krangkeng,2018,Kubis,0.0
+Karangampel,2018,Kubis,0.0
+Kedokan Bunder,2018,Kubis,0.0
+Juntinyuat,2018,Kubis,0.0
+Sliyeg,2018,Kubis,0.0
+Jatibarang,2018,Kubis,0.0
+Balongan,2018,Kubis,0.0
+Indramayu,2018,Kubis,0.0
+Sindang,2018,Kubis,0.0
+Cantigi,2018,Kubis,0.0
+Pasekan,2018,Kubis,0.0
+Lohbener,2018,Kubis,0.0
+Arahan,2018,Kubis,0.0
+Losarang,2018,Kubis,0.0
+Kandanghaur,2018,Kubis,0.0
+Bongas,2018,Kubis,0.0
+Anjatan,2018,Kubis,0.0
+Sukra,2018,Kubis,0.0
+Patrol,2018,Kubis,0.0
+Haurgeulis,2018,Labu Siam,0.0
+Gantar,2018,Labu Siam,0.0
+Kroya,2018,Labu Siam,0.0
+Gabuswetan,2018,Labu Siam,0.0
+Cikedung,2018,Labu Siam,0.0
+Terisi,2018,Labu Siam,0.0
+Lelea,2018,Labu Siam,0.0
+Bangodua,2018,Labu Siam,0.0
+Tukdana,2018,Labu Siam,0.0
+Widasari,2018,Labu Siam,0.0
+Kertasemaya,2018,Labu Siam,0.0
+Sukagumiwang,2018,Labu Siam,0.0
+Krangkeng,2018,Labu Siam,0.0
+Karangampel,2018,Labu Siam,0.0
+Kedokan Bunder,2018,Labu Siam,0.0
+Juntinyuat,2018,Labu Siam,0.0
+Sliyeg,2018,Labu Siam,0.0
+Jatibarang,2018,Labu Siam,0.0
+Balongan,2018,Labu Siam,0.0
+Indramayu,2018,Labu Siam,0.0
+Sindang,2018,Labu Siam,0.0
+Cantigi,2018,Labu Siam,0.0
+Pasekan,2018,Labu Siam,0.0
+Lohbener,2018,Labu Siam,0.0
+Arahan,2018,Labu Siam,0.0
+Losarang,2018,Labu Siam,0.0
+Kandanghaur,2018,Labu Siam,0.0
+Bongas,2018,Labu Siam,0.0
+Anjatan,2018,Labu Siam,0.0
+Sukra,2018,Labu Siam,0.0
+Patrol,2018,Labu Siam,0.0
+Haurgeulis,2018,Lobak,0.0
+Gantar,2018,Lobak,0.0
+Kroya,2018,Lobak,0.0
+Gabuswetan,2018,Lobak,0.0
+Cikedung,2018,Lobak,0.0
+Terisi,2018,Lobak,0.0
+Lelea,2018,Lobak,0.0
+Bangodua,2018,Lobak,0.0
+Tukdana,2018,Lobak,0.0
+Widasari,2018,Lobak,0.0
+Kertasemaya,2018,Lobak,0.0
+Sukagumiwang,2018,Lobak,0.0
+Krangkeng,2018,Lobak,0.0
+Karangampel,2018,Lobak,0.0
+Kedokan Bunder,2018,Lobak,0.0
+Juntinyuat,2018,Lobak,0.0
+Sliyeg,2018,Lobak,0.0
+Jatibarang,2018,Lobak,0.0
+Balongan,2018,Lobak,0.0
+Indramayu,2018,Lobak,0.0
+Sindang,2018,Lobak,0.0
+Cantigi,2018,Lobak,0.0
+Pasekan,2018,Lobak,0.0
+Lohbener,2018,Lobak,0.0
+Arahan,2018,Lobak,0.0
+Losarang,2018,Lobak,0.0
+Kandanghaur,2018,Lobak,0.0
+Bongas,2018,Lobak,0.0
+Anjatan,2018,Lobak,0.0
+Sukra,2018,Lobak,0.0
+Patrol,2018,Lobak,0.0
+Haurgeulis,2018,Melon,0.0
+Gantar,2018,Melon,0.0
+Kroya,2018,Melon,0.0
+Gabuswetan,2018,Melon,0.0
+Cikedung,2018,Melon,0.0
+Terisi,2018,Melon,0.0
+Lelea,2018,Melon,0.0
+Bangodua,2018,Melon,0.0
+Tukdana,2018,Melon,0.0
+Widasari,2018,Melon,0.0
+Kertasemaya,2018,Melon,0.0
+Sukagumiwang,2018,Melon,0.0
+Krangkeng,2018,Melon,200.0
+Karangampel,2018,Melon,0.0
+Kedokan Bunder,2018,Melon,700.0
+Juntinyuat,2018,Melon,0.0
+Sliyeg,2018,Melon,0.0
+Jatibarang,2018,Melon,0.0
+Balongan,2018,Melon,0.0
+Indramayu,2018,Melon,0.0
+Sindang,2018,Melon,0.0
+Cantigi,2018,Melon,0.0
+Pasekan,2018,Melon,0.0
+Lohbener,2018,Melon,0.0
+Arahan,2018,Melon,0.0
+Losarang,2018,Melon,0.0
+Kandanghaur,2018,Melon,0.0
+Bongas,2018,Melon,0.0
+Anjatan,2018,Melon,0.0
+Sukra,2018,Melon,0.0
+Patrol,2018,Melon,0.0
+Haurgeulis,2018,Paprika,0.0
+Gantar,2018,Paprika,0.0
+Kroya,2018,Paprika,0.0
+Gabuswetan,2018,Paprika,0.0
+Cikedung,2018,Paprika,0.0
+Terisi,2018,Paprika,0.0
+Lelea,2018,Paprika,0.0
+Bangodua,2018,Paprika,0.0
+Tukdana,2018,Paprika,0.0
+Widasari,2018,Paprika,0.0
+Kertasemaya,2018,Paprika,0.0
+Sukagumiwang,2018,Paprika,0.0
+Krangkeng,2018,Paprika,0.0
+Karangampel,2018,Paprika,0.0
+Kedokan Bunder,2018,Paprika,0.0
+Juntinyuat,2018,Paprika,0.0
+Sliyeg,2018,Paprika,0.0
+Jatibarang,2018,Paprika,0.0
+Balongan,2018,Paprika,0.0
+Indramayu,2018,Paprika,0.0
+Sindang,2018,Paprika,0.0
+Cantigi,2018,Paprika,0.0
+Pasekan,2018,Paprika,0.0
+Lohbener,2018,Paprika,0.0
+Arahan,2018,Paprika,0.0
+Losarang,2018,Paprika,0.0
+Kandanghaur,2018,Paprika,0.0
+Bongas,2018,Paprika,0.0
+Anjatan,2018,Paprika,0.0
+Sukra,2018,Paprika,0.0
+Patrol,2018,Paprika,0.0
+Haurgeulis,2018,Petsai/Sawi,700.0
+Gantar,2018,Petsai/Sawi,0.0
+Kroya,2018,Petsai/Sawi,0.0
+Gabuswetan,2018,Petsai/Sawi,0.0
+Cikedung,2018,Petsai/Sawi,0.0
+Terisi,2018,Petsai/Sawi,0.0
+Lelea,2018,Petsai/Sawi,0.0
+Bangodua,2018,Petsai/Sawi,0.0
+Tukdana,2018,Petsai/Sawi,0.0
+Widasari,2018,Petsai/Sawi,0.0
+Kertasemaya,2018,Petsai/Sawi,0.0
+Sukagumiwang,2018,Petsai/Sawi,0.0
+Krangkeng,2018,Petsai/Sawi,400.0
+Karangampel,2018,Petsai/Sawi,0.0
+Kedokan Bunder,2018,Petsai/Sawi,2600.0
+Juntinyuat,2018,Petsai/Sawi,300.0
+Sliyeg,2018,Petsai/Sawi,0.0
+Jatibarang,2018,Petsai/Sawi,800.0
+Balongan,2018,Petsai/Sawi,0.0
+Indramayu,2018,Petsai/Sawi,600.0
+Sindang,2018,Petsai/Sawi,0.0
+Cantigi,2018,Petsai/Sawi,0.0
+Pasekan,2018,Petsai/Sawi,0.0
+Lohbener,2018,Petsai/Sawi,0.0
+Arahan,2018,Petsai/Sawi,0.0
+Losarang,2018,Petsai/Sawi,0.0
+Kandanghaur,2018,Petsai/Sawi,0.0
+Bongas,2018,Petsai/Sawi,0.0
+Anjatan,2018,Petsai/Sawi,6900.0
+Sukra,2018,Petsai/Sawi,0.0
+Patrol,2018,Petsai/Sawi,0.0
+Haurgeulis,2018,Semangka,0.0
+Gantar,2018,Semangka,1800.0
+Kroya,2018,Semangka,600.0
+Gabuswetan,2018,Semangka,1000.0
+Cikedung,2018,Semangka,1000.0
+Terisi,2018,Semangka,0.0
+Lelea,2018,Semangka,0.0
+Bangodua,2018,Semangka,0.0
+Tukdana,2018,Semangka,500.0
+Widasari,2018,Semangka,4700.0
+Kertasemaya,2018,Semangka,0.0
+Sukagumiwang,2018,Semangka,0.0
+Krangkeng,2018,Semangka,600.0
+Karangampel,2018,Semangka,5200.0
+Kedokan Bunder,2018,Semangka,25000.0
+Juntinyuat,2018,Semangka,12200.0
+Sliyeg,2018,Semangka,0.0
+Jatibarang,2018,Semangka,0.0
+Balongan,2018,Semangka,0.0
+Indramayu,2018,Semangka,900.0
+Sindang,2018,Semangka,0.0
+Cantigi,2018,Semangka,0.0
+Pasekan,2018,Semangka,0.0
+Lohbener,2018,Semangka,0.0
+Arahan,2018,Semangka,0.0
+Losarang,2018,Semangka,0.0
+Kandanghaur,2018,Semangka,0.0
+Bongas,2018,Semangka,0.0
+Anjatan,2018,Semangka,0.0
+Sukra,2018,Semangka,0.0
+Patrol,2018,Semangka,0.0
+Haurgeulis,2018,Stroberi,0.0
+Gantar,2018,Stroberi,0.0
+Kroya,2018,Stroberi,0.0
+Gabuswetan,2018,Stroberi,0.0
+Cikedung,2018,Stroberi,0.0
+Terisi,2018,Stroberi,0.0
+Lelea,2018,Stroberi,0.0
+Bangodua,2018,Stroberi,0.0
+Tukdana,2018,Stroberi,0.0
+Widasari,2018,Stroberi,0.0
+Kertasemaya,2018,Stroberi,0.0
+Sukagumiwang,2018,Stroberi,0.0
+Krangkeng,2018,Stroberi,0.0
+Karangampel,2018,Stroberi,0.0
+Kedokan Bunder,2018,Stroberi,0.0
+Juntinyuat,2018,Stroberi,0.0
+Sliyeg,2018,Stroberi,0.0
+Jatibarang,2018,Stroberi,0.0
+Balongan,2018,Stroberi,0.0
+Indramayu,2018,Stroberi,0.0
+Sindang,2018,Stroberi,0.0
+Cantigi,2018,Stroberi,0.0
+Pasekan,2018,Stroberi,0.0
+Lohbener,2018,Stroberi,0.0
+Arahan,2018,Stroberi,0.0
+Losarang,2018,Stroberi,0.0
+Kandanghaur,2018,Stroberi,0.0
+Bongas,2018,Stroberi,0.0
+Anjatan,2018,Stroberi,0.0
+Sukra,2018,Stroberi,0.0
+Patrol,2018,Stroberi,0.0
+Haurgeulis,2018,Terung,200.0
+Gantar,2018,Terung,400.0
+Kroya,2018,Terung,0.0
+Gabuswetan,2018,Terung,900.0
+Cikedung,2018,Terung,1000.0
+Terisi,2018,Terung,2400.0
+Lelea,2018,Terung,300.0
+Bangodua,2018,Terung,0.0
+Tukdana,2018,Terung,0.0
+Widasari,2018,Terung,0.0
+Kertasemaya,2018,Terung,200.0
+Sukagumiwang,2018,Terung,300.0
+Krangkeng,2018,Terung,700.0
+Karangampel,2018,Terung,2000.0
+Kedokan Bunder,2018,Terung,1500.0
+Juntinyuat,2018,Terung,700.0
+Sliyeg,2018,Terung,2400.0
+Jatibarang,2018,Terung,1400.0
+Balongan,2018,Terung,1000.0
+Indramayu,2018,Terung,800.0
+Sindang,2018,Terung,0.0
+Cantigi,2018,Terung,0.0
+Pasekan,2018,Terung,0.0
+Lohbener,2018,Terung,0.0
+Arahan,2018,Terung,0.0
+Losarang,2018,Terung,200.0
+Kandanghaur,2018,Terung,0.0
+Bongas,2018,Terung,900.0
+Anjatan,2018,Terung,8300.0
+Sukra,2018,Terung,0.0
+Patrol,2018,Terung,0.0
+Haurgeulis,2018,Tomat,0.0
+Gantar,2018,Tomat,0.0
+Kroya,2018,Tomat,0.0
+Gabuswetan,2018,Tomat,2300.0
+Cikedung,2018,Tomat,0.0
+Terisi,2018,Tomat,0.0
+Lelea,2018,Tomat,0.0
+Bangodua,2018,Tomat,0.0
+Tukdana,2018,Tomat,0.0
+Widasari,2018,Tomat,0.0
+Kertasemaya,2018,Tomat,0.0
+Sukagumiwang,2018,Tomat,0.0
+Krangkeng,2018,Tomat,500.0
+Karangampel,2018,Tomat,400.0
+Kedokan Bunder,2018,Tomat,0.0
+Juntinyuat,2018,Tomat,400.0
+Sliyeg,2018,Tomat,0.0
+Jatibarang,2018,Tomat,0.0
+Balongan,2018,Tomat,100.0
+Indramayu,2018,Tomat,300.0
+Sindang,2018,Tomat,0.0
+Cantigi,2018,Tomat,0.0
+Pasekan,2018,Tomat,0.0
+Lohbener,2018,Tomat,0.0
+Arahan,2018,Tomat,0.0
+Losarang,2018,Tomat,100.0
+Kandanghaur,2018,Tomat,0.0
+Bongas,2018,Tomat,300.0
+Anjatan,2018,Tomat,5300.0
+Sukra,2018,Tomat,0.0
+Patrol,2018,Tomat,0.0
+Haurgeulis,2018,Wortel,0.0
+Gantar,2018,Wortel,0.0
+Kroya,2018,Wortel,0.0
+Gabuswetan,2018,Wortel,0.0
+Cikedung,2018,Wortel,0.0
+Terisi,2018,Wortel,0.0
+Lelea,2018,Wortel,0.0
+Bangodua,2018,Wortel,0.0
+Tukdana,2018,Wortel,0.0
+Widasari,2018,Wortel,0.0
+Kertasemaya,2018,Wortel,0.0
+Sukagumiwang,2018,Wortel,0.0
+Krangkeng,2018,Wortel,0.0
+Karangampel,2018,Wortel,0.0
+Kedokan Bunder,2018,Wortel,0.0
+Juntinyuat,2018,Wortel,0.0
+Sliyeg,2018,Wortel,0.0
+Jatibarang,2018,Wortel,0.0
+Balongan,2018,Wortel,0.0
+Indramayu,2018,Wortel,0.0
+Sindang,2018,Wortel,0.0
+Cantigi,2018,Wortel,0.0
+Pasekan,2018,Wortel,0.0
+Lohbener,2018,Wortel,0.0
+Arahan,2018,Wortel,0.0
+Losarang,2018,Wortel,0.0
+Kandanghaur,2018,Wortel,0.0
+Bongas,2018,Wortel,0.0
+Anjatan,2018,Wortel,0.0
+Sukra,2018,Wortel,0.0
+Patrol,2018,Wortel,0.0
+Haurgeulis,2019,Bawang Daun,0.0
+Gantar,2019,Bawang Daun,0.0
+Kroya,2019,Bawang Daun,0.0
+Gabuswetan,2019,Bawang Daun,0.0
+Cikedung,2019,Bawang Daun,0.0
+Terisi,2019,Bawang Daun,0.0
+Lelea,2019,Bawang Daun,0.0
+Bangodua,2019,Bawang Daun,0.0
+Tukdana,2019,Bawang Daun,0.0
+Widasari,2019,Bawang Daun,0.0
+Kertasemaya,2019,Bawang Daun,0.0
+Sukagumiwang,2019,Bawang Daun,0.0
+Krangkeng,2019,Bawang Daun,0.0
+Karangampel,2019,Bawang Daun,0.0
+Kedokan Bunder,2019,Bawang Daun,0.0
+Juntinyuat,2019,Bawang Daun,0.0
+Sliyeg,2019,Bawang Daun,0.0
+Jatibarang,2019,Bawang Daun,0.0
+Balongan,2019,Bawang Daun,0.0
+Indramayu,2019,Bawang Daun,0.0
+Sindang,2019,Bawang Daun,0.0
+Cantigi,2019,Bawang Daun,0.0
+Pasekan,2019,Bawang Daun,0.0
+Lohbener,2019,Bawang Daun,0.0
+Arahan,2019,Bawang Daun,0.0
+Losarang,2019,Bawang Daun,0.0
+Kandanghaur,2019,Bawang Daun,0.0
+Bongas,2019,Bawang Daun,0.0
+Anjatan,2019,Bawang Daun,0.0
+Sukra,2019,Bawang Daun,0.0
+Patrol,2019,Bawang Daun,0.0
+Haurgeulis,2019,Bawang Merah,0.0
+Gantar,2019,Bawang Merah,0.0
+Kroya,2019,Bawang Merah,0.0
+Gabuswetan,2019,Bawang Merah,40.0
+Cikedung,2019,Bawang Merah,0.0
+Terisi,2019,Bawang Merah,0.0
+Lelea,2019,Bawang Merah,0.0
+Bangodua,2019,Bawang Merah,3.0
+Tukdana,2019,Bawang Merah,27.0
+Widasari,2019,Bawang Merah,0.0
+Kertasemaya,2019,Bawang Merah,0.0
+Sukagumiwang,2019,Bawang Merah,0.0
+Krangkeng,2019,Bawang Merah,63.0
+Karangampel,2019,Bawang Merah,9.0
+Kedokan Bunder,2019,Bawang Merah,7.0
+Juntinyuat,2019,Bawang Merah,10.0
+Sliyeg,2019,Bawang Merah,0.0
+Jatibarang,2019,Bawang Merah,0.0
+Balongan,2019,Bawang Merah,1.0
+Indramayu,2019,Bawang Merah,20.0
+Sindang,2019,Bawang Merah,0.0
+Cantigi,2019,Bawang Merah,0.0
+Pasekan,2019,Bawang Merah,0.0
+Lohbener,2019,Bawang Merah,0.0
+Arahan,2019,Bawang Merah,0.0
+Losarang,2019,Bawang Merah,25.0
+Kandanghaur,2019,Bawang Merah,0.0
+Bongas,2019,Bawang Merah,12.0
+Anjatan,2019,Bawang Merah,50.0
+Sukra,2019,Bawang Merah,0.0
+Patrol,2019,Bawang Merah,0.0
+Haurgeulis,2019,Bawang Putih,0.0
+Gantar,2019,Bawang Putih,0.0
+Kroya,2019,Bawang Putih,0.0
+Gabuswetan,2019,Bawang Putih,0.0
+Cikedung,2019,Bawang Putih,0.0
+Terisi,2019,Bawang Putih,0.0
+Lelea,2019,Bawang Putih,0.0
+Bangodua,2019,Bawang Putih,0.0
+Tukdana,2019,Bawang Putih,0.0
+Widasari,2019,Bawang Putih,0.0
+Kertasemaya,2019,Bawang Putih,0.0
+Sukagumiwang,2019,Bawang Putih,0.0
+Krangkeng,2019,Bawang Putih,0.0
+Karangampel,2019,Bawang Putih,0.0
+Kedokan Bunder,2019,Bawang Putih,0.0
+Juntinyuat,2019,Bawang Putih,0.0
+Sliyeg,2019,Bawang Putih,0.0
+Jatibarang,2019,Bawang Putih,0.0
+Balongan,2019,Bawang Putih,0.0
+Indramayu,2019,Bawang Putih,0.0
+Sindang,2019,Bawang Putih,0.0
+Cantigi,2019,Bawang Putih,0.0
+Pasekan,2019,Bawang Putih,0.0
+Lohbener,2019,Bawang Putih,0.0
+Arahan,2019,Bawang Putih,0.0
+Losarang,2019,Bawang Putih,0.0
+Kandanghaur,2019,Bawang Putih,0.0
+Bongas,2019,Bawang Putih,0.0
+Anjatan,2019,Bawang Putih,0.0
+Sukra,2019,Bawang Putih,0.0
+Patrol,2019,Bawang Putih,0.0
+Haurgeulis,2019,Bayam,0.0
+Gantar,2019,Bayam,0.0
+Kroya,2019,Bayam,0.0
+Gabuswetan,2019,Bayam,0.0
+Cikedung,2019,Bayam,0.0
+Terisi,2019,Bayam,0.0
+Lelea,2019,Bayam,0.0
+Bangodua,2019,Bayam,0.0
+Tukdana,2019,Bayam,0.0
+Widasari,2019,Bayam,0.0
+Kertasemaya,2019,Bayam,0.0
+Sukagumiwang,2019,Bayam,0.0
+Krangkeng,2019,Bayam,0.0
+Karangampel,2019,Bayam,0.0
+Kedokan Bunder,2019,Bayam,0.0
+Juntinyuat,2019,Bayam,0.0
+Sliyeg,2019,Bayam,0.0
+Jatibarang,2019,Bayam,0.0
+Balongan,2019,Bayam,0.0
+Indramayu,2019,Bayam,0.0
+Sindang,2019,Bayam,0.0
+Cantigi,2019,Bayam,0.0
+Pasekan,2019,Bayam,0.0
+Lohbener,2019,Bayam,0.0
+Arahan,2019,Bayam,0.0
+Losarang,2019,Bayam,0.0
+Kandanghaur,2019,Bayam,0.0
+Bongas,2019,Bayam,0.0
+Anjatan,2019,Bayam,0.0
+Sukra,2019,Bayam,0.0
+Patrol,2019,Bayam,0.0
+Haurgeulis,2019,Blewah,0.0
+Gantar,2019,Blewah,0.0
+Kroya,2019,Blewah,0.0
+Gabuswetan,2019,Blewah,0.0
+Cikedung,2019,Blewah,0.0
+Terisi,2019,Blewah,0.0
+Lelea,2019,Blewah,0.0
+Bangodua,2019,Blewah,0.0
+Tukdana,2019,Blewah,13.0
+Widasari,2019,Blewah,0.0
+Kertasemaya,2019,Blewah,0.0
+Sukagumiwang,2019,Blewah,0.0
+Krangkeng,2019,Blewah,0.0
+Karangampel,2019,Blewah,0.0
+Kedokan Bunder,2019,Blewah,0.0
+Juntinyuat,2019,Blewah,0.0
+Sliyeg,2019,Blewah,0.0
+Jatibarang,2019,Blewah,0.0
+Balongan,2019,Blewah,0.0
+Indramayu,2019,Blewah,2.0
+Sindang,2019,Blewah,21.0
+Cantigi,2019,Blewah,0.0
+Pasekan,2019,Blewah,0.0
+Lohbener,2019,Blewah,0.0
+Arahan,2019,Blewah,0.0
+Losarang,2019,Blewah,0.0
+Kandanghaur,2019,Blewah,0.0
+Bongas,2019,Blewah,0.0
+Anjatan,2019,Blewah,0.0
+Sukra,2019,Blewah,0.0
+Patrol,2019,Blewah,0.0
+Haurgeulis,2019,Buncis,0.0
+Gantar,2019,Buncis,0.0
+Kroya,2019,Buncis,0.0
+Gabuswetan,2019,Buncis,0.0
+Cikedung,2019,Buncis,0.0
+Terisi,2019,Buncis,0.0
+Lelea,2019,Buncis,0.0
+Bangodua,2019,Buncis,0.0
+Tukdana,2019,Buncis,0.0
+Widasari,2019,Buncis,0.0
+Kertasemaya,2019,Buncis,0.0
+Sukagumiwang,2019,Buncis,0.0
+Krangkeng,2019,Buncis,0.0
+Karangampel,2019,Buncis,0.0
+Kedokan Bunder,2019,Buncis,0.0
+Juntinyuat,2019,Buncis,0.0
+Sliyeg,2019,Buncis,0.0
+Jatibarang,2019,Buncis,0.0
+Balongan,2019,Buncis,0.0
+Indramayu,2019,Buncis,0.0
+Sindang,2019,Buncis,0.0
+Cantigi,2019,Buncis,0.0
+Pasekan,2019,Buncis,0.0
+Lohbener,2019,Buncis,0.0
+Arahan,2019,Buncis,0.0
+Losarang,2019,Buncis,0.0
+Kandanghaur,2019,Buncis,0.0
+Bongas,2019,Buncis,0.0
+Anjatan,2019,Buncis,0.0
+Sukra,2019,Buncis,0.0
+Patrol,2019,Buncis,0.0
+Haurgeulis,2019,Cabai Besar,5.0
+Gantar,2019,Cabai Besar,91.0
+Kroya,2019,Cabai Besar,70.0
+Gabuswetan,2019,Cabai Besar,39.0
+Cikedung,2019,Cabai Besar,2.0
+Terisi,2019,Cabai Besar,37.0
+Lelea,2019,Cabai Besar,3.0
+Bangodua,2019,Cabai Besar,0.0
+Tukdana,2019,Cabai Besar,0.0
+Widasari,2019,Cabai Besar,3.0
+Kertasemaya,2019,Cabai Besar,0.0
+Sukagumiwang,2019,Cabai Besar,52.0
+Krangkeng,2019,Cabai Besar,0.0
+Karangampel,2019,Cabai Besar,0.0
+Kedokan Bunder,2019,Cabai Besar,3.0
+Juntinyuat,2019,Cabai Besar,0.0
+Sliyeg,2019,Cabai Besar,0.0
+Jatibarang,2019,Cabai Besar,0.0
+Balongan,2019,Cabai Besar,0.0
+Indramayu,2019,Cabai Besar,1.0
+Sindang,2019,Cabai Besar,0.0
+Cantigi,2019,Cabai Besar,0.0
+Pasekan,2019,Cabai Besar,0.0
+Lohbener,2019,Cabai Besar,0.0
+Arahan,2019,Cabai Besar,0.0
+Losarang,2019,Cabai Besar,7.0
+Kandanghaur,2019,Cabai Besar,0.0
+Bongas,2019,Cabai Besar,4.0
+Anjatan,2019,Cabai Besar,24.0
+Sukra,2019,Cabai Besar,0.0
+Patrol,2019,Cabai Besar,0.0
+Haurgeulis,2019,Cabai Rawit,0.0
+Gantar,2019,Cabai Rawit,0.0
+Kroya,2019,Cabai Rawit,0.0
+Gabuswetan,2019,Cabai Rawit,0.0
+Cikedung,2019,Cabai Rawit,0.0
+Terisi,2019,Cabai Rawit,0.0
+Lelea,2019,Cabai Rawit,0.0
+Bangodua,2019,Cabai Rawit,0.0
+Tukdana,2019,Cabai Rawit,0.0
+Widasari,2019,Cabai Rawit,0.0
+Kertasemaya,2019,Cabai Rawit,0.0
+Sukagumiwang,2019,Cabai Rawit,1.0
+Krangkeng,2019,Cabai Rawit,0.0
+Karangampel,2019,Cabai Rawit,0.0
+Kedokan Bunder,2019,Cabai Rawit,0.0
+Juntinyuat,2019,Cabai Rawit,0.0
+Sliyeg,2019,Cabai Rawit,0.0
+Jatibarang,2019,Cabai Rawit,0.0
+Balongan,2019,Cabai Rawit,0.0
+Indramayu,2019,Cabai Rawit,0.0
+Sindang,2019,Cabai Rawit,0.0
+Cantigi,2019,Cabai Rawit,0.0
+Pasekan,2019,Cabai Rawit,0.0
+Lohbener,2019,Cabai Rawit,0.0
+Arahan,2019,Cabai Rawit,0.0
+Losarang,2019,Cabai Rawit,0.0
+Kandanghaur,2019,Cabai Rawit,0.0
+Bongas,2019,Cabai Rawit,0.0
+Anjatan,2019,Cabai Rawit,22.0
+Sukra,2019,Cabai Rawit,0.0
+Patrol,2019,Cabai Rawit,0.0
+Haurgeulis,2019,Jamur,0.0
+Gantar,2019,Jamur,0.0
+Kroya,2019,Jamur,0.0
+Gabuswetan,2019,Jamur,0.0
+Cikedung,2019,Jamur,0.0
+Terisi,2019,Jamur,0.0
+Lelea,2019,Jamur,0.0
+Bangodua,2019,Jamur,0.0
+Tukdana,2019,Jamur,0.0
+Widasari,2019,Jamur,0.0
+Kertasemaya,2019,Jamur,33.0
+Sukagumiwang,2019,Jamur,0.0
+Krangkeng,2019,Jamur,0.0
+Karangampel,2019,Jamur,0.0
+Kedokan Bunder,2019,Jamur,0.0
+Juntinyuat,2019,Jamur,0.0
+Sliyeg,2019,Jamur,0.0
+Jatibarang,2019,Jamur,0.0
+Balongan,2019,Jamur,0.0
+Indramayu,2019,Jamur,0.0
+Sindang,2019,Jamur,0.0
+Cantigi,2019,Jamur,0.0
+Pasekan,2019,Jamur,0.0
+Lohbener,2019,Jamur,0.0
+Arahan,2019,Jamur,0.0
+Losarang,2019,Jamur,0.0
+Kandanghaur,2019,Jamur,0.0
+Bongas,2019,Jamur,0.0
+Anjatan,2019,Jamur,0.0
+Sukra,2019,Jamur,0.0
+Patrol,2019,Jamur,0.0
+Haurgeulis,2019,Kacang Merah,0.0
+Gantar,2019,Kacang Merah,0.0
+Kroya,2019,Kacang Merah,0.0
+Gabuswetan,2019,Kacang Merah,0.0
+Cikedung,2019,Kacang Merah,0.0
+Terisi,2019,Kacang Merah,0.0
+Lelea,2019,Kacang Merah,0.0
+Bangodua,2019,Kacang Merah,0.0
+Tukdana,2019,Kacang Merah,0.0
+Widasari,2019,Kacang Merah,0.0
+Kertasemaya,2019,Kacang Merah,0.0
+Sukagumiwang,2019,Kacang Merah,0.0
+Krangkeng,2019,Kacang Merah,0.0
+Karangampel,2019,Kacang Merah,0.0
+Kedokan Bunder,2019,Kacang Merah,0.0
+Juntinyuat,2019,Kacang Merah,0.0
+Sliyeg,2019,Kacang Merah,0.0
+Jatibarang,2019,Kacang Merah,0.0
+Balongan,2019,Kacang Merah,0.0
+Indramayu,2019,Kacang Merah,0.0
+Sindang,2019,Kacang Merah,0.0
+Cantigi,2019,Kacang Merah,0.0
+Pasekan,2019,Kacang Merah,0.0
+Lohbener,2019,Kacang Merah,0.0
+Arahan,2019,Kacang Merah,0.0
+Losarang,2019,Kacang Merah,0.0
+Kandanghaur,2019,Kacang Merah,0.0
+Bongas,2019,Kacang Merah,0.0
+Anjatan,2019,Kacang Merah,0.0
+Sukra,2019,Kacang Merah,0.0
+Patrol,2019,Kacang Merah,0.0
+Haurgeulis,2019,Kacang Panjang,0.0
+Gantar,2019,Kacang Panjang,0.0
+Kroya,2019,Kacang Panjang,10.0
+Gabuswetan,2019,Kacang Panjang,5.0
+Cikedung,2019,Kacang Panjang,4.0
+Terisi,2019,Kacang Panjang,0.0
+Lelea,2019,Kacang Panjang,3.0
+Bangodua,2019,Kacang Panjang,0.0
+Tukdana,2019,Kacang Panjang,2.0
+Widasari,2019,Kacang Panjang,0.0
+Kertasemaya,2019,Kacang Panjang,3.0
+Sukagumiwang,2019,Kacang Panjang,5.0
+Krangkeng,2019,Kacang Panjang,0.0
+Karangampel,2019,Kacang Panjang,1.0
+Kedokan Bunder,2019,Kacang Panjang,30.0
+Juntinyuat,2019,Kacang Panjang,14.0
+Sliyeg,2019,Kacang Panjang,0.0
+Jatibarang,2019,Kacang Panjang,0.0
+Balongan,2019,Kacang Panjang,5.0
+Indramayu,2019,Kacang Panjang,2.0
+Sindang,2019,Kacang Panjang,0.0
+Cantigi,2019,Kacang Panjang,0.0
+Pasekan,2019,Kacang Panjang,0.0
+Lohbener,2019,Kacang Panjang,0.0
+Arahan,2019,Kacang Panjang,0.0
+Losarang,2019,Kacang Panjang,8.0
+Kandanghaur,2019,Kacang Panjang,0.0
+Bongas,2019,Kacang Panjang,7.0
+Anjatan,2019,Kacang Panjang,32.0
+Sukra,2019,Kacang Panjang,0.0
+Patrol,2019,Kacang Panjang,0.0
+Haurgeulis,2019,Kangkung,0.0
+Gantar,2019,Kangkung,0.0
+Kroya,2019,Kangkung,5.0
+Gabuswetan,2019,Kangkung,0.0
+Cikedung,2019,Kangkung,0.0
+Terisi,2019,Kangkung,0.0
+Lelea,2019,Kangkung,0.0
+Bangodua,2019,Kangkung,0.0
+Tukdana,2019,Kangkung,0.0
+Widasari,2019,Kangkung,0.0
+Kertasemaya,2019,Kangkung,0.0
+Sukagumiwang,2019,Kangkung,0.0
+Krangkeng,2019,Kangkung,0.0
+Karangampel,2019,Kangkung,4.0
+Kedokan Bunder,2019,Kangkung,18.0
+Juntinyuat,2019,Kangkung,4.0
+Sliyeg,2019,Kangkung,0.0
+Jatibarang,2019,Kangkung,0.0
+Balongan,2019,Kangkung,0.0
+Indramayu,2019,Kangkung,0.0
+Sindang,2019,Kangkung,0.0
+Cantigi,2019,Kangkung,0.0
+Pasekan,2019,Kangkung,0.0
+Lohbener,2019,Kangkung,0.0
+Arahan,2019,Kangkung,0.0
+Losarang,2019,Kangkung,0.0
+Kandanghaur,2019,Kangkung,0.0
+Bongas,2019,Kangkung,0.0
+Anjatan,2019,Kangkung,0.0
+Sukra,2019,Kangkung,0.0
+Patrol,2019,Kangkung,0.0
+Haurgeulis,2019,Kembang Kol,0.0
+Gantar,2019,Kembang Kol,2.0
+Kroya,2019,Kembang Kol,0.0
+Gabuswetan,2019,Kembang Kol,1.0
+Cikedung,2019,Kembang Kol,0.0
+Terisi,2019,Kembang Kol,0.0
+Lelea,2019,Kembang Kol,0.0
+Bangodua,2019,Kembang Kol,0.0
+Tukdana,2019,Kembang Kol,0.0
+Widasari,2019,Kembang Kol,0.0
+Kertasemaya,2019,Kembang Kol,0.0
+Sukagumiwang,2019,Kembang Kol,0.0
+Krangkeng,2019,Kembang Kol,0.0
+Karangampel,2019,Kembang Kol,0.0
+Kedokan Bunder,2019,Kembang Kol,0.0
+Juntinyuat,2019,Kembang Kol,6.0
+Sliyeg,2019,Kembang Kol,0.0
+Jatibarang,2019,Kembang Kol,0.0
+Balongan,2019,Kembang Kol,0.0
+Indramayu,2019,Kembang Kol,0.0
+Sindang,2019,Kembang Kol,0.0
+Cantigi,2019,Kembang Kol,0.0
+Pasekan,2019,Kembang Kol,0.0
+Lohbener,2019,Kembang Kol,0.0
+Arahan,2019,Kembang Kol,0.0
+Losarang,2019,Kembang Kol,0.0
+Kandanghaur,2019,Kembang Kol,0.0
+Bongas,2019,Kembang Kol,0.0
+Anjatan,2019,Kembang Kol,0.0
+Sukra,2019,Kembang Kol,0.0
+Patrol,2019,Kembang Kol,0.0
+Haurgeulis,2019,Kentang,0.0
+Gantar,2019,Kentang,0.0
+Kroya,2019,Kentang,0.0
+Gabuswetan,2019,Kentang,0.0
+Cikedung,2019,Kentang,0.0
+Terisi,2019,Kentang,0.0
+Lelea,2019,Kentang,0.0
+Bangodua,2019,Kentang,0.0
+Tukdana,2019,Kentang,0.0
+Widasari,2019,Kentang,0.0
+Kertasemaya,2019,Kentang,0.0
+Sukagumiwang,2019,Kentang,0.0
+Krangkeng,2019,Kentang,0.0
+Karangampel,2019,Kentang,0.0
+Kedokan Bunder,2019,Kentang,0.0
+Juntinyuat,2019,Kentang,0.0
+Sliyeg,2019,Kentang,0.0
+Jatibarang,2019,Kentang,0.0
+Balongan,2019,Kentang,0.0
+Indramayu,2019,Kentang,0.0
+Sindang,2019,Kentang,0.0
+Cantigi,2019,Kentang,0.0
+Pasekan,2019,Kentang,0.0
+Lohbener,2019,Kentang,0.0
+Arahan,2019,Kentang,0.0
+Losarang,2019,Kentang,0.0
+Kandanghaur,2019,Kentang,0.0
+Bongas,2019,Kentang,0.0
+Anjatan,2019,Kentang,0.0
+Sukra,2019,Kentang,0.0
+Patrol,2019,Kentang,0.0
+Haurgeulis,2019,Ketimun,0.0
+Gantar,2019,Ketimun,0.0
+Kroya,2019,Ketimun,12.0
+Gabuswetan,2019,Ketimun,8.0
+Cikedung,2019,Ketimun,5.0
+Terisi,2019,Ketimun,0.0
+Lelea,2019,Ketimun,5.0
+Bangodua,2019,Ketimun,0.0
+Tukdana,2019,Ketimun,7.0
+Widasari,2019,Ketimun,0.0
+Kertasemaya,2019,Ketimun,4.0
+Sukagumiwang,2019,Ketimun,5.0
+Krangkeng,2019,Ketimun,0.0
+Karangampel,2019,Ketimun,1.0
+Kedokan Bunder,2019,Ketimun,27.0
+Juntinyuat,2019,Ketimun,9.0
+Sliyeg,2019,Ketimun,0.0
+Jatibarang,2019,Ketimun,0.0
+Balongan,2019,Ketimun,3.0
+Indramayu,2019,Ketimun,0.0
+Sindang,2019,Ketimun,0.0
+Cantigi,2019,Ketimun,0.0
+Pasekan,2019,Ketimun,0.0
+Lohbener,2019,Ketimun,0.0
+Arahan,2019,Ketimun,0.0
+Losarang,2019,Ketimun,0.0
+Kandanghaur,2019,Ketimun,0.0
+Bongas,2019,Ketimun,6.0
+Anjatan,2019,Ketimun,24.0
+Sukra,2019,Ketimun,0.0
+Patrol,2019,Ketimun,0.0
+Haurgeulis,2019,Kubis,0.0
+Gantar,2019,Kubis,0.0
+Kroya,2019,Kubis,0.0
+Gabuswetan,2019,Kubis,0.0
+Cikedung,2019,Kubis,0.0
+Terisi,2019,Kubis,0.0
+Lelea,2019,Kubis,0.0
+Bangodua,2019,Kubis,0.0
+Tukdana,2019,Kubis,0.0
+Widasari,2019,Kubis,0.0
+Kertasemaya,2019,Kubis,0.0
+Sukagumiwang,2019,Kubis,0.0
+Krangkeng,2019,Kubis,0.0
+Karangampel,2019,Kubis,0.0
+Kedokan Bunder,2019,Kubis,0.0
+Juntinyuat,2019,Kubis,0.0
+Sliyeg,2019,Kubis,0.0
+Jatibarang,2019,Kubis,0.0
+Balongan,2019,Kubis,0.0
+Indramayu,2019,Kubis,0.0
+Sindang,2019,Kubis,0.0
+Cantigi,2019,Kubis,0.0
+Pasekan,2019,Kubis,0.0
+Lohbener,2019,Kubis,0.0
+Arahan,2019,Kubis,0.0
+Losarang,2019,Kubis,0.0
+Kandanghaur,2019,Kubis,0.0
+Bongas,2019,Kubis,0.0
+Anjatan,2019,Kubis,0.0
+Sukra,2019,Kubis,0.0
+Patrol,2019,Kubis,0.0
+Haurgeulis,2019,Labu Siam,0.0
+Gantar,2019,Labu Siam,0.0
+Kroya,2019,Labu Siam,0.0
+Gabuswetan,2019,Labu Siam,0.0
+Cikedung,2019,Labu Siam,0.0
+Terisi,2019,Labu Siam,0.0
+Lelea,2019,Labu Siam,0.0
+Bangodua,2019,Labu Siam,0.0
+Tukdana,2019,Labu Siam,0.0
+Widasari,2019,Labu Siam,0.0
+Kertasemaya,2019,Labu Siam,0.0
+Sukagumiwang,2019,Labu Siam,0.0
+Krangkeng,2019,Labu Siam,0.0
+Karangampel,2019,Labu Siam,0.0
+Kedokan Bunder,2019,Labu Siam,0.0
+Juntinyuat,2019,Labu Siam,0.0
+Sliyeg,2019,Labu Siam,0.0
+Jatibarang,2019,Labu Siam,0.0
+Balongan,2019,Labu Siam,0.0
+Indramayu,2019,Labu Siam,0.0
+Sindang,2019,Labu Siam,0.0
+Cantigi,2019,Labu Siam,0.0
+Pasekan,2019,Labu Siam,0.0
+Lohbener,2019,Labu Siam,0.0
+Arahan,2019,Labu Siam,0.0
+Losarang,2019,Labu Siam,0.0
+Kandanghaur,2019,Labu Siam,0.0
+Bongas,2019,Labu Siam,0.0
+Anjatan,2019,Labu Siam,0.0
+Sukra,2019,Labu Siam,0.0
+Patrol,2019,Labu Siam,0.0
+Haurgeulis,2019,Lobak,0.0
+Gantar,2019,Lobak,0.0
+Kroya,2019,Lobak,0.0
+Gabuswetan,2019,Lobak,0.0
+Cikedung,2019,Lobak,0.0
+Terisi,2019,Lobak,0.0
+Lelea,2019,Lobak,0.0
+Bangodua,2019,Lobak,0.0
+Tukdana,2019,Lobak,0.0
+Widasari,2019,Lobak,0.0
+Kertasemaya,2019,Lobak,0.0
+Sukagumiwang,2019,Lobak,0.0
+Krangkeng,2019,Lobak,0.0
+Karangampel,2019,Lobak,0.0
+Kedokan Bunder,2019,Lobak,0.0
+Juntinyuat,2019,Lobak,0.0
+Sliyeg,2019,Lobak,0.0
+Jatibarang,2019,Lobak,0.0
+Balongan,2019,Lobak,0.0
+Indramayu,2019,Lobak,0.0
+Sindang,2019,Lobak,0.0
+Cantigi,2019,Lobak,0.0
+Pasekan,2019,Lobak,0.0
+Lohbener,2019,Lobak,0.0
+Arahan,2019,Lobak,0.0
+Losarang,2019,Lobak,0.0
+Kandanghaur,2019,Lobak,0.0
+Bongas,2019,Lobak,0.0
+Anjatan,2019,Lobak,0.0
+Sukra,2019,Lobak,0.0
+Patrol,2019,Lobak,0.0
+Haurgeulis,2019,Melon,0.0
+Gantar,2019,Melon,0.0
+Kroya,2019,Melon,0.0
+Gabuswetan,2019,Melon,0.0
+Cikedung,2019,Melon,0.0
+Terisi,2019,Melon,0.0
+Lelea,2019,Melon,0.0
+Bangodua,2019,Melon,0.0
+Tukdana,2019,Melon,0.0
+Widasari,2019,Melon,0.0
+Kertasemaya,2019,Melon,0.0
+Sukagumiwang,2019,Melon,0.0
+Krangkeng,2019,Melon,0.0
+Karangampel,2019,Melon,0.0
+Kedokan Bunder,2019,Melon,0.0
+Juntinyuat,2019,Melon,0.0
+Sliyeg,2019,Melon,0.0
+Jatibarang,2019,Melon,0.0
+Balongan,2019,Melon,0.0
+Indramayu,2019,Melon,0.0
+Sindang,2019,Melon,0.0
+Cantigi,2019,Melon,0.0
+Pasekan,2019,Melon,0.0
+Lohbener,2019,Melon,0.0
+Arahan,2019,Melon,0.0
+Losarang,2019,Melon,0.0
+Kandanghaur,2019,Melon,0.0
+Bongas,2019,Melon,0.0
+Anjatan,2019,Melon,0.0
+Sukra,2019,Melon,0.0
+Patrol,2019,Melon,0.0
+Haurgeulis,2019,Paprika,0.0
+Gantar,2019,Paprika,0.0
+Kroya,2019,Paprika,0.0
+Gabuswetan,2019,Paprika,0.0
+Cikedung,2019,Paprika,0.0
+Terisi,2019,Paprika,0.0
+Lelea,2019,Paprika,0.0
+Bangodua,2019,Paprika,0.0
+Tukdana,2019,Paprika,0.0
+Widasari,2019,Paprika,0.0
+Kertasemaya,2019,Paprika,0.0
+Sukagumiwang,2019,Paprika,0.0
+Krangkeng,2019,Paprika,0.0
+Karangampel,2019,Paprika,0.0
+Kedokan Bunder,2019,Paprika,0.0
+Juntinyuat,2019,Paprika,0.0
+Sliyeg,2019,Paprika,0.0
+Jatibarang,2019,Paprika,0.0
+Balongan,2019,Paprika,0.0
+Indramayu,2019,Paprika,0.0
+Sindang,2019,Paprika,0.0
+Cantigi,2019,Paprika,0.0
+Pasekan,2019,Paprika,0.0
+Lohbener,2019,Paprika,0.0
+Arahan,2019,Paprika,0.0
+Losarang,2019,Paprika,0.0
+Kandanghaur,2019,Paprika,0.0
+Bongas,2019,Paprika,0.0
+Anjatan,2019,Paprika,0.0
+Sukra,2019,Paprika,0.0
+Patrol,2019,Paprika,0.0
+Haurgeulis,2019,Petsai/Sawi,0.0
+Gantar,2019,Petsai/Sawi,0.0
+Kroya,2019,Petsai/Sawi,0.0
+Gabuswetan,2019,Petsai/Sawi,0.0
+Cikedung,2019,Petsai/Sawi,0.0
+Terisi,2019,Petsai/Sawi,0.0
+Lelea,2019,Petsai/Sawi,0.0
+Bangodua,2019,Petsai/Sawi,0.0
+Tukdana,2019,Petsai/Sawi,0.0
+Widasari,2019,Petsai/Sawi,0.0
+Kertasemaya,2019,Petsai/Sawi,0.0
+Sukagumiwang,2019,Petsai/Sawi,0.0
+Krangkeng,2019,Petsai/Sawi,0.0
+Karangampel,2019,Petsai/Sawi,0.0
+Kedokan Bunder,2019,Petsai/Sawi,21.0
+Juntinyuat,2019,Petsai/Sawi,9.0
+Sliyeg,2019,Petsai/Sawi,0.0
+Jatibarang,2019,Petsai/Sawi,0.0
+Balongan,2019,Petsai/Sawi,0.0
+Indramayu,2019,Petsai/Sawi,0.0
+Sindang,2019,Petsai/Sawi,0.0
+Cantigi,2019,Petsai/Sawi,0.0
+Pasekan,2019,Petsai/Sawi,0.0
+Lohbener,2019,Petsai/Sawi,0.0
+Arahan,2019,Petsai/Sawi,0.0
+Losarang,2019,Petsai/Sawi,0.0
+Kandanghaur,2019,Petsai/Sawi,0.0
+Bongas,2019,Petsai/Sawi,0.0
+Anjatan,2019,Petsai/Sawi,26.0
+Sukra,2019,Petsai/Sawi,0.0
+Patrol,2019,Petsai/Sawi,0.0
+Haurgeulis,2019,Semangka,0.0
+Gantar,2019,Semangka,9.0
+Kroya,2019,Semangka,0.0
+Gabuswetan,2019,Semangka,14.0
+Cikedung,2019,Semangka,5.0
+Terisi,2019,Semangka,48.0
+Lelea,2019,Semangka,5.0
+Bangodua,2019,Semangka,0.0
+Tukdana,2019,Semangka,48.0
+Widasari,2019,Semangka,65.0
+Kertasemaya,2019,Semangka,0.0
+Sukagumiwang,2019,Semangka,0.0
+Krangkeng,2019,Semangka,0.0
+Karangampel,2019,Semangka,10.0
+Kedokan Bunder,2019,Semangka,25.0
+Juntinyuat,2019,Semangka,110.0
+Sliyeg,2019,Semangka,0.0
+Jatibarang,2019,Semangka,0.0
+Balongan,2019,Semangka,0.0
+Indramayu,2019,Semangka,0.0
+Sindang,2019,Semangka,0.0
+Cantigi,2019,Semangka,0.0
+Pasekan,2019,Semangka,0.0
+Lohbener,2019,Semangka,0.0
+Arahan,2019,Semangka,0.0
+Losarang,2019,Semangka,0.0
+Kandanghaur,2019,Semangka,0.0
+Bongas,2019,Semangka,0.0
+Anjatan,2019,Semangka,0.0
+Sukra,2019,Semangka,0.0
+Patrol,2019,Semangka,0.0
+Haurgeulis,2019,Stroberi,0.0
+Gantar,2019,Stroberi,0.0
+Kroya,2019,Stroberi,0.0
+Gabuswetan,2019,Stroberi,0.0
+Cikedung,2019,Stroberi,0.0
+Terisi,2019,Stroberi,0.0
+Lelea,2019,Stroberi,0.0
+Bangodua,2019,Stroberi,0.0
+Tukdana,2019,Stroberi,0.0
+Widasari,2019,Stroberi,0.0
+Kertasemaya,2019,Stroberi,0.0
+Sukagumiwang,2019,Stroberi,0.0
+Krangkeng,2019,Stroberi,0.0
+Karangampel,2019,Stroberi,0.0
+Kedokan Bunder,2019,Stroberi,0.0
+Juntinyuat,2019,Stroberi,0.0
+Sliyeg,2019,Stroberi,0.0
+Jatibarang,2019,Stroberi,0.0
+Balongan,2019,Stroberi,0.0
+Indramayu,2019,Stroberi,0.0
+Sindang,2019,Stroberi,0.0
+Cantigi,2019,Stroberi,0.0
+Pasekan,2019,Stroberi,0.0
+Lohbener,2019,Stroberi,0.0
+Arahan,2019,Stroberi,0.0
+Losarang,2019,Stroberi,0.0
+Kandanghaur,2019,Stroberi,0.0
+Bongas,2019,Stroberi,0.0
+Anjatan,2019,Stroberi,0.0
+Sukra,2019,Stroberi,0.0
+Patrol,2019,Stroberi,0.0
+Haurgeulis,2019,Terung,0.0
+Gantar,2019,Terung,0.0
+Kroya,2019,Terung,0.0
+Gabuswetan,2019,Terung,5.0
+Cikedung,2019,Terung,2.0
+Terisi,2019,Terung,0.0
+Lelea,2019,Terung,5.0
+Bangodua,2019,Terung,0.0
+Tukdana,2019,Terung,0.0
+Widasari,2019,Terung,0.0
+Kertasemaya,2019,Terung,1.0
+Sukagumiwang,2019,Terung,3.0
+Krangkeng,2019,Terung,0.0
+Karangampel,2019,Terung,2.0
+Kedokan Bunder,2019,Terung,16.0
+Juntinyuat,2019,Terung,6.0
+Sliyeg,2019,Terung,0.0
+Jatibarang,2019,Terung,0.0
+Balongan,2019,Terung,5.0
+Indramayu,2019,Terung,0.0
+Sindang,2019,Terung,0.0
+Cantigi,2019,Terung,0.0
+Pasekan,2019,Terung,0.0
+Lohbener,2019,Terung,0.0
+Arahan,2019,Terung,0.0
+Losarang,2019,Terung,14.0
+Kandanghaur,2019,Terung,0.0
+Bongas,2019,Terung,5.0
+Anjatan,2019,Terung,24.0
+Sukra,2019,Terung,0.0
+Patrol,2019,Terung,0.0
+Haurgeulis,2019,Tomat,0.0
+Gantar,2019,Tomat,0.0
+Kroya,2019,Tomat,0.0
+Gabuswetan,2019,Tomat,23.0
+Cikedung,2019,Tomat,0.0
+Terisi,2019,Tomat,0.0
+Lelea,2019,Tomat,0.0
+Bangodua,2019,Tomat,0.0
+Tukdana,2019,Tomat,0.0
+Widasari,2019,Tomat,0.0
+Kertasemaya,2019,Tomat,0.0
+Sukagumiwang,2019,Tomat,0.0
+Krangkeng,2019,Tomat,0.0
+Karangampel,2019,Tomat,1.0
+Kedokan Bunder,2019,Tomat,4.0
+Juntinyuat,2019,Tomat,8.0
+Sliyeg,2019,Tomat,0.0
+Jatibarang,2019,Tomat,0.0
+Balongan,2019,Tomat,0.0
+Indramayu,2019,Tomat,0.0
+Sindang,2019,Tomat,0.0
+Cantigi,2019,Tomat,0.0
+Pasekan,2019,Tomat,0.0
+Lohbener,2019,Tomat,0.0
+Arahan,2019,Tomat,0.0
+Losarang,2019,Tomat,2.0
+Kandanghaur,2019,Tomat,0.0
+Bongas,2019,Tomat,0.0
+Anjatan,2019,Tomat,18.0
+Sukra,2019,Tomat,0.0
+Patrol,2019,Tomat,0.0
+Haurgeulis,2019,Wortel,0.0
+Gantar,2019,Wortel,0.0
+Kroya,2019,Wortel,0.0
+Gabuswetan,2019,Wortel,0.0
+Cikedung,2019,Wortel,0.0
+Terisi,2019,Wortel,0.0
+Lelea,2019,Wortel,0.0
+Bangodua,2019,Wortel,0.0
+Tukdana,2019,Wortel,0.0
+Widasari,2019,Wortel,0.0
+Kertasemaya,2019,Wortel,0.0
+Sukagumiwang,2019,Wortel,0.0
+Krangkeng,2019,Wortel,0.0
+Karangampel,2019,Wortel,0.0
+Kedokan Bunder,2019,Wortel,0.0
+Juntinyuat,2019,Wortel,0.0
+Sliyeg,2019,Wortel,0.0
+Jatibarang,2019,Wortel,0.0
+Balongan,2019,Wortel,0.0
+Indramayu,2019,Wortel,0.0
+Sindang,2019,Wortel,0.0
+Cantigi,2019,Wortel,0.0
+Pasekan,2019,Wortel,0.0
+Lohbener,2019,Wortel,0.0
+Arahan,2019,Wortel,0.0
+Losarang,2019,Wortel,0.0
+Kandanghaur,2019,Wortel,0.0
+Bongas,2019,Wortel,0.0
+Anjatan,2019,Wortel,0.0
+Sukra,2019,Wortel,0.0
+Patrol,2019,Wortel,0.0
+Haurgeulis,2020,Bawang Daun,0.0
+Gantar,2020,Bawang Daun,0.0
+Kroya,2020,Bawang Daun,0.0
+Gabuswetan,2020,Bawang Daun,0.0
+Cikedung,2020,Bawang Daun,0.0
+Terisi,2020,Bawang Daun,0.0
+Lelea,2020,Bawang Daun,0.0
+Bangodua,2020,Bawang Daun,0.0
+Tukdana,2020,Bawang Daun,0.0
+Widasari,2020,Bawang Daun,0.0
+Kertasemaya,2020,Bawang Daun,0.0
+Sukagumiwang,2020,Bawang Daun,0.0
+Krangkeng,2020,Bawang Daun,0.0
+Karangampel,2020,Bawang Daun,0.0
+Kedokan Bunder,2020,Bawang Daun,0.0
+Juntinyuat,2020,Bawang Daun,0.0
+Sliyeg,2020,Bawang Daun,0.0
+Jatibarang,2020,Bawang Daun,0.0
+Balongan,2020,Bawang Daun,0.0
+Indramayu,2020,Bawang Daun,0.0
+Sindang,2020,Bawang Daun,0.0
+Cantigi,2020,Bawang Daun,0.0
+Pasekan,2020,Bawang Daun,0.0
+Lohbener,2020,Bawang Daun,0.0
+Arahan,2020,Bawang Daun,0.0
+Losarang,2020,Bawang Daun,0.0
+Kandanghaur,2020,Bawang Daun,0.0
+Bongas,2020,Bawang Daun,0.0
+Anjatan,2020,Bawang Daun,0.0
+Sukra,2020,Bawang Daun,0.0
+Patrol,2020,Bawang Daun,0.0
+Haurgeulis,2020,Bawang Merah,0.0
+Gantar,2020,Bawang Merah,0.0
+Kroya,2020,Bawang Merah,0.0
+Gabuswetan,2020,Bawang Merah,10.0
+Cikedung,2020,Bawang Merah,0.0
+Terisi,2020,Bawang Merah,0.0
+Lelea,2020,Bawang Merah,0.0
+Bangodua,2020,Bawang Merah,8.0
+Tukdana,2020,Bawang Merah,0.0
+Widasari,2020,Bawang Merah,4.0
+Kertasemaya,2020,Bawang Merah,0.0
+Sukagumiwang,2020,Bawang Merah,0.0
+Krangkeng,2020,Bawang Merah,13.0
+Karangampel,2020,Bawang Merah,5.0
+Kedokan Bunder,2020,Bawang Merah,9.0
+Juntinyuat,2020,Bawang Merah,31.0
+Sliyeg,2020,Bawang Merah,4.0
+Jatibarang,2020,Bawang Merah,2.0
+Balongan,2020,Bawang Merah,2.0
+Indramayu,2020,Bawang Merah,0.0
+Sindang,2020,Bawang Merah,0.0
+Cantigi,2020,Bawang Merah,0.0
+Pasekan,2020,Bawang Merah,0.0
+Lohbener,2020,Bawang Merah,0.0
+Arahan,2020,Bawang Merah,0.0
+Losarang,2020,Bawang Merah,46.0
+Kandanghaur,2020,Bawang Merah,3.0
+Bongas,2020,Bawang Merah,12.0
+Anjatan,2020,Bawang Merah,80.0
+Sukra,2020,Bawang Merah,0.0
+Patrol,2020,Bawang Merah,93.0
+Haurgeulis,2020,Bawang Putih,0.0
+Gantar,2020,Bawang Putih,0.0
+Kroya,2020,Bawang Putih,0.0
+Gabuswetan,2020,Bawang Putih,0.0
+Cikedung,2020,Bawang Putih,0.0
+Terisi,2020,Bawang Putih,0.0
+Lelea,2020,Bawang Putih,0.0
+Bangodua,2020,Bawang Putih,0.0
+Tukdana,2020,Bawang Putih,0.0
+Widasari,2020,Bawang Putih,0.0
+Kertasemaya,2020,Bawang Putih,0.0
+Sukagumiwang,2020,Bawang Putih,0.0
+Krangkeng,2020,Bawang Putih,0.0
+Karangampel,2020,Bawang Putih,0.0
+Kedokan Bunder,2020,Bawang Putih,0.0
+Juntinyuat,2020,Bawang Putih,0.0
+Sliyeg,2020,Bawang Putih,0.0
+Jatibarang,2020,Bawang Putih,0.0
+Balongan,2020,Bawang Putih,0.0
+Indramayu,2020,Bawang Putih,0.0
+Sindang,2020,Bawang Putih,0.0
+Cantigi,2020,Bawang Putih,0.0
+Pasekan,2020,Bawang Putih,0.0
+Lohbener,2020,Bawang Putih,0.0
+Arahan,2020,Bawang Putih,0.0
+Losarang,2020,Bawang Putih,0.0
+Kandanghaur,2020,Bawang Putih,0.0
+Bongas,2020,Bawang Putih,0.0
+Anjatan,2020,Bawang Putih,0.0
+Sukra,2020,Bawang Putih,0.0
+Patrol,2020,Bawang Putih,0.0
+Haurgeulis,2020,Bayam,0.0
+Gantar,2020,Bayam,0.0
+Kroya,2020,Bayam,0.0
+Gabuswetan,2020,Bayam,0.0
+Cikedung,2020,Bayam,0.0
+Terisi,2020,Bayam,0.0
+Lelea,2020,Bayam,0.0
+Bangodua,2020,Bayam,20.0
+Tukdana,2020,Bayam,10.0
+Widasari,2020,Bayam,0.0
+Kertasemaya,2020,Bayam,0.0
+Sukagumiwang,2020,Bayam,0.0
+Krangkeng,2020,Bayam,0.0
+Karangampel,2020,Bayam,0.0
+Kedokan Bunder,2020,Bayam,0.0
+Juntinyuat,2020,Bayam,0.0
+Sliyeg,2020,Bayam,12.0
+Jatibarang,2020,Bayam,5.0
+Balongan,2020,Bayam,0.0
+Indramayu,2020,Bayam,0.0
+Sindang,2020,Bayam,0.0
+Cantigi,2020,Bayam,0.0
+Pasekan,2020,Bayam,0.0
+Lohbener,2020,Bayam,0.0
+Arahan,2020,Bayam,0.0
+Losarang,2020,Bayam,0.0
+Kandanghaur,2020,Bayam,0.0
+Bongas,2020,Bayam,0.0
+Anjatan,2020,Bayam,1.0
+Sukra,2020,Bayam,0.0
+Patrol,2020,Bayam,0.0
+Haurgeulis,2020,Blewah,0.0
+Gantar,2020,Blewah,0.0
+Kroya,2020,Blewah,5.0
+Gabuswetan,2020,Blewah,0.0
+Cikedung,2020,Blewah,0.0
+Terisi,2020,Blewah,0.0
+Lelea,2020,Blewah,0.0
+Bangodua,2020,Blewah,0.0
+Tukdana,2020,Blewah,6.0
+Widasari,2020,Blewah,0.0
+Kertasemaya,2020,Blewah,0.0
+Sukagumiwang,2020,Blewah,0.0
+Krangkeng,2020,Blewah,7.0
+Karangampel,2020,Blewah,0.0
+Kedokan Bunder,2020,Blewah,0.0
+Juntinyuat,2020,Blewah,0.0
+Sliyeg,2020,Blewah,0.0
+Jatibarang,2020,Blewah,0.0
+Balongan,2020,Blewah,0.0
+Indramayu,2020,Blewah,0.0
+Sindang,2020,Blewah,16.0
+Cantigi,2020,Blewah,0.0
+Pasekan,2020,Blewah,0.0
+Lohbener,2020,Blewah,0.0
+Arahan,2020,Blewah,0.0
+Losarang,2020,Blewah,0.0
+Kandanghaur,2020,Blewah,0.0
+Bongas,2020,Blewah,0.0
+Anjatan,2020,Blewah,0.0
+Sukra,2020,Blewah,0.0
+Patrol,2020,Blewah,0.0
+Haurgeulis,2020,Buncis,0.0
+Gantar,2020,Buncis,0.0
+Kroya,2020,Buncis,0.0
+Gabuswetan,2020,Buncis,0.0
+Cikedung,2020,Buncis,0.0
+Terisi,2020,Buncis,0.0
+Lelea,2020,Buncis,0.0
+Bangodua,2020,Buncis,0.0
+Tukdana,2020,Buncis,0.0
+Widasari,2020,Buncis,0.0
+Kertasemaya,2020,Buncis,0.0
+Sukagumiwang,2020,Buncis,0.0
+Krangkeng,2020,Buncis,0.0
+Karangampel,2020,Buncis,0.0
+Kedokan Bunder,2020,Buncis,0.0
+Juntinyuat,2020,Buncis,6.0
+Sliyeg,2020,Buncis,0.0
+Jatibarang,2020,Buncis,0.0
+Balongan,2020,Buncis,0.0
+Indramayu,2020,Buncis,0.0
+Sindang,2020,Buncis,0.0
+Cantigi,2020,Buncis,0.0
+Pasekan,2020,Buncis,0.0
+Lohbener,2020,Buncis,0.0
+Arahan,2020,Buncis,0.0
+Losarang,2020,Buncis,0.0
+Kandanghaur,2020,Buncis,0.0
+Bongas,2020,Buncis,0.0
+Anjatan,2020,Buncis,0.0
+Sukra,2020,Buncis,0.0
+Patrol,2020,Buncis,0.0
+Haurgeulis,2020,Cabai Besar,15.0
+Gantar,2020,Cabai Besar,126.0
+Kroya,2020,Cabai Besar,290.0
+Gabuswetan,2020,Cabai Besar,33.0
+Cikedung,2020,Cabai Besar,4.0
+Terisi,2020,Cabai Besar,14.0
+Lelea,2020,Cabai Besar,1.0
+Bangodua,2020,Cabai Besar,0.0
+Tukdana,2020,Cabai Besar,0.0
+Widasari,2020,Cabai Besar,4.0
+Kertasemaya,2020,Cabai Besar,0.0
+Sukagumiwang,2020,Cabai Besar,30.0
+Krangkeng,2020,Cabai Besar,1.0
+Karangampel,2020,Cabai Besar,4.0
+Kedokan Bunder,2020,Cabai Besar,0.0
+Juntinyuat,2020,Cabai Besar,0.0
+Sliyeg,2020,Cabai Besar,0.0
+Jatibarang,2020,Cabai Besar,0.0
+Balongan,2020,Cabai Besar,0.0
+Indramayu,2020,Cabai Besar,0.0
+Sindang,2020,Cabai Besar,0.0
+Cantigi,2020,Cabai Besar,0.0
+Pasekan,2020,Cabai Besar,0.0
+Lohbener,2020,Cabai Besar,0.0
+Arahan,2020,Cabai Besar,0.0
+Losarang,2020,Cabai Besar,5.0
+Kandanghaur,2020,Cabai Besar,2.0
+Bongas,2020,Cabai Besar,4.0
+Anjatan,2020,Cabai Besar,17.0
+Sukra,2020,Cabai Besar,0.0
+Patrol,2020,Cabai Besar,0.0
+Haurgeulis,2020,Cabai Rawit,0.0
+Gantar,2020,Cabai Rawit,0.0
+Kroya,2020,Cabai Rawit,0.0
+Gabuswetan,2020,Cabai Rawit,0.0
+Cikedung,2020,Cabai Rawit,0.0
+Terisi,2020,Cabai Rawit,0.0
+Lelea,2020,Cabai Rawit,0.0
+Bangodua,2020,Cabai Rawit,0.0
+Tukdana,2020,Cabai Rawit,0.0
+Widasari,2020,Cabai Rawit,0.0
+Kertasemaya,2020,Cabai Rawit,0.0
+Sukagumiwang,2020,Cabai Rawit,0.0
+Krangkeng,2020,Cabai Rawit,1.0
+Karangampel,2020,Cabai Rawit,2.0
+Kedokan Bunder,2020,Cabai Rawit,0.0
+Juntinyuat,2020,Cabai Rawit,5.0
+Sliyeg,2020,Cabai Rawit,13.0
+Jatibarang,2020,Cabai Rawit,8.0
+Balongan,2020,Cabai Rawit,0.0
+Indramayu,2020,Cabai Rawit,0.0
+Sindang,2020,Cabai Rawit,0.0
+Cantigi,2020,Cabai Rawit,1.0
+Pasekan,2020,Cabai Rawit,0.0
+Lohbener,2020,Cabai Rawit,0.0
+Arahan,2020,Cabai Rawit,0.0
+Losarang,2020,Cabai Rawit,2.0
+Kandanghaur,2020,Cabai Rawit,0.0
+Bongas,2020,Cabai Rawit,0.0
+Anjatan,2020,Cabai Rawit,12.0
+Sukra,2020,Cabai Rawit,0.0
+Patrol,2020,Cabai Rawit,0.0
+Haurgeulis,2020,Jamur,4.469
+Gantar,2020,Jamur,0.0
+Kroya,2020,Jamur,0.0
+Gabuswetan,2020,Jamur,380.0
+Cikedung,2020,Jamur,100.0
+Terisi,2020,Jamur,2.5
+Lelea,2020,Jamur,0.0
+Bangodua,2020,Jamur,0.0
+Tukdana,2020,Jamur,0.0
+Widasari,2020,Jamur,40.0
+Kertasemaya,2020,Jamur,33.93
+Sukagumiwang,2020,Jamur,790.0
+Krangkeng,2020,Jamur,0.0
+Karangampel,2020,Jamur,0.0
+Kedokan Bunder,2020,Jamur,0.0
+Juntinyuat,2020,Jamur,0.0
+Sliyeg,2020,Jamur,316.0
+Jatibarang,2020,Jamur,1.4
+Balongan,2020,Jamur,6.4
+Indramayu,2020,Jamur,0.0
+Sindang,2020,Jamur,0.0
+Cantigi,2020,Jamur,0.0
+Pasekan,2020,Jamur,0.0
+Lohbener,2020,Jamur,0.0
+Arahan,2020,Jamur,0.0
+Losarang,2020,Jamur,0.0
+Kandanghaur,2020,Jamur,0.0
+Bongas,2020,Jamur,530.0
+Anjatan,2020,Jamur,1.55
+Sukra,2020,Jamur,311.0
+Patrol,2020,Jamur,0.0
+Haurgeulis,2020,Kacang Merah,0.0
+Gantar,2020,Kacang Merah,0.0
+Kroya,2020,Kacang Merah,0.0
+Gabuswetan,2020,Kacang Merah,0.0
+Cikedung,2020,Kacang Merah,0.0
+Terisi,2020,Kacang Merah,0.0
+Lelea,2020,Kacang Merah,0.0
+Bangodua,2020,Kacang Merah,0.0
+Tukdana,2020,Kacang Merah,0.0
+Widasari,2020,Kacang Merah,0.0
+Kertasemaya,2020,Kacang Merah,0.0
+Sukagumiwang,2020,Kacang Merah,0.0
+Krangkeng,2020,Kacang Merah,0.0
+Karangampel,2020,Kacang Merah,0.0
+Kedokan Bunder,2020,Kacang Merah,0.0
+Juntinyuat,2020,Kacang Merah,0.0
+Sliyeg,2020,Kacang Merah,0.0
+Jatibarang,2020,Kacang Merah,0.0
+Balongan,2020,Kacang Merah,0.0
+Indramayu,2020,Kacang Merah,0.0
+Sindang,2020,Kacang Merah,0.0
+Cantigi,2020,Kacang Merah,0.0
+Pasekan,2020,Kacang Merah,0.0
+Lohbener,2020,Kacang Merah,0.0
+Arahan,2020,Kacang Merah,0.0
+Losarang,2020,Kacang Merah,0.0
+Kandanghaur,2020,Kacang Merah,0.0
+Bongas,2020,Kacang Merah,0.0
+Anjatan,2020,Kacang Merah,0.0
+Sukra,2020,Kacang Merah,0.0
+Patrol,2020,Kacang Merah,0.0
+Haurgeulis,2020,Kacang Panjang,0.0
+Gantar,2020,Kacang Panjang,4.0
+Kroya,2020,Kacang Panjang,14.0
+Gabuswetan,2020,Kacang Panjang,0.0
+Cikedung,2020,Kacang Panjang,13.0
+Terisi,2020,Kacang Panjang,8.0
+Lelea,2020,Kacang Panjang,3.0
+Bangodua,2020,Kacang Panjang,0.0
+Tukdana,2020,Kacang Panjang,15.0
+Widasari,2020,Kacang Panjang,0.0
+Kertasemaya,2020,Kacang Panjang,2.0
+Sukagumiwang,2020,Kacang Panjang,5.0
+Krangkeng,2020,Kacang Panjang,5.0
+Karangampel,2020,Kacang Panjang,6.0
+Kedokan Bunder,2020,Kacang Panjang,20.0
+Juntinyuat,2020,Kacang Panjang,18.0
+Sliyeg,2020,Kacang Panjang,11.0
+Jatibarang,2020,Kacang Panjang,20.0
+Balongan,2020,Kacang Panjang,4.0
+Indramayu,2020,Kacang Panjang,0.0
+Sindang,2020,Kacang Panjang,0.0
+Cantigi,2020,Kacang Panjang,2.0
+Pasekan,2020,Kacang Panjang,0.0
+Lohbener,2020,Kacang Panjang,0.0
+Arahan,2020,Kacang Panjang,0.0
+Losarang,2020,Kacang Panjang,8.0
+Kandanghaur,2020,Kacang Panjang,0.0
+Bongas,2020,Kacang Panjang,5.0
+Anjatan,2020,Kacang Panjang,6.0
+Sukra,2020,Kacang Panjang,0.0
+Patrol,2020,Kacang Panjang,0.0
+Haurgeulis,2020,Kangkung,0.0
+Gantar,2020,Kangkung,0.0
+Kroya,2020,Kangkung,0.0
+Gabuswetan,2020,Kangkung,0.0
+Cikedung,2020,Kangkung,0.0
+Terisi,2020,Kangkung,0.0
+Lelea,2020,Kangkung,0.0
+Bangodua,2020,Kangkung,20.0
+Tukdana,2020,Kangkung,10.0
+Widasari,2020,Kangkung,0.0
+Kertasemaya,2020,Kangkung,0.0
+Sukagumiwang,2020,Kangkung,0.0
+Krangkeng,2020,Kangkung,1.0
+Karangampel,2020,Kangkung,2.0
+Kedokan Bunder,2020,Kangkung,19.0
+Juntinyuat,2020,Kangkung,3.0
+Sliyeg,2020,Kangkung,0.0
+Jatibarang,2020,Kangkung,19.0
+Balongan,2020,Kangkung,0.0
+Indramayu,2020,Kangkung,0.0
+Sindang,2020,Kangkung,0.0
+Cantigi,2020,Kangkung,0.0
+Pasekan,2020,Kangkung,0.0
+Lohbener,2020,Kangkung,0.0
+Arahan,2020,Kangkung,0.0
+Losarang,2020,Kangkung,0.0
+Kandanghaur,2020,Kangkung,6.0
+Bongas,2020,Kangkung,0.0
+Anjatan,2020,Kangkung,2.0
+Sukra,2020,Kangkung,0.0
+Patrol,2020,Kangkung,0.0
+Haurgeulis,2020,Kembang Kol,0.0
+Gantar,2020,Kembang Kol,0.0
+Kroya,2020,Kembang Kol,0.0
+Gabuswetan,2020,Kembang Kol,0.0
+Cikedung,2020,Kembang Kol,0.0
+Terisi,2020,Kembang Kol,0.0
+Lelea,2020,Kembang Kol,0.0
+Bangodua,2020,Kembang Kol,0.0
+Tukdana,2020,Kembang Kol,0.0
+Widasari,2020,Kembang Kol,0.0
+Kertasemaya,2020,Kembang Kol,0.0
+Sukagumiwang,2020,Kembang Kol,0.0
+Krangkeng,2020,Kembang Kol,0.0
+Karangampel,2020,Kembang Kol,4.0
+Kedokan Bunder,2020,Kembang Kol,13.0
+Juntinyuat,2020,Kembang Kol,25.0
+Sliyeg,2020,Kembang Kol,0.0
+Jatibarang,2020,Kembang Kol,0.0
+Balongan,2020,Kembang Kol,0.0
+Indramayu,2020,Kembang Kol,0.0
+Sindang,2020,Kembang Kol,0.0
+Cantigi,2020,Kembang Kol,0.0
+Pasekan,2020,Kembang Kol,0.0
+Lohbener,2020,Kembang Kol,0.0
+Arahan,2020,Kembang Kol,0.0
+Losarang,2020,Kembang Kol,1.0
+Kandanghaur,2020,Kembang Kol,0.0
+Bongas,2020,Kembang Kol,0.0
+Anjatan,2020,Kembang Kol,0.0
+Sukra,2020,Kembang Kol,0.0
+Patrol,2020,Kembang Kol,0.0
+Haurgeulis,2020,Kentang,0.0
+Gantar,2020,Kentang,0.0
+Kroya,2020,Kentang,0.0
+Gabuswetan,2020,Kentang,0.0
+Cikedung,2020,Kentang,0.0
+Terisi,2020,Kentang,0.0
+Lelea,2020,Kentang,0.0
+Bangodua,2020,Kentang,0.0
+Tukdana,2020,Kentang,0.0
+Widasari,2020,Kentang,0.0
+Kertasemaya,2020,Kentang,0.0
+Sukagumiwang,2020,Kentang,0.0
+Krangkeng,2020,Kentang,0.0
+Karangampel,2020,Kentang,0.0
+Kedokan Bunder,2020,Kentang,0.0
+Juntinyuat,2020,Kentang,0.0
+Sliyeg,2020,Kentang,0.0
+Jatibarang,2020,Kentang,0.0
+Balongan,2020,Kentang,0.0
+Indramayu,2020,Kentang,0.0
+Sindang,2020,Kentang,0.0
+Cantigi,2020,Kentang,0.0
+Pasekan,2020,Kentang,0.0
+Lohbener,2020,Kentang,0.0
+Arahan,2020,Kentang,0.0
+Losarang,2020,Kentang,0.0
+Kandanghaur,2020,Kentang,0.0
+Bongas,2020,Kentang,0.0
+Anjatan,2020,Kentang,0.0
+Sukra,2020,Kentang,0.0
+Patrol,2020,Kentang,0.0
+Haurgeulis,2020,Ketimun,0.0
+Gantar,2020,Ketimun,4.0
+Kroya,2020,Ketimun,7.0
+Gabuswetan,2020,Ketimun,0.0
+Cikedung,2020,Ketimun,13.0
+Terisi,2020,Ketimun,13.0
+Lelea,2020,Ketimun,4.0
+Bangodua,2020,Ketimun,0.0
+Tukdana,2020,Ketimun,56.0
+Widasari,2020,Ketimun,0.0
+Kertasemaya,2020,Ketimun,5.0
+Sukagumiwang,2020,Ketimun,6.0
+Krangkeng,2020,Ketimun,2.0
+Karangampel,2020,Ketimun,2.0
+Kedokan Bunder,2020,Ketimun,14.0
+Juntinyuat,2020,Ketimun,16.0
+Sliyeg,2020,Ketimun,15.0
+Jatibarang,2020,Ketimun,11.0
+Balongan,2020,Ketimun,4.0
+Indramayu,2020,Ketimun,0.0
+Sindang,2020,Ketimun,0.0
+Cantigi,2020,Ketimun,2.0
+Pasekan,2020,Ketimun,0.0
+Lohbener,2020,Ketimun,0.0
+Arahan,2020,Ketimun,0.0
+Losarang,2020,Ketimun,1.0
+Kandanghaur,2020,Ketimun,0.0
+Bongas,2020,Ketimun,3.0
+Anjatan,2020,Ketimun,11.0
+Sukra,2020,Ketimun,0.0
+Patrol,2020,Ketimun,0.0
+Haurgeulis,2020,Kubis,0.0
+Gantar,2020,Kubis,0.0
+Kroya,2020,Kubis,0.0
+Gabuswetan,2020,Kubis,0.0
+Cikedung,2020,Kubis,0.0
+Terisi,2020,Kubis,0.0
+Lelea,2020,Kubis,0.0
+Bangodua,2020,Kubis,0.0
+Tukdana,2020,Kubis,0.0
+Widasari,2020,Kubis,0.0
+Kertasemaya,2020,Kubis,0.0
+Sukagumiwang,2020,Kubis,0.0
+Krangkeng,2020,Kubis,0.0
+Karangampel,2020,Kubis,0.0
+Kedokan Bunder,2020,Kubis,0.0
+Juntinyuat,2020,Kubis,0.0
+Sliyeg,2020,Kubis,0.0
+Jatibarang,2020,Kubis,0.0
+Balongan,2020,Kubis,0.0
+Indramayu,2020,Kubis,0.0
+Sindang,2020,Kubis,0.0
+Cantigi,2020,Kubis,0.0
+Pasekan,2020,Kubis,0.0
+Lohbener,2020,Kubis,0.0
+Arahan,2020,Kubis,0.0
+Losarang,2020,Kubis,0.0
+Kandanghaur,2020,Kubis,0.0
+Bongas,2020,Kubis,0.0
+Anjatan,2020,Kubis,0.0
+Sukra,2020,Kubis,0.0
+Patrol,2020,Kubis,0.0
+Haurgeulis,2020,Labu Siam,0.0
+Gantar,2020,Labu Siam,0.0
+Kroya,2020,Labu Siam,0.0
+Gabuswetan,2020,Labu Siam,0.0
+Cikedung,2020,Labu Siam,0.0
+Terisi,2020,Labu Siam,0.0
+Lelea,2020,Labu Siam,0.0
+Bangodua,2020,Labu Siam,0.0
+Tukdana,2020,Labu Siam,0.0
+Widasari,2020,Labu Siam,0.0
+Kertasemaya,2020,Labu Siam,0.0
+Sukagumiwang,2020,Labu Siam,0.0
+Krangkeng,2020,Labu Siam,0.0
+Karangampel,2020,Labu Siam,0.0
+Kedokan Bunder,2020,Labu Siam,0.0
+Juntinyuat,2020,Labu Siam,11.0
+Sliyeg,2020,Labu Siam,0.0
+Jatibarang,2020,Labu Siam,0.0
+Balongan,2020,Labu Siam,0.0
+Indramayu,2020,Labu Siam,0.0
+Sindang,2020,Labu Siam,0.0
+Cantigi,2020,Labu Siam,0.0
+Pasekan,2020,Labu Siam,0.0
+Lohbener,2020,Labu Siam,0.0
+Arahan,2020,Labu Siam,0.0
+Losarang,2020,Labu Siam,0.0
+Kandanghaur,2020,Labu Siam,0.0
+Bongas,2020,Labu Siam,0.0
+Anjatan,2020,Labu Siam,0.0
+Sukra,2020,Labu Siam,0.0
+Patrol,2020,Labu Siam,0.0
+Haurgeulis,2020,Lobak,0.0
+Gantar,2020,Lobak,0.0
+Kroya,2020,Lobak,0.0
+Gabuswetan,2020,Lobak,0.0
+Cikedung,2020,Lobak,0.0
+Terisi,2020,Lobak,0.0
+Lelea,2020,Lobak,0.0
+Bangodua,2020,Lobak,0.0
+Tukdana,2020,Lobak,0.0
+Widasari,2020,Lobak,0.0
+Kertasemaya,2020,Lobak,0.0
+Sukagumiwang,2020,Lobak,0.0
+Krangkeng,2020,Lobak,0.0
+Karangampel,2020,Lobak,0.0
+Kedokan Bunder,2020,Lobak,0.0
+Juntinyuat,2020,Lobak,6.0
+Sliyeg,2020,Lobak,0.0
+Jatibarang,2020,Lobak,0.0
+Balongan,2020,Lobak,0.0
+Indramayu,2020,Lobak,0.0
+Sindang,2020,Lobak,0.0
+Cantigi,2020,Lobak,0.0
+Pasekan,2020,Lobak,0.0
+Lohbener,2020,Lobak,0.0
+Arahan,2020,Lobak,0.0
+Losarang,2020,Lobak,0.0
+Kandanghaur,2020,Lobak,0.0
+Bongas,2020,Lobak,0.0
+Anjatan,2020,Lobak,0.0
+Sukra,2020,Lobak,0.0
+Patrol,2020,Lobak,0.0
+Haurgeulis,2020,Melon,0.0
+Gantar,2020,Melon,0.0
+Kroya,2020,Melon,0.0
+Gabuswetan,2020,Melon,0.0
+Cikedung,2020,Melon,0.0
+Terisi,2020,Melon,0.0
+Lelea,2020,Melon,0.0
+Bangodua,2020,Melon,0.0
+Tukdana,2020,Melon,0.0
+Widasari,2020,Melon,0.0
+Kertasemaya,2020,Melon,0.0
+Sukagumiwang,2020,Melon,0.0
+Krangkeng,2020,Melon,3.0
+Karangampel,2020,Melon,0.0
+Kedokan Bunder,2020,Melon,0.0
+Juntinyuat,2020,Melon,0.0
+Sliyeg,2020,Melon,0.0
+Jatibarang,2020,Melon,0.0
+Balongan,2020,Melon,0.0
+Indramayu,2020,Melon,0.0
+Sindang,2020,Melon,0.0
+Cantigi,2020,Melon,0.0
+Pasekan,2020,Melon,0.0
+Lohbener,2020,Melon,0.0
+Arahan,2020,Melon,0.0
+Losarang,2020,Melon,0.0
+Kandanghaur,2020,Melon,0.0
+Bongas,2020,Melon,0.0
+Anjatan,2020,Melon,0.0
+Sukra,2020,Melon,0.0
+Patrol,2020,Melon,0.0
+Haurgeulis,2020,Paprika,0.0
+Gantar,2020,Paprika,0.0
+Kroya,2020,Paprika,0.0
+Gabuswetan,2020,Paprika,0.0
+Cikedung,2020,Paprika,0.0
+Terisi,2020,Paprika,0.0
+Lelea,2020,Paprika,0.0
+Bangodua,2020,Paprika,0.0
+Tukdana,2020,Paprika,0.0
+Widasari,2020,Paprika,0.0
+Kertasemaya,2020,Paprika,0.0
+Sukagumiwang,2020,Paprika,0.0
+Krangkeng,2020,Paprika,0.0
+Karangampel,2020,Paprika,0.0
+Kedokan Bunder,2020,Paprika,0.0
+Juntinyuat,2020,Paprika,0.0
+Sliyeg,2020,Paprika,0.0
+Jatibarang,2020,Paprika,0.0
+Balongan,2020,Paprika,0.0
+Indramayu,2020,Paprika,0.0
+Sindang,2020,Paprika,0.0
+Cantigi,2020,Paprika,0.0
+Pasekan,2020,Paprika,0.0
+Lohbener,2020,Paprika,0.0
+Arahan,2020,Paprika,0.0
+Losarang,2020,Paprika,0.0
+Kandanghaur,2020,Paprika,0.0
+Bongas,2020,Paprika,0.0
+Anjatan,2020,Paprika,0.0
+Sukra,2020,Paprika,0.0
+Patrol,2020,Paprika,0.0
+Haurgeulis,2020,Petsai/Sawi,0.0
+Gantar,2020,Petsai/Sawi,0.0
+Kroya,2020,Petsai/Sawi,0.0
+Gabuswetan,2020,Petsai/Sawi,0.0
+Cikedung,2020,Petsai/Sawi,0.0
+Terisi,2020,Petsai/Sawi,0.0
+Lelea,2020,Petsai/Sawi,0.0
+Bangodua,2020,Petsai/Sawi,0.0
+Tukdana,2020,Petsai/Sawi,0.0
+Widasari,2020,Petsai/Sawi,0.0
+Kertasemaya,2020,Petsai/Sawi,0.0
+Sukagumiwang,2020,Petsai/Sawi,0.0
+Krangkeng,2020,Petsai/Sawi,7.0
+Karangampel,2020,Petsai/Sawi,1.0
+Kedokan Bunder,2020,Petsai/Sawi,14.0
+Juntinyuat,2020,Petsai/Sawi,12.0
+Sliyeg,2020,Petsai/Sawi,0.0
+Jatibarang,2020,Petsai/Sawi,0.0
+Balongan,2020,Petsai/Sawi,0.0
+Indramayu,2020,Petsai/Sawi,0.0
+Sindang,2020,Petsai/Sawi,0.0
+Cantigi,2020,Petsai/Sawi,0.0
+Pasekan,2020,Petsai/Sawi,0.0
+Lohbener,2020,Petsai/Sawi,0.0
+Arahan,2020,Petsai/Sawi,0.0
+Losarang,2020,Petsai/Sawi,1.0
+Kandanghaur,2020,Petsai/Sawi,0.0
+Bongas,2020,Petsai/Sawi,0.0
+Anjatan,2020,Petsai/Sawi,0.0
+Sukra,2020,Petsai/Sawi,0.0
+Patrol,2020,Petsai/Sawi,0.0
+Haurgeulis,2020,Semangka,0.0
+Gantar,2020,Semangka,3.0
+Kroya,2020,Semangka,25.0
+Gabuswetan,2020,Semangka,0.0
+Cikedung,2020,Semangka,15.0
+Terisi,2020,Semangka,0.0
+Lelea,2020,Semangka,50.0
+Bangodua,2020,Semangka,0.0
+Tukdana,2020,Semangka,29.0
+Widasari,2020,Semangka,25.0
+Kertasemaya,2020,Semangka,0.0
+Sukagumiwang,2020,Semangka,0.0
+Krangkeng,2020,Semangka,7.0
+Karangampel,2020,Semangka,9.0
+Kedokan Bunder,2020,Semangka,0.0
+Juntinyuat,2020,Semangka,61.0
+Sliyeg,2020,Semangka,0.0
+Jatibarang,2020,Semangka,0.0
+Balongan,2020,Semangka,0.0
+Indramayu,2020,Semangka,0.0
+Sindang,2020,Semangka,13.0
+Cantigi,2020,Semangka,0.0
+Pasekan,2020,Semangka,0.0
+Lohbener,2020,Semangka,0.0
+Arahan,2020,Semangka,0.0
+Losarang,2020,Semangka,0.0
+Kandanghaur,2020,Semangka,5.0
+Bongas,2020,Semangka,0.0
+Anjatan,2020,Semangka,0.0
+Sukra,2020,Semangka,0.0
+Patrol,2020,Semangka,0.0
+Haurgeulis,2020,Stroberi,0.0
+Gantar,2020,Stroberi,0.0
+Kroya,2020,Stroberi,0.0
+Gabuswetan,2020,Stroberi,0.0
+Cikedung,2020,Stroberi,0.0
+Terisi,2020,Stroberi,0.0
+Lelea,2020,Stroberi,0.0
+Bangodua,2020,Stroberi,0.0
+Tukdana,2020,Stroberi,0.0
+Widasari,2020,Stroberi,0.0
+Kertasemaya,2020,Stroberi,0.0
+Sukagumiwang,2020,Stroberi,0.0
+Krangkeng,2020,Stroberi,0.0
+Karangampel,2020,Stroberi,0.0
+Kedokan Bunder,2020,Stroberi,0.0
+Juntinyuat,2020,Stroberi,0.0
+Sliyeg,2020,Stroberi,0.0
+Jatibarang,2020,Stroberi,0.0
+Balongan,2020,Stroberi,0.0
+Indramayu,2020,Stroberi,0.0
+Sindang,2020,Stroberi,0.0
+Cantigi,2020,Stroberi,0.0
+Pasekan,2020,Stroberi,0.0
+Lohbener,2020,Stroberi,0.0
+Arahan,2020,Stroberi,0.0
+Losarang,2020,Stroberi,0.0
+Kandanghaur,2020,Stroberi,0.0
+Bongas,2020,Stroberi,0.0
+Anjatan,2020,Stroberi,0.0
+Sukra,2020,Stroberi,0.0
+Patrol,2020,Stroberi,0.0
+Haurgeulis,2020,Terung,0.0
+Gantar,2020,Terung,1.0
+Kroya,2020,Terung,4.0
+Gabuswetan,2020,Terung,0.0
+Cikedung,2020,Terung,9.0
+Terisi,2020,Terung,7.0
+Lelea,2020,Terung,2.0
+Bangodua,2020,Terung,0.0
+Tukdana,2020,Terung,0.0
+Widasari,2020,Terung,0.0
+Kertasemaya,2020,Terung,0.0
+Sukagumiwang,2020,Terung,2.0
+Krangkeng,2020,Terung,6.0
+Karangampel,2020,Terung,4.0
+Kedokan Bunder,2020,Terung,9.0
+Juntinyuat,2020,Terung,13.0
+Sliyeg,2020,Terung,15.0
+Jatibarang,2020,Terung,9.0
+Balongan,2020,Terung,8.0
+Indramayu,2020,Terung,0.0
+Sindang,2020,Terung,0.0
+Cantigi,2020,Terung,3.0
+Pasekan,2020,Terung,0.0
+Lohbener,2020,Terung,0.0
+Arahan,2020,Terung,0.0
+Losarang,2020,Terung,4.0
+Kandanghaur,2020,Terung,0.0
+Bongas,2020,Terung,4.0
+Anjatan,2020,Terung,6.0
+Sukra,2020,Terung,0.0
+Patrol,2020,Terung,0.0
+Haurgeulis,2020,Tomat,0.0
+Gantar,2020,Tomat,0.0
+Kroya,2020,Tomat,0.0
+Gabuswetan,2020,Tomat,11.0
+Cikedung,2020,Tomat,0.0
+Terisi,2020,Tomat,0.0
+Lelea,2020,Tomat,0.0
+Bangodua,2020,Tomat,0.0
+Tukdana,2020,Tomat,0.0
+Widasari,2020,Tomat,0.0
+Kertasemaya,2020,Tomat,0.0
+Sukagumiwang,2020,Tomat,0.0
+Krangkeng,2020,Tomat,0.0
+Karangampel,2020,Tomat,3.0
+Kedokan Bunder,2020,Tomat,0.0
+Juntinyuat,2020,Tomat,14.0
+Sliyeg,2020,Tomat,0.0
+Jatibarang,2020,Tomat,0.0
+Balongan,2020,Tomat,0.0
+Indramayu,2020,Tomat,0.0
+Sindang,2020,Tomat,0.0
+Cantigi,2020,Tomat,0.0
+Pasekan,2020,Tomat,0.0
+Lohbener,2020,Tomat,0.0
+Arahan,2020,Tomat,0.0
+Losarang,2020,Tomat,2.0
+Kandanghaur,2020,Tomat,2.0
+Bongas,2020,Tomat,3.0
+Anjatan,2020,Tomat,9.0
+Sukra,2020,Tomat,0.0
+Patrol,2020,Tomat,0.0
+Haurgeulis,2020,Wortel,0.0
+Gantar,2020,Wortel,0.0
+Kroya,2020,Wortel,0.0
+Gabuswetan,2020,Wortel,0.0
+Cikedung,2020,Wortel,0.0
+Terisi,2020,Wortel,0.0
+Lelea,2020,Wortel,0.0
+Bangodua,2020,Wortel,0.0
+Tukdana,2020,Wortel,0.0
+Widasari,2020,Wortel,0.0
+Kertasemaya,2020,Wortel,0.0
+Sukagumiwang,2020,Wortel,0.0
+Krangkeng,2020,Wortel,0.0
+Karangampel,2020,Wortel,0.0
+Kedokan Bunder,2020,Wortel,0.0
+Juntinyuat,2020,Wortel,0.0
+Sliyeg,2020,Wortel,0.0
+Jatibarang,2020,Wortel,0.0
+Balongan,2020,Wortel,0.0
+Indramayu,2020,Wortel,0.0
+Sindang,2020,Wortel,0.0
+Cantigi,2020,Wortel,0.0
+Pasekan,2020,Wortel,0.0
+Lohbener,2020,Wortel,0.0
+Arahan,2020,Wortel,0.0
+Losarang,2020,Wortel,0.0
+Kandanghaur,2020,Wortel,0.0
+Bongas,2020,Wortel,0.0
+Anjatan,2020,Wortel,0.0
+Sukra,2020,Wortel,0.0
+Patrol,2020,Wortel,0.0
+Haurgeulis,2021,Bawang Daun,0.0
+Gantar,2021,Bawang Daun,0.0
+Kroya,2021,Bawang Daun,0.0
+Gabuswetan,2021,Bawang Daun,0.0
+Cikedung,2021,Bawang Daun,0.0
+Terisi,2021,Bawang Daun,0.0
+Lelea,2021,Bawang Daun,0.0
+Bangodua,2021,Bawang Daun,0.0
+Tukdana,2021,Bawang Daun,0.0
+Widasari,2021,Bawang Daun,0.0
+Kertasemaya,2021,Bawang Daun,3.0
+Sukagumiwang,2021,Bawang Daun,0.0
+Krangkeng,2021,Bawang Daun,0.0
+Karangampel,2021,Bawang Daun,0.0
+Kedokan Bunder,2021,Bawang Daun,0.0
+Juntinyuat,2021,Bawang Daun,0.0
+Sliyeg,2021,Bawang Daun,0.0
+Jatibarang,2021,Bawang Daun,0.0
+Balongan,2021,Bawang Daun,0.0
+Indramayu,2021,Bawang Daun,0.0
+Sindang,2021,Bawang Daun,0.0
+Cantigi,2021,Bawang Daun,0.0
+Pasekan,2021,Bawang Daun,0.0
+Lohbener,2021,Bawang Daun,0.0
+Arahan,2021,Bawang Daun,0.0
+Losarang,2021,Bawang Daun,0.0
+Kandanghaur,2021,Bawang Daun,0.0
+Bongas,2021,Bawang Daun,0.0
+Anjatan,2021,Bawang Daun,0.0
+Sukra,2021,Bawang Daun,0.0
+Patrol,2021,Bawang Daun,0.0
+Haurgeulis,2021,Bawang Merah,0.0
+Gantar,2021,Bawang Merah,0.0
+Kroya,2021,Bawang Merah,0.0
+Gabuswetan,2021,Bawang Merah,0.0
+Cikedung,2021,Bawang Merah,0.0
+Terisi,2021,Bawang Merah,0.0
+Lelea,2021,Bawang Merah,0.0
+Bangodua,2021,Bawang Merah,1.0
+Tukdana,2021,Bawang Merah,0.0
+Widasari,2021,Bawang Merah,5.0
+Kertasemaya,2021,Bawang Merah,0.0
+Sukagumiwang,2021,Bawang Merah,0.0
+Krangkeng,2021,Bawang Merah,13.0
+Karangampel,2021,Bawang Merah,4.0
+Kedokan Bunder,2021,Bawang Merah,0.0
+Juntinyuat,2021,Bawang Merah,24.0
+Sliyeg,2021,Bawang Merah,0.0
+Jatibarang,2021,Bawang Merah,0.0
+Balongan,2021,Bawang Merah,0.0
+Indramayu,2021,Bawang Merah,0.0
+Sindang,2021,Bawang Merah,0.0
+Cantigi,2021,Bawang Merah,0.0
+Pasekan,2021,Bawang Merah,0.0
+Lohbener,2021,Bawang Merah,0.0
+Arahan,2021,Bawang Merah,0.0
+Losarang,2021,Bawang Merah,14.0
+Kandanghaur,2021,Bawang Merah,0.0
+Bongas,2021,Bawang Merah,22.0
+Anjatan,2021,Bawang Merah,71.0
+Sukra,2021,Bawang Merah,0.0
+Patrol,2021,Bawang Merah,29.0
+Haurgeulis,2021,Bawang Putih,0.0
+Gantar,2021,Bawang Putih,0.0
+Kroya,2021,Bawang Putih,0.0
+Gabuswetan,2021,Bawang Putih,0.0
+Cikedung,2021,Bawang Putih,0.0
+Terisi,2021,Bawang Putih,0.0
+Lelea,2021,Bawang Putih,0.0
+Bangodua,2021,Bawang Putih,0.0
+Tukdana,2021,Bawang Putih,0.0
+Widasari,2021,Bawang Putih,0.0
+Kertasemaya,2021,Bawang Putih,0.0
+Sukagumiwang,2021,Bawang Putih,0.0
+Krangkeng,2021,Bawang Putih,0.0
+Karangampel,2021,Bawang Putih,0.0
+Kedokan Bunder,2021,Bawang Putih,0.0
+Juntinyuat,2021,Bawang Putih,0.0
+Sliyeg,2021,Bawang Putih,0.0
+Jatibarang,2021,Bawang Putih,0.0
+Balongan,2021,Bawang Putih,0.0
+Indramayu,2021,Bawang Putih,0.0
+Sindang,2021,Bawang Putih,0.0
+Cantigi,2021,Bawang Putih,0.0
+Pasekan,2021,Bawang Putih,0.0
+Lohbener,2021,Bawang Putih,0.0
+Arahan,2021,Bawang Putih,0.0
+Losarang,2021,Bawang Putih,0.0
+Kandanghaur,2021,Bawang Putih,0.0
+Bongas,2021,Bawang Putih,0.0
+Anjatan,2021,Bawang Putih,0.0
+Sukra,2021,Bawang Putih,0.0
+Patrol,2021,Bawang Putih,0.0
+Haurgeulis,2021,Bayam,0.0
+Gantar,2021,Bayam,0.0
+Kroya,2021,Bayam,0.0
+Gabuswetan,2021,Bayam,0.0
+Cikedung,2021,Bayam,0.0
+Terisi,2021,Bayam,0.0
+Lelea,2021,Bayam,0.0
+Bangodua,2021,Bayam,53.0
+Tukdana,2021,Bayam,0.0
+Widasari,2021,Bayam,0.0
+Kertasemaya,2021,Bayam,11.0
+Sukagumiwang,2021,Bayam,0.0
+Krangkeng,2021,Bayam,0.0
+Karangampel,2021,Bayam,0.0
+Kedokan Bunder,2021,Bayam,0.0
+Juntinyuat,2021,Bayam,0.0
+Sliyeg,2021,Bayam,14.0
+Jatibarang,2021,Bayam,17.0
+Balongan,2021,Bayam,0.0
+Indramayu,2021,Bayam,0.0
+Sindang,2021,Bayam,0.0
+Cantigi,2021,Bayam,0.0
+Pasekan,2021,Bayam,0.0
+Lohbener,2021,Bayam,0.0
+Arahan,2021,Bayam,0.0
+Losarang,2021,Bayam,0.0
+Kandanghaur,2021,Bayam,0.0
+Bongas,2021,Bayam,8.0
+Anjatan,2021,Bayam,7.0
+Sukra,2021,Bayam,0.0
+Patrol,2021,Bayam,0.0
+Haurgeulis,2021,Buncis,0.0
+Gantar,2021,Buncis,0.0
+Kroya,2021,Buncis,0.0
+Gabuswetan,2021,Buncis,0.0
+Cikedung,2021,Buncis,0.0
+Terisi,2021,Buncis,0.0
+Lelea,2021,Buncis,0.0
+Bangodua,2021,Buncis,0.0
+Tukdana,2021,Buncis,0.0
+Widasari,2021,Buncis,0.0
+Kertasemaya,2021,Buncis,0.0
+Sukagumiwang,2021,Buncis,0.0
+Krangkeng,2021,Buncis,0.0
+Karangampel,2021,Buncis,0.0
+Kedokan Bunder,2021,Buncis,0.0
+Juntinyuat,2021,Buncis,24.0
+Sliyeg,2021,Buncis,0.0
+Jatibarang,2021,Buncis,0.0
+Balongan,2021,Buncis,0.0
+Indramayu,2021,Buncis,0.0
+Sindang,2021,Buncis,0.0
+Cantigi,2021,Buncis,0.0
+Pasekan,2021,Buncis,0.0
+Lohbener,2021,Buncis,0.0
+Arahan,2021,Buncis,0.0
+Losarang,2021,Buncis,0.0
+Kandanghaur,2021,Buncis,0.0
+Bongas,2021,Buncis,0.0
+Anjatan,2021,Buncis,0.0
+Sukra,2021,Buncis,0.0
+Patrol,2021,Buncis,0.0
+Haurgeulis,2021,Cabai Rawit,0.0
+Gantar,2021,Cabai Rawit,0.0
+Kroya,2021,Cabai Rawit,0.0
+Gabuswetan,2021,Cabai Rawit,0.0
+Cikedung,2021,Cabai Rawit,0.0
+Terisi,2021,Cabai Rawit,0.0
+Lelea,2021,Cabai Rawit,0.0
+Bangodua,2021,Cabai Rawit,6.0
+Tukdana,2021,Cabai Rawit,0.0
+Widasari,2021,Cabai Rawit,0.0
+Kertasemaya,2021,Cabai Rawit,3.0
+Sukagumiwang,2021,Cabai Rawit,0.0
+Krangkeng,2021,Cabai Rawit,1.0
+Karangampel,2021,Cabai Rawit,1.0
+Kedokan Bunder,2021,Cabai Rawit,0.0
+Juntinyuat,2021,Cabai Rawit,15.0
+Sliyeg,2021,Cabai Rawit,17.0
+Jatibarang,2021,Cabai Rawit,18.0
+Balongan,2021,Cabai Rawit,0.0
+Indramayu,2021,Cabai Rawit,0.0
+Sindang,2021,Cabai Rawit,0.0
+Cantigi,2021,Cabai Rawit,0.0
+Pasekan,2021,Cabai Rawit,0.0
+Lohbener,2021,Cabai Rawit,0.0
+Arahan,2021,Cabai Rawit,0.0
+Losarang,2021,Cabai Rawit,0.0
+Kandanghaur,2021,Cabai Rawit,0.0
+Bongas,2021,Cabai Rawit,10.0
+Anjatan,2021,Cabai Rawit,9.0
+Sukra,2021,Cabai Rawit,3.0
+Patrol,2021,Cabai Rawit,0.0
+Haurgeulis,2021,Kacang Panjang,0.0
+Gantar,2021,Kacang Panjang,21.0
+Kroya,2021,Kacang Panjang,7.0
+Gabuswetan,2021,Kacang Panjang,7.0
+Cikedung,2021,Kacang Panjang,9.0
+Terisi,2021,Kacang Panjang,4.0
+Lelea,2021,Kacang Panjang,4.0
+Bangodua,2021,Kacang Panjang,0.0
+Tukdana,2021,Kacang Panjang,2.0
+Widasari,2021,Kacang Panjang,8.0
+Kertasemaya,2021,Kacang Panjang,5.0
+Sukagumiwang,2021,Kacang Panjang,4.0
+Krangkeng,2021,Kacang Panjang,12.0
+Karangampel,2021,Kacang Panjang,1.0
+Kedokan Bunder,2021,Kacang Panjang,12.0
+Juntinyuat,2021,Kacang Panjang,25.0
+Sliyeg,2021,Kacang Panjang,17.0
+Jatibarang,2021,Kacang Panjang,22.0
+Balongan,2021,Kacang Panjang,0.0
+Indramayu,2021,Kacang Panjang,0.0
+Sindang,2021,Kacang Panjang,0.0
+Cantigi,2021,Kacang Panjang,0.0
+Pasekan,2021,Kacang Panjang,0.0
+Lohbener,2021,Kacang Panjang,0.0
+Arahan,2021,Kacang Panjang,0.0
+Losarang,2021,Kacang Panjang,17.0
+Kandanghaur,2021,Kacang Panjang,1.0
+Bongas,2021,Kacang Panjang,7.0
+Anjatan,2021,Kacang Panjang,12.0
+Sukra,2021,Kacang Panjang,0.0
+Patrol,2021,Kacang Panjang,0.0
+Haurgeulis,2021,Kangkung,0.0
+Gantar,2021,Kangkung,0.0
+Kroya,2021,Kangkung,0.0
+Gabuswetan,2021,Kangkung,4.0
+Cikedung,2021,Kangkung,0.0
+Terisi,2021,Kangkung,0.0
+Lelea,2021,Kangkung,0.0
+Bangodua,2021,Kangkung,62.0
+Tukdana,2021,Kangkung,2.0
+Widasari,2021,Kangkung,0.0
+Kertasemaya,2021,Kangkung,9.0
+Sukagumiwang,2021,Kangkung,0.0
+Krangkeng,2021,Kangkung,0.0
+Karangampel,2021,Kangkung,2.0
+Kedokan Bunder,2021,Kangkung,5.0
+Juntinyuat,2021,Kangkung,6.0
+Sliyeg,2021,Kangkung,0.0
+Jatibarang,2021,Kangkung,19.0
+Balongan,2021,Kangkung,0.0
+Indramayu,2021,Kangkung,0.0
+Sindang,2021,Kangkung,0.0
+Cantigi,2021,Kangkung,0.0
+Pasekan,2021,Kangkung,0.0
+Lohbener,2021,Kangkung,0.0
+Arahan,2021,Kangkung,0.0
+Losarang,2021,Kangkung,0.0
+Kandanghaur,2021,Kangkung,2.0
+Bongas,2021,Kangkung,13.0
+Anjatan,2021,Kangkung,9.0
+Sukra,2021,Kangkung,0.0
+Patrol,2021,Kangkung,0.0
+Haurgeulis,2021,Kembang Kol,0.0
+Gantar,2021,Kembang Kol,0.0
+Kroya,2021,Kembang Kol,0.0
+Gabuswetan,2021,Kembang Kol,0.0
+Cikedung,2021,Kembang Kol,0.0
+Terisi,2021,Kembang Kol,0.0
+Lelea,2021,Kembang Kol,0.0
+Bangodua,2021,Kembang Kol,1.0
+Tukdana,2021,Kembang Kol,0.0
+Widasari,2021,Kembang Kol,2.0
+Kertasemaya,2021,Kembang Kol,0.0
+Sukagumiwang,2021,Kembang Kol,0.0
+Krangkeng,2021,Kembang Kol,1.0
+Karangampel,2021,Kembang Kol,1.0
+Kedokan Bunder,2021,Kembang Kol,11.0
+Juntinyuat,2021,Kembang Kol,23.0
+Sliyeg,2021,Kembang Kol,0.0
+Jatibarang,2021,Kembang Kol,0.0
+Balongan,2021,Kembang Kol,0.0
+Indramayu,2021,Kembang Kol,0.0
+Sindang,2021,Kembang Kol,0.0
+Cantigi,2021,Kembang Kol,0.0
+Pasekan,2021,Kembang Kol,0.0
+Lohbener,2021,Kembang Kol,0.0
+Arahan,2021,Kembang Kol,0.0
+Losarang,2021,Kembang Kol,0.0
+Kandanghaur,2021,Kembang Kol,0.0
+Bongas,2021,Kembang Kol,0.0
+Anjatan,2021,Kembang Kol,0.0
+Sukra,2021,Kembang Kol,0.0
+Patrol,2021,Kembang Kol,0.0
+Haurgeulis,2021,Kentang,0.0
+Gantar,2021,Kentang,0.0
+Kroya,2021,Kentang,0.0
+Gabuswetan,2021,Kentang,0.0
+Cikedung,2021,Kentang,0.0
+Terisi,2021,Kentang,0.0
+Lelea,2021,Kentang,0.0
+Bangodua,2021,Kentang,0.0
+Tukdana,2021,Kentang,0.0
+Widasari,2021,Kentang,0.0
+Kertasemaya,2021,Kentang,0.0
+Sukagumiwang,2021,Kentang,0.0
+Krangkeng,2021,Kentang,0.0
+Karangampel,2021,Kentang,0.0
+Kedokan Bunder,2021,Kentang,0.0
+Juntinyuat,2021,Kentang,0.0
+Sliyeg,2021,Kentang,0.0
+Jatibarang,2021,Kentang,0.0
+Balongan,2021,Kentang,0.0
+Indramayu,2021,Kentang,0.0
+Sindang,2021,Kentang,0.0
+Cantigi,2021,Kentang,0.0
+Pasekan,2021,Kentang,0.0
+Lohbener,2021,Kentang,0.0
+Arahan,2021,Kentang,0.0
+Losarang,2021,Kentang,0.0
+Kandanghaur,2021,Kentang,0.0
+Bongas,2021,Kentang,0.0
+Anjatan,2021,Kentang,0.0
+Sukra,2021,Kentang,0.0
+Patrol,2021,Kentang,0.0
+Haurgeulis,2021,Ketimun,0.0
+Gantar,2021,Ketimun,23.0
+Kroya,2021,Ketimun,7.0
+Gabuswetan,2021,Ketimun,8.0
+Cikedung,2021,Ketimun,10.0
+Terisi,2021,Ketimun,15.0
+Lelea,2021,Ketimun,2.0
+Bangodua,2021,Ketimun,0.0
+Tukdana,2021,Ketimun,15.0
+Widasari,2021,Ketimun,5.0
+Kertasemaya,2021,Ketimun,6.0
+Sukagumiwang,2021,Ketimun,4.0
+Krangkeng,2021,Ketimun,17.0
+Karangampel,2021,Ketimun,1.0
+Kedokan Bunder,2021,Ketimun,4.0
+Juntinyuat,2021,Ketimun,6.0
+Sliyeg,2021,Ketimun,18.0
+Jatibarang,2021,Ketimun,20.0
+Balongan,2021,Ketimun,0.0
+Indramayu,2021,Ketimun,0.0
+Sindang,2021,Ketimun,0.0
+Cantigi,2021,Ketimun,0.0
+Pasekan,2021,Ketimun,0.0
+Lohbener,2021,Ketimun,0.0
+Arahan,2021,Ketimun,0.0
+Losarang,2021,Ketimun,1.0
+Kandanghaur,2021,Ketimun,0.0
+Bongas,2021,Ketimun,12.0
+Anjatan,2021,Ketimun,9.0
+Sukra,2021,Ketimun,0.0
+Patrol,2021,Ketimun,0.0
+Haurgeulis,2021,Kubis,0.0
+Gantar,2021,Kubis,0.0
+Kroya,2021,Kubis,0.0
+Gabuswetan,2021,Kubis,2.0
+Cikedung,2021,Kubis,0.0
+Terisi,2021,Kubis,0.0
+Lelea,2021,Kubis,0.0
+Bangodua,2021,Kubis,0.0
+Tukdana,2021,Kubis,0.0
+Widasari,2021,Kubis,0.0
+Kertasemaya,2021,Kubis,0.0
+Sukagumiwang,2021,Kubis,0.0
+Krangkeng,2021,Kubis,0.0
+Karangampel,2021,Kubis,0.0
+Kedokan Bunder,2021,Kubis,0.0
+Juntinyuat,2021,Kubis,0.0
+Sliyeg,2021,Kubis,0.0
+Jatibarang,2021,Kubis,0.0
+Balongan,2021,Kubis,0.0
+Indramayu,2021,Kubis,0.0
+Sindang,2021,Kubis,0.0
+Cantigi,2021,Kubis,0.0
+Pasekan,2021,Kubis,0.0
+Lohbener,2021,Kubis,0.0
+Arahan,2021,Kubis,0.0
+Losarang,2021,Kubis,0.0
+Kandanghaur,2021,Kubis,0.0
+Bongas,2021,Kubis,0.0
+Anjatan,2021,Kubis,0.0
+Sukra,2021,Kubis,0.0
+Patrol,2021,Kubis,0.0
+Haurgeulis,2021,Labu Siam,0.0
+Gantar,2021,Labu Siam,0.0
+Kroya,2021,Labu Siam,0.0
+Gabuswetan,2021,Labu Siam,0.0
+Cikedung,2021,Labu Siam,0.0
+Terisi,2021,Labu Siam,0.0
+Lelea,2021,Labu Siam,0.0
+Bangodua,2021,Labu Siam,0.0
+Tukdana,2021,Labu Siam,0.0
+Widasari,2021,Labu Siam,0.0
+Kertasemaya,2021,Labu Siam,0.0
+Sukagumiwang,2021,Labu Siam,0.0
+Krangkeng,2021,Labu Siam,0.0
+Karangampel,2021,Labu Siam,0.0
+Kedokan Bunder,2021,Labu Siam,0.0
+Juntinyuat,2021,Labu Siam,26.0
+Sliyeg,2021,Labu Siam,0.0
+Jatibarang,2021,Labu Siam,0.0
+Balongan,2021,Labu Siam,0.0
+Indramayu,2021,Labu Siam,0.0
+Sindang,2021,Labu Siam,0.0
+Cantigi,2021,Labu Siam,0.0
+Pasekan,2021,Labu Siam,0.0
+Lohbener,2021,Labu Siam,0.0
+Arahan,2021,Labu Siam,0.0
+Losarang,2021,Labu Siam,0.0
+Kandanghaur,2021,Labu Siam,0.0
+Bongas,2021,Labu Siam,0.0
+Anjatan,2021,Labu Siam,0.0
+Sukra,2021,Labu Siam,0.0
+Patrol,2021,Labu Siam,0.0
+Haurgeulis,2021,Melon,0.0
+Gantar,2021,Melon,0.0
+Kroya,2021,Melon,0.0
+Gabuswetan,2021,Melon,0.0
+Cikedung,2021,Melon,10.0
+Terisi,2021,Melon,0.0
+Lelea,2021,Melon,0.0
+Bangodua,2021,Melon,0.0
+Tukdana,2021,Melon,0.0
+Widasari,2021,Melon,0.0
+Kertasemaya,2021,Melon,0.0
+Sukagumiwang,2021,Melon,0.0
+Krangkeng,2021,Melon,2.0
+Karangampel,2021,Melon,0.0
+Kedokan Bunder,2021,Melon,0.0
+Juntinyuat,2021,Melon,8.0
+Sliyeg,2021,Melon,0.0
+Jatibarang,2021,Melon,0.0
+Balongan,2021,Melon,0.0
+Indramayu,2021,Melon,0.0
+Sindang,2021,Melon,0.0
+Cantigi,2021,Melon,0.0
+Pasekan,2021,Melon,0.0
+Lohbener,2021,Melon,0.0
+Arahan,2021,Melon,0.0
+Losarang,2021,Melon,0.0
+Kandanghaur,2021,Melon,0.0
+Bongas,2021,Melon,0.0
+Anjatan,2021,Melon,0.0
+Sukra,2021,Melon,0.0
+Patrol,2021,Melon,0.0
+Haurgeulis,2021,Paprika,0.0
+Gantar,2021,Paprika,0.0
+Kroya,2021,Paprika,0.0
+Gabuswetan,2021,Paprika,0.0
+Cikedung,2021,Paprika,0.0
+Terisi,2021,Paprika,0.0
+Lelea,2021,Paprika,0.0
+Bangodua,2021,Paprika,0.0
+Tukdana,2021,Paprika,0.0
+Widasari,2021,Paprika,0.0
+Kertasemaya,2021,Paprika,0.0
+Sukagumiwang,2021,Paprika,0.0
+Krangkeng,2021,Paprika,0.0
+Karangampel,2021,Paprika,0.0
+Kedokan Bunder,2021,Paprika,0.0
+Juntinyuat,2021,Paprika,0.0
+Sliyeg,2021,Paprika,0.0
+Jatibarang,2021,Paprika,0.0
+Balongan,2021,Paprika,0.0
+Indramayu,2021,Paprika,0.0
+Sindang,2021,Paprika,0.0
+Cantigi,2021,Paprika,0.0
+Pasekan,2021,Paprika,0.0
+Lohbener,2021,Paprika,0.0
+Arahan,2021,Paprika,0.0
+Losarang,2021,Paprika,0.0
+Kandanghaur,2021,Paprika,0.0
+Bongas,2021,Paprika,0.0
+Anjatan,2021,Paprika,0.0
+Sukra,2021,Paprika,0.0
+Patrol,2021,Paprika,0.0
+Haurgeulis,2021,Petsai/Sawi,0.0
+Gantar,2021,Petsai/Sawi,0.0
+Kroya,2021,Petsai/Sawi,0.0
+Gabuswetan,2021,Petsai/Sawi,3.0
+Cikedung,2021,Petsai/Sawi,0.0
+Terisi,2021,Petsai/Sawi,0.0
+Lelea,2021,Petsai/Sawi,0.0
+Bangodua,2021,Petsai/Sawi,2.0
+Tukdana,2021,Petsai/Sawi,0.0
+Widasari,2021,Petsai/Sawi,9.0
+Kertasemaya,2021,Petsai/Sawi,12.0
+Sukagumiwang,2021,Petsai/Sawi,0.0
+Krangkeng,2021,Petsai/Sawi,0.0
+Karangampel,2021,Petsai/Sawi,0.0
+Kedokan Bunder,2021,Petsai/Sawi,8.0
+Juntinyuat,2021,Petsai/Sawi,36.0
+Sliyeg,2021,Petsai/Sawi,0.0
+Jatibarang,2021,Petsai/Sawi,0.0
+Balongan,2021,Petsai/Sawi,0.0
+Indramayu,2021,Petsai/Sawi,0.0
+Sindang,2021,Petsai/Sawi,0.0
+Cantigi,2021,Petsai/Sawi,0.0
+Pasekan,2021,Petsai/Sawi,0.0
+Lohbener,2021,Petsai/Sawi,0.0
+Arahan,2021,Petsai/Sawi,0.0
+Losarang,2021,Petsai/Sawi,2.0
+Kandanghaur,2021,Petsai/Sawi,0.0
+Bongas,2021,Petsai/Sawi,3.0
+Anjatan,2021,Petsai/Sawi,5.0
+Sukra,2021,Petsai/Sawi,0.0
+Patrol,2021,Petsai/Sawi,0.0
+Haurgeulis,2021,Semangka,0.0
+Gantar,2021,Semangka,0.0
+Kroya,2021,Semangka,0.0
+Gabuswetan,2021,Semangka,0.0
+Cikedung,2021,Semangka,0.0
+Terisi,2021,Semangka,50.0
+Lelea,2021,Semangka,10.0
+Bangodua,2021,Semangka,2.0
+Tukdana,2021,Semangka,0.0
+Widasari,2021,Semangka,0.0
+Kertasemaya,2021,Semangka,0.0
+Sukagumiwang,2021,Semangka,0.0
+Krangkeng,2021,Semangka,7.0
+Karangampel,2021,Semangka,4.0
+Kedokan Bunder,2021,Semangka,3.0
+Juntinyuat,2021,Semangka,23.0
+Sliyeg,2021,Semangka,0.0
+Jatibarang,2021,Semangka,0.0
+Balongan,2021,Semangka,0.0
+Indramayu,2021,Semangka,2.0
+Sindang,2021,Semangka,0.0
+Cantigi,2021,Semangka,0.0
+Pasekan,2021,Semangka,0.0
+Lohbener,2021,Semangka,0.0
+Arahan,2021,Semangka,0.0
+Losarang,2021,Semangka,0.0
+Kandanghaur,2021,Semangka,0.0
+Bongas,2021,Semangka,0.0
+Anjatan,2021,Semangka,0.0
+Sukra,2021,Semangka,0.0
+Patrol,2021,Semangka,0.0
+Haurgeulis,2021,Stroberi,0.0
+Gantar,2021,Stroberi,0.0
+Kroya,2021,Stroberi,0.0
+Gabuswetan,2021,Stroberi,0.0
+Cikedung,2021,Stroberi,0.0
+Terisi,2021,Stroberi,0.0
+Lelea,2021,Stroberi,0.0
+Bangodua,2021,Stroberi,0.0
+Tukdana,2021,Stroberi,0.0
+Widasari,2021,Stroberi,0.0
+Kertasemaya,2021,Stroberi,0.0
+Sukagumiwang,2021,Stroberi,0.0
+Krangkeng,2021,Stroberi,0.0
+Karangampel,2021,Stroberi,0.0
+Kedokan Bunder,2021,Stroberi,0.0
+Juntinyuat,2021,Stroberi,0.0
+Sliyeg,2021,Stroberi,0.0
+Jatibarang,2021,Stroberi,0.0
+Balongan,2021,Stroberi,0.0
+Indramayu,2021,Stroberi,0.0
+Sindang,2021,Stroberi,0.0
+Cantigi,2021,Stroberi,0.0
+Pasekan,2021,Stroberi,0.0
+Lohbener,2021,Stroberi,0.0
+Arahan,2021,Stroberi,0.0
+Losarang,2021,Stroberi,0.0
+Kandanghaur,2021,Stroberi,0.0
+Bongas,2021,Stroberi,0.0
+Anjatan,2021,Stroberi,0.0
+Sukra,2021,Stroberi,0.0
+Patrol,2021,Stroberi,0.0
+Haurgeulis,2021,Terung,0.0
+Gantar,2021,Terung,6.0
+Kroya,2021,Terung,3.0
+Gabuswetan,2021,Terung,8.0
+Cikedung,2021,Terung,6.0
+Terisi,2021,Terung,5.0
+Lelea,2021,Terung,2.0
+Bangodua,2021,Terung,0.0
+Tukdana,2021,Terung,0.0
+Widasari,2021,Terung,5.0
+Kertasemaya,2021,Terung,5.0
+Sukagumiwang,2021,Terung,2.0
+Krangkeng,2021,Terung,10.0
+Karangampel,2021,Terung,1.0
+Kedokan Bunder,2021,Terung,3.0
+Juntinyuat,2021,Terung,25.0
+Sliyeg,2021,Terung,15.0
+Jatibarang,2021,Terung,16.0
+Balongan,2021,Terung,0.0
+Indramayu,2021,Terung,0.0
+Sindang,2021,Terung,0.0
+Cantigi,2021,Terung,0.0
+Pasekan,2021,Terung,0.0
+Lohbener,2021,Terung,0.0
+Arahan,2021,Terung,0.0
+Losarang,2021,Terung,2.0
+Kandanghaur,2021,Terung,0.0
+Bongas,2021,Terung,10.0
+Anjatan,2021,Terung,13.0
+Sukra,2021,Terung,0.0
+Patrol,2021,Terung,0.0
+Haurgeulis,2021,Tomat,0.0
+Gantar,2021,Tomat,0.0
+Kroya,2021,Tomat,6.0
+Gabuswetan,2021,Tomat,0.0
+Cikedung,2021,Tomat,0.0
+Terisi,2021,Tomat,0.0
+Lelea,2021,Tomat,0.0
+Bangodua,2021,Tomat,0.0
+Tukdana,2021,Tomat,0.0
+Widasari,2021,Tomat,7.0
+Kertasemaya,2021,Tomat,6.0
+Sukagumiwang,2021,Tomat,0.0
+Krangkeng,2021,Tomat,5.0
+Karangampel,2021,Tomat,1.0
+Kedokan Bunder,2021,Tomat,0.0
+Juntinyuat,2021,Tomat,23.0
+Sliyeg,2021,Tomat,0.0
+Jatibarang,2021,Tomat,0.0
+Balongan,2021,Tomat,0.0
+Indramayu,2021,Tomat,0.0
+Sindang,2021,Tomat,0.0
+Cantigi,2021,Tomat,0.0
+Pasekan,2021,Tomat,0.0
+Lohbener,2021,Tomat,0.0
+Arahan,2021,Tomat,0.0
+Losarang,2021,Tomat,0.0
+Kandanghaur,2021,Tomat,0.0
+Bongas,2021,Tomat,7.0
+Anjatan,2021,Tomat,14.0
+Sukra,2021,Tomat,0.0
+Patrol,2021,Tomat,0.0
+Haurgeulis,2021,Wortel,0.0
+Gantar,2021,Wortel,0.0
+Kroya,2021,Wortel,0.0
+Gabuswetan,2021,Wortel,0.0
+Cikedung,2021,Wortel,0.0
+Terisi,2021,Wortel,0.0
+Lelea,2021,Wortel,0.0
+Bangodua,2021,Wortel,0.0
+Tukdana,2021,Wortel,0.0
+Widasari,2021,Wortel,0.0
+Kertasemaya,2021,Wortel,0.0
+Sukagumiwang,2021,Wortel,0.0
+Krangkeng,2021,Wortel,0.0
+Karangampel,2021,Wortel,0.0
+Kedokan Bunder,2021,Wortel,0.0
+Juntinyuat,2021,Wortel,0.0
+Sliyeg,2021,Wortel,0.0
+Jatibarang,2021,Wortel,0.0
+Balongan,2021,Wortel,0.0
+Indramayu,2021,Wortel,0.0
+Sindang,2021,Wortel,0.0
+Cantigi,2021,Wortel,0.0
+Pasekan,2021,Wortel,0.0
+Lohbener,2021,Wortel,0.0
+Arahan,2021,Wortel,0.0
+Losarang,2021,Wortel,0.0
+Kandanghaur,2021,Wortel,0.0
+Bongas,2021,Wortel,0.0
+Anjatan,2021,Wortel,0.0
+Sukra,2021,Wortel,0.0
+Patrol,2021,Wortel,0.0
+Haurgeulis,2021,Cabai Besar/TW/Teropong,0.0
+Gantar,2021,Cabai Besar/TW/Teropong,300.0
+Kroya,2021,Cabai Besar/TW/Teropong,305.0
+Gabuswetan,2021,Cabai Besar/TW/Teropong,150.0
+Cikedung,2021,Cabai Besar/TW/Teropong,2.0
+Terisi,2021,Cabai Besar/TW/Teropong,15.0
+Lelea,2021,Cabai Besar/TW/Teropong,2.0
+Bangodua,2021,Cabai Besar/TW/Teropong,0.0
+Tukdana,2021,Cabai Besar/TW/Teropong,0.0
+Widasari,2021,Cabai Besar/TW/Teropong,0.0
+Kertasemaya,2021,Cabai Besar/TW/Teropong,7.0
+Sukagumiwang,2021,Cabai Besar/TW/Teropong,30.0
+Krangkeng,2021,Cabai Besar/TW/Teropong,0.0
+Karangampel,2021,Cabai Besar/TW/Teropong,3.0
+Kedokan Bunder,2021,Cabai Besar/TW/Teropong,0.0
+Juntinyuat,2021,Cabai Besar/TW/Teropong,0.0
+Sliyeg,2021,Cabai Besar/TW/Teropong,0.0
+Jatibarang,2021,Cabai Besar/TW/Teropong,0.0
+Balongan,2021,Cabai Besar/TW/Teropong,0.0
+Indramayu,2021,Cabai Besar/TW/Teropong,0.0
+Sindang,2021,Cabai Besar/TW/Teropong,0.0
+Cantigi,2021,Cabai Besar/TW/Teropong,0.0
+Pasekan,2021,Cabai Besar/TW/Teropong,0.0
+Lohbener,2021,Cabai Besar/TW/Teropong,0.0
+Arahan,2021,Cabai Besar/TW/Teropong,0.0
+Losarang,2021,Cabai Besar/TW/Teropong,3.0
+Kandanghaur,2021,Cabai Besar/TW/Teropong,0.0
+Bongas,2021,Cabai Besar/TW/Teropong,8.0
+Anjatan,2021,Cabai Besar/TW/Teropong,14.0
+Sukra,2021,Cabai Besar/TW/Teropong,0.0
+Patrol,2021,Cabai Besar/TW/Teropong,0.0
+Haurgeulis,2021,Cabai Keriting,0.0
+Gantar,2021,Cabai Keriting,20.0
+Kroya,2021,Cabai Keriting,0.0
+Gabuswetan,2021,Cabai Keriting,0.0
+Cikedung,2021,Cabai Keriting,0.0
+Terisi,2021,Cabai Keriting,0.0
+Lelea,2021,Cabai Keriting,0.0
+Bangodua,2021,Cabai Keriting,0.0
+Tukdana,2021,Cabai Keriting,0.0
+Widasari,2021,Cabai Keriting,0.0
+Kertasemaya,2021,Cabai Keriting,0.0
+Sukagumiwang,2021,Cabai Keriting,0.0
+Krangkeng,2021,Cabai Keriting,0.0
+Karangampel,2021,Cabai Keriting,0.0
+Kedokan Bunder,2021,Cabai Keriting,0.0
+Juntinyuat,2021,Cabai Keriting,0.0
+Sliyeg,2021,Cabai Keriting,0.0
+Jatibarang,2021,Cabai Keriting,0.0
+Balongan,2021,Cabai Keriting,0.0
+Indramayu,2021,Cabai Keriting,0.0
+Sindang,2021,Cabai Keriting,0.0
+Cantigi,2021,Cabai Keriting,0.0
+Pasekan,2021,Cabai Keriting,0.0
+Lohbener,2021,Cabai Keriting,0.0
+Arahan,2021,Cabai Keriting,0.0
+Losarang,2021,Cabai Keriting,0.0
+Kandanghaur,2021,Cabai Keriting,0.0
+Bongas,2021,Cabai Keriting,0.0
+Anjatan,2021,Cabai Keriting,0.0
+Sukra,2021,Cabai Keriting,0.0
+Patrol,2021,Cabai Keriting,0.0
+Haurgeulis,2021,Jamur tiram,27.7
+Gantar,2021,Jamur tiram,0.0
+Kroya,2021,Jamur tiram,60.0
+Gabuswetan,2021,Jamur tiram,680.0
+Cikedung,2021,Jamur tiram,190.0
+Terisi,2021,Jamur tiram,2.0
+Lelea,2021,Jamur tiram,0.0
+Bangodua,2021,Jamur tiram,0.0
+Tukdana,2021,Jamur tiram,0.0
+Widasari,2021,Jamur tiram,200.0
+Kertasemaya,2021,Jamur tiram,5.45
+Sukagumiwang,2021,Jamur tiram,570.0
+Krangkeng,2021,Jamur tiram,0.0
+Karangampel,2021,Jamur tiram,128.0
+Kedokan Bunder,2021,Jamur tiram,0.0
+Juntinyuat,2021,Jamur tiram,0.0
+Sliyeg,2021,Jamur tiram,176.0
+Jatibarang,2021,Jamur tiram,0.0
+Balongan,2021,Jamur tiram,0.0
+Indramayu,2021,Jamur tiram,0.0
+Sindang,2021,Jamur tiram,0.0
+Cantigi,2021,Jamur tiram,0.0
+Pasekan,2021,Jamur tiram,0.0
+Lohbener,2021,Jamur tiram,0.0
+Arahan,2021,Jamur tiram,0.0
+Losarang,2021,Jamur tiram,0.0
+Kandanghaur,2021,Jamur tiram,0.0
+Bongas,2021,Jamur tiram,660.0
+Anjatan,2021,Jamur tiram,550.0
+Sukra,2021,Jamur tiram,1.051
+Patrol,2021,Jamur tiram,510.0
+Haurgeulis,2021,Jamur Merang,0.0
+Gantar,2021,Jamur Merang,0.0
+Kroya,2021,Jamur Merang,0.0
+Gabuswetan,2021,Jamur Merang,0.0
+Cikedung,2021,Jamur Merang,0.0
+Terisi,2021,Jamur Merang,0.0
+Lelea,2021,Jamur Merang,0.0
+Bangodua,2021,Jamur Merang,0.0
+Tukdana,2021,Jamur Merang,0.0
+Widasari,2021,Jamur Merang,0.0
+Kertasemaya,2021,Jamur Merang,22.85
+Sukagumiwang,2021,Jamur Merang,115.0
+Krangkeng,2021,Jamur Merang,0.0
+Karangampel,2021,Jamur Merang,0.0
+Kedokan Bunder,2021,Jamur Merang,0.0
+Juntinyuat,2021,Jamur Merang,0.0
+Sliyeg,2021,Jamur Merang,0.0
+Jatibarang,2021,Jamur Merang,0.0
+Balongan,2021,Jamur Merang,0.0
+Indramayu,2021,Jamur Merang,0.0
+Sindang,2021,Jamur Merang,0.0
+Cantigi,2021,Jamur Merang,0.0
+Pasekan,2021,Jamur Merang,0.0
+Lohbener,2021,Jamur Merang,0.0
+Arahan,2021,Jamur Merang,0.0
+Losarang,2021,Jamur Merang,0.0
+Kandanghaur,2021,Jamur Merang,0.0
+Bongas,2021,Jamur Merang,0.0
+Anjatan,2021,Jamur Merang,0.0
+Sukra,2021,Jamur Merang,0.0
+Patrol,2021,Jamur Merang,0.0
+Haurgeulis,2021,Jamur Lainnya,0.0
+Gantar,2021,Jamur Lainnya,0.0
+Kroya,2021,Jamur Lainnya,0.0
+Gabuswetan,2021,Jamur Lainnya,0.0
+Cikedung,2021,Jamur Lainnya,0.0
+Terisi,2021,Jamur Lainnya,0.0
+Lelea,2021,Jamur Lainnya,0.0
+Bangodua,2021,Jamur Lainnya,0.0
+Tukdana,2021,Jamur Lainnya,0.0
+Widasari,2021,Jamur Lainnya,0.0
+Kertasemaya,2021,Jamur Lainnya,0.0
+Sukagumiwang,2021,Jamur Lainnya,0.0
+Krangkeng,2021,Jamur Lainnya,0.0
+Karangampel,2021,Jamur Lainnya,0.0
+Kedokan Bunder,2021,Jamur Lainnya,0.0
+Juntinyuat,2021,Jamur Lainnya,0.0
+Sliyeg,2021,Jamur Lainnya,0.0
+Jatibarang,2021,Jamur Lainnya,0.0
+Balongan,2021,Jamur Lainnya,0.0
+Indramayu,2021,Jamur Lainnya,0.0
+Sindang,2021,Jamur Lainnya,0.0
+Cantigi,2021,Jamur Lainnya,0.0
+Pasekan,2021,Jamur Lainnya,0.0
+Lohbener,2021,Jamur Lainnya,0.0
+Arahan,2021,Jamur Lainnya,0.0
+Losarang,2021,Jamur Lainnya,0.0
+Kandanghaur,2021,Jamur Lainnya,0.0
+Bongas,2021,Jamur Lainnya,0.0
+Anjatan,2021,Jamur Lainnya,0.0
+Sukra,2021,Jamur Lainnya,0.0
+Patrol,2021,Jamur Lainnya,0.0
+Haurgeulis,2022,Bawang Daun,0.0
+Gantar,2022,Bawang Daun,0.0
+Kroya,2022,Bawang Daun,0.0
+Gabuswetan,2022,Bawang Daun,0.0
+Cikedung,2022,Bawang Daun,0.0
+Terisi,2022,Bawang Daun,0.0
+Lelea,2022,Bawang Daun,0.0
+Bangodua,2022,Bawang Daun,0.0
+Tukdana,2022,Bawang Daun,0.0
+Widasari,2022,Bawang Daun,0.0
+Kertasemaya,2022,Bawang Daun,5.0
+Sukagumiwang,2022,Bawang Daun,0.0
+Krangkeng,2022,Bawang Daun,0.0
+Karangampel,2022,Bawang Daun,0.0
+Kedokan Bunder,2022,Bawang Daun,0.0
+Juntinyuat,2022,Bawang Daun,0.0
+Sliyeg,2022,Bawang Daun,0.0
+Jatibarang,2022,Bawang Daun,0.0
+Balongan,2022,Bawang Daun,0.0
+Indramayu,2022,Bawang Daun,0.0
+Sindang,2022,Bawang Daun,0.0
+Cantigi,2022,Bawang Daun,0.0
+Pasekan,2022,Bawang Daun,0.0
+Lohbener,2022,Bawang Daun,0.0
+Arahan,2022,Bawang Daun,0.0
+Losarang,2022,Bawang Daun,0.0
+Kandanghaur,2022,Bawang Daun,0.0
+Bongas,2022,Bawang Daun,0.0
+Anjatan,2022,Bawang Daun,0.0
+Sukra,2022,Bawang Daun,0.0
+Patrol,2022,Bawang Daun,0.0
+Haurgeulis,2022,Bawang Merah,0.0
+Gantar,2022,Bawang Merah,0.0
+Kroya,2022,Bawang Merah,0.0
+Gabuswetan,2022,Bawang Merah,0.0
+Cikedung,2022,Bawang Merah,0.0
+Terisi,2022,Bawang Merah,0.0
+Lelea,2022,Bawang Merah,0.0
+Bangodua,2022,Bawang Merah,1.0
+Tukdana,2022,Bawang Merah,1.0
+Widasari,2022,Bawang Merah,1.0
+Kertasemaya,2022,Bawang Merah,0.0
+Sukagumiwang,2022,Bawang Merah,0.0
+Krangkeng,2022,Bawang Merah,78.0
+Karangampel,2022,Bawang Merah,3.0
+Kedokan Bunder,2022,Bawang Merah,0.0
+Juntinyuat,2022,Bawang Merah,16.0
+Sliyeg,2022,Bawang Merah,0.0
+Jatibarang,2022,Bawang Merah,0.0
+Balongan,2022,Bawang Merah,0.0
+Indramayu,2022,Bawang Merah,0.0
+Sindang,2022,Bawang Merah,0.0
+Cantigi,2022,Bawang Merah,0.0
+Pasekan,2022,Bawang Merah,0.0
+Lohbener,2022,Bawang Merah,0.0
+Arahan,2022,Bawang Merah,0.0
+Losarang,2022,Bawang Merah,7.0
+Kandanghaur,2022,Bawang Merah,0.0
+Bongas,2022,Bawang Merah,5.0
+Anjatan,2022,Bawang Merah,29.0
+Sukra,2022,Bawang Merah,0.0
+Patrol,2022,Bawang Merah,13.0
+Haurgeulis,2022,Bawang Putih,0.0
+Gantar,2022,Bawang Putih,0.0
+Kroya,2022,Bawang Putih,0.0
+Gabuswetan,2022,Bawang Putih,0.0
+Cikedung,2022,Bawang Putih,0.0
+Terisi,2022,Bawang Putih,0.0
+Lelea,2022,Bawang Putih,0.0
+Bangodua,2022,Bawang Putih,0.0
+Tukdana,2022,Bawang Putih,0.0
+Widasari,2022,Bawang Putih,0.0
+Kertasemaya,2022,Bawang Putih,0.0
+Sukagumiwang,2022,Bawang Putih,0.0
+Krangkeng,2022,Bawang Putih,0.0
+Karangampel,2022,Bawang Putih,0.0
+Kedokan Bunder,2022,Bawang Putih,0.0
+Juntinyuat,2022,Bawang Putih,0.0
+Sliyeg,2022,Bawang Putih,0.0
+Jatibarang,2022,Bawang Putih,0.0
+Balongan,2022,Bawang Putih,0.0
+Indramayu,2022,Bawang Putih,0.0
+Sindang,2022,Bawang Putih,0.0
+Cantigi,2022,Bawang Putih,0.0
+Pasekan,2022,Bawang Putih,0.0
+Lohbener,2022,Bawang Putih,0.0
+Arahan,2022,Bawang Putih,0.0
+Losarang,2022,Bawang Putih,0.0
+Kandanghaur,2022,Bawang Putih,0.0
+Bongas,2022,Bawang Putih,0.0
+Anjatan,2022,Bawang Putih,0.0
+Sukra,2022,Bawang Putih,0.0
+Patrol,2022,Bawang Putih,0.0
+Haurgeulis,2022,Bayam,0.0
+Gantar,2022,Bayam,0.0
+Kroya,2022,Bayam,0.0
+Gabuswetan,2022,Bayam,0.0
+Cikedung,2022,Bayam,0.0
+Terisi,2022,Bayam,0.0
+Lelea,2022,Bayam,0.0
+Bangodua,2022,Bayam,4.0
+Tukdana,2022,Bayam,1.0
+Widasari,2022,Bayam,0.0
+Kertasemaya,2022,Bayam,9.0
+Sukagumiwang,2022,Bayam,0.0
+Krangkeng,2022,Bayam,0.0
+Karangampel,2022,Bayam,0.0
+Kedokan Bunder,2022,Bayam,0.0
+Juntinyuat,2022,Bayam,0.0
+Sliyeg,2022,Bayam,16.0
+Jatibarang,2022,Bayam,20.0
+Balongan,2022,Bayam,0.0
+Indramayu,2022,Bayam,0.0
+Sindang,2022,Bayam,0.0
+Cantigi,2022,Bayam,0.0
+Pasekan,2022,Bayam,0.0
+Lohbener,2022,Bayam,0.0
+Arahan,2022,Bayam,0.0
+Losarang,2022,Bayam,0.0
+Kandanghaur,2022,Bayam,0.0
+Bongas,2022,Bayam,14.0
+Anjatan,2022,Bayam,15.0
+Sukra,2022,Bayam,0.0
+Patrol,2022,Bayam,0.0
+Haurgeulis,2022,Buncis,0.0
+Gantar,2022,Buncis,0.0
+Kroya,2022,Buncis,0.0
+Gabuswetan,2022,Buncis,0.0
+Cikedung,2022,Buncis,0.0
+Terisi,2022,Buncis,0.0
+Lelea,2022,Buncis,0.0
+Bangodua,2022,Buncis,0.0
+Tukdana,2022,Buncis,0.0
+Widasari,2022,Buncis,1.0
+Kertasemaya,2022,Buncis,0.0
+Sukagumiwang,2022,Buncis,0.0
+Krangkeng,2022,Buncis,0.0
+Karangampel,2022,Buncis,0.0
+Kedokan Bunder,2022,Buncis,0.0
+Juntinyuat,2022,Buncis,11.0
+Sliyeg,2022,Buncis,0.0
+Jatibarang,2022,Buncis,0.0
+Balongan,2022,Buncis,0.0
+Indramayu,2022,Buncis,0.0
+Sindang,2022,Buncis,0.0
+Cantigi,2022,Buncis,0.0
+Pasekan,2022,Buncis,0.0
+Lohbener,2022,Buncis,0.0
+Arahan,2022,Buncis,0.0
+Losarang,2022,Buncis,0.0
+Kandanghaur,2022,Buncis,0.0
+Bongas,2022,Buncis,0.0
+Anjatan,2022,Buncis,0.0
+Sukra,2022,Buncis,0.0
+Patrol,2022,Buncis,0.0
+Haurgeulis,2022,Cabai Rawit,0.0
+Gantar,2022,Cabai Rawit,155.0
+Kroya,2022,Cabai Rawit,0.0
+Gabuswetan,2022,Cabai Rawit,0.0
+Cikedung,2022,Cabai Rawit,0.0
+Terisi,2022,Cabai Rawit,0.0
+Lelea,2022,Cabai Rawit,0.0
+Bangodua,2022,Cabai Rawit,0.0
+Tukdana,2022,Cabai Rawit,2.0
+Widasari,2022,Cabai Rawit,5.0
+Kertasemaya,2022,Cabai Rawit,1.0
+Sukagumiwang,2022,Cabai Rawit,0.0
+Krangkeng,2022,Cabai Rawit,3.0
+Karangampel,2022,Cabai Rawit,1.0
+Kedokan Bunder,2022,Cabai Rawit,1.0
+Juntinyuat,2022,Cabai Rawit,8.0
+Sliyeg,2022,Cabai Rawit,20.0
+Jatibarang,2022,Cabai Rawit,23.0
+Balongan,2022,Cabai Rawit,0.0
+Indramayu,2022,Cabai Rawit,0.0
+Sindang,2022,Cabai Rawit,19.0
+Cantigi,2022,Cabai Rawit,0.0
+Pasekan,2022,Cabai Rawit,0.0
+Lohbener,2022,Cabai Rawit,0.0
+Arahan,2022,Cabai Rawit,0.0
+Losarang,2022,Cabai Rawit,0.0
+Kandanghaur,2022,Cabai Rawit,0.0
+Bongas,2022,Cabai Rawit,9.0
+Anjatan,2022,Cabai Rawit,10.0
+Sukra,2022,Cabai Rawit,0.0
+Patrol,2022,Cabai Rawit,0.0
+Haurgeulis,2022,Kacang Panjang,0.0
+Gantar,2022,Kacang Panjang,10.0
+Kroya,2022,Kacang Panjang,5.0
+Gabuswetan,2022,Kacang Panjang,7.0
+Cikedung,2022,Kacang Panjang,12.0
+Terisi,2022,Kacang Panjang,12.0
+Lelea,2022,Kacang Panjang,4.0
+Bangodua,2022,Kacang Panjang,40.0
+Tukdana,2022,Kacang Panjang,9.0
+Widasari,2022,Kacang Panjang,0.0
+Kertasemaya,2022,Kacang Panjang,1.0
+Sukagumiwang,2022,Kacang Panjang,0.0
+Krangkeng,2022,Kacang Panjang,7.0
+Karangampel,2022,Kacang Panjang,5.0
+Kedokan Bunder,2022,Kacang Panjang,10.0
+Juntinyuat,2022,Kacang Panjang,15.0
+Sliyeg,2022,Kacang Panjang,22.0
+Jatibarang,2022,Kacang Panjang,23.0
+Balongan,2022,Kacang Panjang,0.0
+Indramayu,2022,Kacang Panjang,0.0
+Sindang,2022,Kacang Panjang,0.0
+Cantigi,2022,Kacang Panjang,0.0
+Pasekan,2022,Kacang Panjang,0.0
+Lohbener,2022,Kacang Panjang,0.0
+Arahan,2022,Kacang Panjang,0.0
+Losarang,2022,Kacang Panjang,3.0
+Kandanghaur,2022,Kacang Panjang,1.0
+Bongas,2022,Kacang Panjang,12.0
+Anjatan,2022,Kacang Panjang,20.0
+Sukra,2022,Kacang Panjang,0.0
+Patrol,2022,Kacang Panjang,0.0
+Haurgeulis,2022,Kangkung,0.0
+Gantar,2022,Kangkung,0.0
+Kroya,2022,Kangkung,11.0
+Gabuswetan,2022,Kangkung,0.0
+Cikedung,2022,Kangkung,0.0
+Terisi,2022,Kangkung,0.0
+Lelea,2022,Kangkung,0.0
+Bangodua,2022,Kangkung,10.0
+Tukdana,2022,Kangkung,0.0
+Widasari,2022,Kangkung,0.0
+Kertasemaya,2022,Kangkung,4.0
+Sukagumiwang,2022,Kangkung,0.0
+Krangkeng,2022,Kangkung,2.0
+Karangampel,2022,Kangkung,1.0
+Kedokan Bunder,2022,Kangkung,8.0
+Juntinyuat,2022,Kangkung,8.0
+Sliyeg,2022,Kangkung,0.0
+Jatibarang,2022,Kangkung,22.0
+Balongan,2022,Kangkung,0.0
+Indramayu,2022,Kangkung,0.0
+Sindang,2022,Kangkung,0.0
+Cantigi,2022,Kangkung,0.0
+Pasekan,2022,Kangkung,0.0
+Lohbener,2022,Kangkung,0.0
+Arahan,2022,Kangkung,0.0
+Losarang,2022,Kangkung,0.0
+Kandanghaur,2022,Kangkung,1.0
+Bongas,2022,Kangkung,17.0
+Anjatan,2022,Kangkung,9.0
+Sukra,2022,Kangkung,0.0
+Patrol,2022,Kangkung,0.0
+Haurgeulis,2022,Kembang Kol,0.0
+Gantar,2022,Kembang Kol,2.0
+Kroya,2022,Kembang Kol,0.0
+Gabuswetan,2022,Kembang Kol,0.0
+Cikedung,2022,Kembang Kol,0.0
+Terisi,2022,Kembang Kol,0.0
+Lelea,2022,Kembang Kol,0.0
+Bangodua,2022,Kembang Kol,2.0
+Tukdana,2022,Kembang Kol,1.0
+Widasari,2022,Kembang Kol,0.0
+Kertasemaya,2022,Kembang Kol,0.0
+Sukagumiwang,2022,Kembang Kol,0.0
+Krangkeng,2022,Kembang Kol,0.0
+Karangampel,2022,Kembang Kol,1.0
+Kedokan Bunder,2022,Kembang Kol,14.0
+Juntinyuat,2022,Kembang Kol,19.0
+Sliyeg,2022,Kembang Kol,0.0
+Jatibarang,2022,Kembang Kol,0.0
+Balongan,2022,Kembang Kol,0.0
+Indramayu,2022,Kembang Kol,0.0
+Sindang,2022,Kembang Kol,0.0
+Cantigi,2022,Kembang Kol,0.0
+Pasekan,2022,Kembang Kol,0.0
+Lohbener,2022,Kembang Kol,0.0
+Arahan,2022,Kembang Kol,0.0
+Losarang,2022,Kembang Kol,0.0
+Kandanghaur,2022,Kembang Kol,0.0
+Bongas,2022,Kembang Kol,0.0
+Anjatan,2022,Kembang Kol,0.0
+Sukra,2022,Kembang Kol,0.0
+Patrol,2022,Kembang Kol,0.0
+Haurgeulis,2022,Kentang,0.0
+Gantar,2022,Kentang,0.0
+Kroya,2022,Kentang,0.0
+Gabuswetan,2022,Kentang,0.0
+Cikedung,2022,Kentang,0.0
+Terisi,2022,Kentang,0.0
+Lelea,2022,Kentang,0.0
+Bangodua,2022,Kentang,0.0
+Tukdana,2022,Kentang,0.0
+Widasari,2022,Kentang,0.0
+Kertasemaya,2022,Kentang,0.0
+Sukagumiwang,2022,Kentang,0.0
+Krangkeng,2022,Kentang,0.0
+Karangampel,2022,Kentang,0.0
+Kedokan Bunder,2022,Kentang,0.0
+Juntinyuat,2022,Kentang,0.0
+Sliyeg,2022,Kentang,0.0
+Jatibarang,2022,Kentang,0.0
+Balongan,2022,Kentang,0.0
+Indramayu,2022,Kentang,0.0
+Sindang,2022,Kentang,0.0
+Cantigi,2022,Kentang,0.0
+Pasekan,2022,Kentang,0.0
+Lohbener,2022,Kentang,0.0
+Arahan,2022,Kentang,0.0
+Losarang,2022,Kentang,0.0
+Kandanghaur,2022,Kentang,0.0
+Bongas,2022,Kentang,0.0
+Anjatan,2022,Kentang,0.0
+Sukra,2022,Kentang,0.0
+Patrol,2022,Kentang,0.0
+Haurgeulis,2022,Ketimun,0.0
+Gantar,2022,Ketimun,15.0
+Kroya,2022,Ketimun,17.0
+Gabuswetan,2022,Ketimun,9.0
+Cikedung,2022,Ketimun,9.0
+Terisi,2022,Ketimun,7.0
+Lelea,2022,Ketimun,5.0
+Bangodua,2022,Ketimun,0.0
+Tukdana,2022,Ketimun,22.0
+Widasari,2022,Ketimun,2.0
+Kertasemaya,2022,Ketimun,1.0
+Sukagumiwang,2022,Ketimun,0.0
+Krangkeng,2022,Ketimun,10.0
+Karangampel,2022,Ketimun,2.0
+Kedokan Bunder,2022,Ketimun,6.0
+Juntinyuat,2022,Ketimun,9.0
+Sliyeg,2022,Ketimun,21.0
+Jatibarang,2022,Ketimun,24.0
+Balongan,2022,Ketimun,0.0
+Indramayu,2022,Ketimun,0.0
+Sindang,2022,Ketimun,0.0
+Cantigi,2022,Ketimun,0.0
+Pasekan,2022,Ketimun,0.0
+Lohbener,2022,Ketimun,0.0
+Arahan,2022,Ketimun,0.0
+Losarang,2022,Ketimun,0.0
+Kandanghaur,2022,Ketimun,0.0
+Bongas,2022,Ketimun,9.0
+Anjatan,2022,Ketimun,10.0
+Sukra,2022,Ketimun,0.0
+Patrol,2022,Ketimun,0.0
+Haurgeulis,2022,Kubis,0.0
+Gantar,2022,Kubis,0.0
+Kroya,2022,Kubis,0.0
+Gabuswetan,2022,Kubis,0.0
+Cikedung,2022,Kubis,0.0
+Terisi,2022,Kubis,0.0
+Lelea,2022,Kubis,0.0
+Bangodua,2022,Kubis,0.0
+Tukdana,2022,Kubis,0.0
+Widasari,2022,Kubis,0.0
+Kertasemaya,2022,Kubis,0.0
+Sukagumiwang,2022,Kubis,0.0
+Krangkeng,2022,Kubis,0.0
+Karangampel,2022,Kubis,0.0
+Kedokan Bunder,2022,Kubis,0.0
+Juntinyuat,2022,Kubis,0.0
+Sliyeg,2022,Kubis,0.0
+Jatibarang,2022,Kubis,0.0
+Balongan,2022,Kubis,0.0
+Indramayu,2022,Kubis,0.0
+Sindang,2022,Kubis,0.0
+Cantigi,2022,Kubis,0.0
+Pasekan,2022,Kubis,0.0
+Lohbener,2022,Kubis,0.0
+Arahan,2022,Kubis,0.0
+Losarang,2022,Kubis,0.0
+Kandanghaur,2022,Kubis,0.0
+Bongas,2022,Kubis,0.0
+Anjatan,2022,Kubis,0.0
+Sukra,2022,Kubis,0.0
+Patrol,2022,Kubis,0.0
+Haurgeulis,2022,Labu Siam,0.0
+Gantar,2022,Labu Siam,0.0
+Kroya,2022,Labu Siam,0.0
+Gabuswetan,2022,Labu Siam,0.0
+Cikedung,2022,Labu Siam,0.0
+Terisi,2022,Labu Siam,0.0
+Lelea,2022,Labu Siam,0.0
+Bangodua,2022,Labu Siam,0.0
+Tukdana,2022,Labu Siam,0.0
+Widasari,2022,Labu Siam,0.0
+Kertasemaya,2022,Labu Siam,0.0
+Sukagumiwang,2022,Labu Siam,0.0
+Krangkeng,2022,Labu Siam,2.0
+Karangampel,2022,Labu Siam,0.0
+Kedokan Bunder,2022,Labu Siam,0.0
+Juntinyuat,2022,Labu Siam,16.0
+Sliyeg,2022,Labu Siam,0.0
+Jatibarang,2022,Labu Siam,0.0
+Balongan,2022,Labu Siam,0.0
+Indramayu,2022,Labu Siam,0.0
+Sindang,2022,Labu Siam,0.0
+Cantigi,2022,Labu Siam,0.0
+Pasekan,2022,Labu Siam,0.0
+Lohbener,2022,Labu Siam,0.0
+Arahan,2022,Labu Siam,0.0
+Losarang,2022,Labu Siam,0.0
+Kandanghaur,2022,Labu Siam,0.0
+Bongas,2022,Labu Siam,0.0
+Anjatan,2022,Labu Siam,0.0
+Sukra,2022,Labu Siam,0.0
+Patrol,2022,Labu Siam,0.0
+Haurgeulis,2022,Melon,0.0
+Gantar,2022,Melon,0.0
+Kroya,2022,Melon,0.0
+Gabuswetan,2022,Melon,0.0
+Cikedung,2022,Melon,0.0
+Terisi,2022,Melon,0.0
+Lelea,2022,Melon,0.0
+Bangodua,2022,Melon,0.0
+Tukdana,2022,Melon,0.0
+Widasari,2022,Melon,0.0
+Kertasemaya,2022,Melon,0.0
+Sukagumiwang,2022,Melon,0.0
+Krangkeng,2022,Melon,0.0
+Karangampel,2022,Melon,0.0
+Kedokan Bunder,2022,Melon,0.0
+Juntinyuat,2022,Melon,6.0
+Sliyeg,2022,Melon,0.0
+Jatibarang,2022,Melon,0.0
+Balongan,2022,Melon,0.0
+Indramayu,2022,Melon,0.0
+Sindang,2022,Melon,0.0
+Cantigi,2022,Melon,0.0
+Pasekan,2022,Melon,0.0
+Lohbener,2022,Melon,0.0
+Arahan,2022,Melon,0.0
+Losarang,2022,Melon,0.0
+Kandanghaur,2022,Melon,0.0
+Bongas,2022,Melon,0.0
+Anjatan,2022,Melon,0.0
+Sukra,2022,Melon,0.0
+Patrol,2022,Melon,0.0
+Haurgeulis,2022,Paprika,0.0
+Gantar,2022,Paprika,0.0
+Kroya,2022,Paprika,0.0
+Gabuswetan,2022,Paprika,0.0
+Cikedung,2022,Paprika,0.0
+Terisi,2022,Paprika,0.0
+Lelea,2022,Paprika,0.0
+Bangodua,2022,Paprika,0.0
+Tukdana,2022,Paprika,0.0
+Widasari,2022,Paprika,0.0
+Kertasemaya,2022,Paprika,0.0
+Sukagumiwang,2022,Paprika,0.0
+Krangkeng,2022,Paprika,0.0
+Karangampel,2022,Paprika,0.0
+Kedokan Bunder,2022,Paprika,0.0
+Juntinyuat,2022,Paprika,0.0
+Sliyeg,2022,Paprika,0.0
+Jatibarang,2022,Paprika,0.0
+Balongan,2022,Paprika,0.0
+Indramayu,2022,Paprika,0.0
+Sindang,2022,Paprika,0.0
+Cantigi,2022,Paprika,0.0
+Pasekan,2022,Paprika,0.0
+Lohbener,2022,Paprika,0.0
+Arahan,2022,Paprika,0.0
+Losarang,2022,Paprika,0.0
+Kandanghaur,2022,Paprika,0.0
+Bongas,2022,Paprika,0.0
+Anjatan,2022,Paprika,0.0
+Sukra,2022,Paprika,0.0
+Patrol,2022,Paprika,0.0
+Haurgeulis,2022,Petsai/Sawi,0.0
+Gantar,2022,Petsai/Sawi,0.0
+Kroya,2022,Petsai/Sawi,16.0
+Gabuswetan,2022,Petsai/Sawi,3.0
+Cikedung,2022,Petsai/Sawi,0.0
+Terisi,2022,Petsai/Sawi,0.0
+Lelea,2022,Petsai/Sawi,0.0
+Bangodua,2022,Petsai/Sawi,0.0
+Tukdana,2022,Petsai/Sawi,0.0
+Widasari,2022,Petsai/Sawi,0.0
+Kertasemaya,2022,Petsai/Sawi,17.0
+Sukagumiwang,2022,Petsai/Sawi,0.0
+Krangkeng,2022,Petsai/Sawi,6.0
+Karangampel,2022,Petsai/Sawi,0.0
+Kedokan Bunder,2022,Petsai/Sawi,15.0
+Juntinyuat,2022,Petsai/Sawi,26.0
+Sliyeg,2022,Petsai/Sawi,0.0
+Jatibarang,2022,Petsai/Sawi,0.0
+Balongan,2022,Petsai/Sawi,0.0
+Indramayu,2022,Petsai/Sawi,0.0
+Sindang,2022,Petsai/Sawi,0.0
+Cantigi,2022,Petsai/Sawi,0.0
+Pasekan,2022,Petsai/Sawi,0.0
+Lohbener,2022,Petsai/Sawi,0.0
+Arahan,2022,Petsai/Sawi,0.0
+Losarang,2022,Petsai/Sawi,0.0
+Kandanghaur,2022,Petsai/Sawi,0.0
+Bongas,2022,Petsai/Sawi,0.0
+Anjatan,2022,Petsai/Sawi,0.0
+Sukra,2022,Petsai/Sawi,0.0
+Patrol,2022,Petsai/Sawi,0.0
+Haurgeulis,2022,Semangka,0.0
+Gantar,2022,Semangka,2.0
+Kroya,2022,Semangka,0.0
+Gabuswetan,2022,Semangka,0.0
+Cikedung,2022,Semangka,10.0
+Terisi,2022,Semangka,6.0
+Lelea,2022,Semangka,4.0
+Bangodua,2022,Semangka,0.0
+Tukdana,2022,Semangka,0.0
+Widasari,2022,Semangka,0.0
+Kertasemaya,2022,Semangka,0.0
+Sukagumiwang,2022,Semangka,0.0
+Krangkeng,2022,Semangka,4.0
+Karangampel,2022,Semangka,1.0
+Kedokan Bunder,2022,Semangka,2.0
+Juntinyuat,2022,Semangka,12.0
+Sliyeg,2022,Semangka,0.0
+Jatibarang,2022,Semangka,0.0
+Balongan,2022,Semangka,2.0
+Indramayu,2022,Semangka,0.0
+Sindang,2022,Semangka,0.0
+Cantigi,2022,Semangka,0.0
+Pasekan,2022,Semangka,0.0
+Lohbener,2022,Semangka,0.0
+Arahan,2022,Semangka,0.0
+Losarang,2022,Semangka,0.0
+Kandanghaur,2022,Semangka,0.0
+Bongas,2022,Semangka,0.0
+Anjatan,2022,Semangka,0.0
+Sukra,2022,Semangka,0.0
+Patrol,2022,Semangka,0.0
+Haurgeulis,2022,Stroberi,0.0
+Gantar,2022,Stroberi,0.0
+Kroya,2022,Stroberi,0.0
+Gabuswetan,2022,Stroberi,0.0
+Cikedung,2022,Stroberi,0.0
+Terisi,2022,Stroberi,0.0
+Lelea,2022,Stroberi,0.0
+Bangodua,2022,Stroberi,0.0
+Tukdana,2022,Stroberi,0.0
+Widasari,2022,Stroberi,0.0
+Kertasemaya,2022,Stroberi,0.0
+Sukagumiwang,2022,Stroberi,0.0
+Krangkeng,2022,Stroberi,0.0
+Karangampel,2022,Stroberi,0.0
+Kedokan Bunder,2022,Stroberi,0.0
+Juntinyuat,2022,Stroberi,0.0
+Sliyeg,2022,Stroberi,0.0
+Jatibarang,2022,Stroberi,0.0
+Balongan,2022,Stroberi,0.0
+Indramayu,2022,Stroberi,0.0
+Sindang,2022,Stroberi,0.0
+Cantigi,2022,Stroberi,0.0
+Pasekan,2022,Stroberi,0.0
+Lohbener,2022,Stroberi,0.0
+Arahan,2022,Stroberi,0.0
+Losarang,2022,Stroberi,0.0
+Kandanghaur,2022,Stroberi,0.0
+Bongas,2022,Stroberi,0.0
+Anjatan,2022,Stroberi,0.0
+Sukra,2022,Stroberi,0.0
+Patrol,2022,Stroberi,0.0
+Haurgeulis,2022,Terung,0.0
+Gantar,2022,Terung,8.0
+Kroya,2022,Terung,10.0
+Gabuswetan,2022,Terung,13.0
+Cikedung,2022,Terung,8.0
+Terisi,2022,Terung,5.0
+Lelea,2022,Terung,3.0
+Bangodua,2022,Terung,0.0
+Tukdana,2022,Terung,0.0
+Widasari,2022,Terung,0.0
+Kertasemaya,2022,Terung,1.0
+Sukagumiwang,2022,Terung,0.0
+Krangkeng,2022,Terung,9.0
+Karangampel,2022,Terung,1.0
+Kedokan Bunder,2022,Terung,9.0
+Juntinyuat,2022,Terung,14.0
+Sliyeg,2022,Terung,21.0
+Jatibarang,2022,Terung,21.0
+Balongan,2022,Terung,0.0
+Indramayu,2022,Terung,0.0
+Sindang,2022,Terung,0.0
+Cantigi,2022,Terung,0.0
+Pasekan,2022,Terung,0.0
+Lohbener,2022,Terung,0.0
+Arahan,2022,Terung,0.0
+Losarang,2022,Terung,0.0
+Kandanghaur,2022,Terung,1.0
+Bongas,2022,Terung,9.0
+Anjatan,2022,Terung,15.0
+Sukra,2022,Terung,0.0
+Patrol,2022,Terung,0.0
+Haurgeulis,2022,Tomat,0.0
+Gantar,2022,Tomat,0.0
+Kroya,2022,Tomat,13.0
+Gabuswetan,2022,Tomat,6.0
+Cikedung,2022,Tomat,0.0
+Terisi,2022,Tomat,0.0
+Lelea,2022,Tomat,0.0
+Bangodua,2022,Tomat,0.0
+Tukdana,2022,Tomat,0.0
+Widasari,2022,Tomat,0.0
+Kertasemaya,2022,Tomat,1.0
+Sukagumiwang,2022,Tomat,0.0
+Krangkeng,2022,Tomat,9.0
+Karangampel,2022,Tomat,2.0
+Kedokan Bunder,2022,Tomat,0.0
+Juntinyuat,2022,Tomat,13.0
+Sliyeg,2022,Tomat,0.0
+Jatibarang,2022,Tomat,0.0
+Balongan,2022,Tomat,0.0
+Indramayu,2022,Tomat,0.0
+Sindang,2022,Tomat,0.0
+Cantigi,2022,Tomat,0.0
+Pasekan,2022,Tomat,0.0
+Lohbener,2022,Tomat,0.0
+Arahan,2022,Tomat,0.0
+Losarang,2022,Tomat,0.0
+Kandanghaur,2022,Tomat,0.0
+Bongas,2022,Tomat,13.0
+Anjatan,2022,Tomat,12.0
+Sukra,2022,Tomat,0.0
+Patrol,2022,Tomat,0.0
+Haurgeulis,2022,Wortel,0.0
+Gantar,2022,Wortel,0.0
+Kroya,2022,Wortel,0.0
+Gabuswetan,2022,Wortel,0.0
+Cikedung,2022,Wortel,0.0
+Terisi,2022,Wortel,0.0
+Lelea,2022,Wortel,0.0
+Bangodua,2022,Wortel,0.0
+Tukdana,2022,Wortel,0.0
+Widasari,2022,Wortel,0.0
+Kertasemaya,2022,Wortel,0.0
+Sukagumiwang,2022,Wortel,0.0
+Krangkeng,2022,Wortel,0.0
+Karangampel,2022,Wortel,0.0
+Kedokan Bunder,2022,Wortel,0.0
+Juntinyuat,2022,Wortel,0.0
+Sliyeg,2022,Wortel,0.0
+Jatibarang,2022,Wortel,0.0
+Balongan,2022,Wortel,0.0
+Indramayu,2022,Wortel,0.0
+Sindang,2022,Wortel,0.0
+Cantigi,2022,Wortel,0.0
+Pasekan,2022,Wortel,0.0
+Lohbener,2022,Wortel,0.0
+Arahan,2022,Wortel,0.0
+Losarang,2022,Wortel,0.0
+Kandanghaur,2022,Wortel,0.0
+Bongas,2022,Wortel,0.0
+Anjatan,2022,Wortel,0.0
+Sukra,2022,Wortel,0.0
+Patrol,2022,Wortel,0.0
+Haurgeulis,2022,Cabai Besar/TW/Teropong,0.0
+Gantar,2022,Cabai Besar/TW/Teropong,356.0
+Kroya,2022,Cabai Besar/TW/Teropong,450.0
+Gabuswetan,2022,Cabai Besar/TW/Teropong,90.0
+Cikedung,2022,Cabai Besar/TW/Teropong,0.0
+Terisi,2022,Cabai Besar/TW/Teropong,85.0
+Lelea,2022,Cabai Besar/TW/Teropong,0.0
+Bangodua,2022,Cabai Besar/TW/Teropong,0.0
+Tukdana,2022,Cabai Besar/TW/Teropong,2.0
+Widasari,2022,Cabai Besar/TW/Teropong,4.0
+Kertasemaya,2022,Cabai Besar/TW/Teropong,0.0
+Sukagumiwang,2022,Cabai Besar/TW/Teropong,39.0
+Krangkeng,2022,Cabai Besar/TW/Teropong,6.0
+Karangampel,2022,Cabai Besar/TW/Teropong,2.0
+Kedokan Bunder,2022,Cabai Besar/TW/Teropong,1.0
+Juntinyuat,2022,Cabai Besar/TW/Teropong,0.0
+Sliyeg,2022,Cabai Besar/TW/Teropong,0.0
+Jatibarang,2022,Cabai Besar/TW/Teropong,0.0
+Balongan,2022,Cabai Besar/TW/Teropong,0.0
+Indramayu,2022,Cabai Besar/TW/Teropong,0.0
+Sindang,2022,Cabai Besar/TW/Teropong,0.0
+Cantigi,2022,Cabai Besar/TW/Teropong,0.0
+Pasekan,2022,Cabai Besar/TW/Teropong,15.0
+Lohbener,2022,Cabai Besar/TW/Teropong,0.0
+Arahan,2022,Cabai Besar/TW/Teropong,0.0
+Losarang,2022,Cabai Besar/TW/Teropong,0.0
+Kandanghaur,2022,Cabai Besar/TW/Teropong,0.0
+Bongas,2022,Cabai Besar/TW/Teropong,6.0
+Anjatan,2022,Cabai Besar/TW/Teropong,9.0
+Sukra,2022,Cabai Besar/TW/Teropong,0.0
+Patrol,2022,Cabai Besar/TW/Teropong,0.0
+Haurgeulis,2022,Cabai Keriting,0.0
+Gantar,2022,Cabai Keriting,0.0
+Kroya,2022,Cabai Keriting,0.0
+Gabuswetan,2022,Cabai Keriting,0.0
+Cikedung,2022,Cabai Keriting,0.0
+Terisi,2022,Cabai Keriting,0.0
+Lelea,2022,Cabai Keriting,0.0
+Bangodua,2022,Cabai Keriting,10.0
+Tukdana,2022,Cabai Keriting,0.0
+Widasari,2022,Cabai Keriting,3.0
+Kertasemaya,2022,Cabai Keriting,0.0
+Sukagumiwang,2022,Cabai Keriting,0.0
+Krangkeng,2022,Cabai Keriting,0.0
+Karangampel,2022,Cabai Keriting,0.0
+Kedokan Bunder,2022,Cabai Keriting,0.0
+Juntinyuat,2022,Cabai Keriting,0.0
+Sliyeg,2022,Cabai Keriting,0.0
+Jatibarang,2022,Cabai Keriting,0.0
+Balongan,2022,Cabai Keriting,0.0
+Indramayu,2022,Cabai Keriting,0.0
+Sindang,2022,Cabai Keriting,0.0
+Cantigi,2022,Cabai Keriting,0.0
+Pasekan,2022,Cabai Keriting,0.0
+Lohbener,2022,Cabai Keriting,0.0
+Arahan,2022,Cabai Keriting,0.0
+Losarang,2022,Cabai Keriting,0.0
+Kandanghaur,2022,Cabai Keriting,0.0
+Bongas,2022,Cabai Keriting,0.0
+Anjatan,2022,Cabai Keriting,0.0
+Sukra,2022,Cabai Keriting,0.0
+Patrol,2022,Cabai Keriting,0.0
+Haurgeulis,2022,Jamur tiram,30.2
+Gantar,2022,Jamur tiram,0.0
+Kroya,2022,Jamur tiram,0.0
+Gabuswetan,2022,Jamur tiram,0.0
+Cikedung,2022,Jamur tiram,300.0
+Terisi,2022,Jamur tiram,0.0
+Lelea,2022,Jamur tiram,0.0
+Bangodua,2022,Jamur tiram,300.0
+Tukdana,2022,Jamur tiram,0.0
+Widasari,2022,Jamur tiram,0.0
+Kertasemaya,2022,Jamur tiram,1.5
+Sukagumiwang,2022,Jamur tiram,440.0
+Krangkeng,2022,Jamur tiram,0.0
+Karangampel,2022,Jamur tiram,0.0
+Kedokan Bunder,2022,Jamur tiram,0.0
+Juntinyuat,2022,Jamur tiram,0.0
+Sliyeg,2022,Jamur tiram,0.0
+Jatibarang,2022,Jamur tiram,0.0
+Balongan,2022,Jamur tiram,0.0
+Indramayu,2022,Jamur tiram,0.0
+Sindang,2022,Jamur tiram,0.0
+Cantigi,2022,Jamur tiram,0.0
+Pasekan,2022,Jamur tiram,0.0
+Lohbener,2022,Jamur tiram,0.0
+Arahan,2022,Jamur tiram,0.0
+Losarang,2022,Jamur tiram,0.0
+Kandanghaur,2022,Jamur tiram,0.0
+Bongas,2022,Jamur tiram,0.0
+Anjatan,2022,Jamur tiram,410.0
+Sukra,2022,Jamur tiram,311.0
+Patrol,2022,Jamur tiram,60.0
+Haurgeulis,2022,Jamur Merang,0.0
+Gantar,2022,Jamur Merang,0.0
+Kroya,2022,Jamur Merang,0.0
+Gabuswetan,2022,Jamur Merang,0.0
+Cikedung,2022,Jamur Merang,0.0
+Terisi,2022,Jamur Merang,200.0
+Lelea,2022,Jamur Merang,0.0
+Bangodua,2022,Jamur Merang,0.0
+Tukdana,2022,Jamur Merang,0.0
+Widasari,2022,Jamur Merang,0.0
+Kertasemaya,2022,Jamur Merang,23.5
+Sukagumiwang,2022,Jamur Merang,0.0
+Krangkeng,2022,Jamur Merang,0.0
+Karangampel,2022,Jamur Merang,0.0
+Kedokan Bunder,2022,Jamur Merang,0.0
+Juntinyuat,2022,Jamur Merang,0.0
+Sliyeg,2022,Jamur Merang,0.0
+Jatibarang,2022,Jamur Merang,0.0
+Balongan,2022,Jamur Merang,0.0
+Indramayu,2022,Jamur Merang,0.0
+Sindang,2022,Jamur Merang,0.0
+Cantigi,2022,Jamur Merang,0.0
+Pasekan,2022,Jamur Merang,0.0
+Lohbener,2022,Jamur Merang,0.0
+Arahan,2022,Jamur Merang,0.0
+Losarang,2022,Jamur Merang,0.0
+Kandanghaur,2022,Jamur Merang,0.0
+Bongas,2022,Jamur Merang,0.0
+Anjatan,2022,Jamur Merang,0.0
+Sukra,2022,Jamur Merang,0.0
+Patrol,2022,Jamur Merang,0.0
+Haurgeulis,2022,Jamur Lainnya,0.0
+Gantar,2022,Jamur Lainnya,0.0
+Kroya,2022,Jamur Lainnya,3.0
+Gabuswetan,2022,Jamur Lainnya,0.0
+Cikedung,2022,Jamur Lainnya,0.0
+Terisi,2022,Jamur Lainnya,0.0
+Lelea,2022,Jamur Lainnya,0.0
+Bangodua,2022,Jamur Lainnya,0.0
+Tukdana,2022,Jamur Lainnya,0.0
+Widasari,2022,Jamur Lainnya,0.0
+Kertasemaya,2022,Jamur Lainnya,0.0
+Sukagumiwang,2022,Jamur Lainnya,0.0
+Krangkeng,2022,Jamur Lainnya,0.0
+Karangampel,2022,Jamur Lainnya,0.0
+Kedokan Bunder,2022,Jamur Lainnya,0.0
+Juntinyuat,2022,Jamur Lainnya,0.0
+Sliyeg,2022,Jamur Lainnya,0.0
+Jatibarang,2022,Jamur Lainnya,0.0
+Balongan,2022,Jamur Lainnya,0.0
+Indramayu,2022,Jamur Lainnya,0.0
+Sindang,2022,Jamur Lainnya,0.0
+Cantigi,2022,Jamur Lainnya,0.0
+Pasekan,2022,Jamur Lainnya,0.0
+Lohbener,2022,Jamur Lainnya,0.0
+Arahan,2022,Jamur Lainnya,0.0
+Losarang,2022,Jamur Lainnya,0.0
+Kandanghaur,2022,Jamur Lainnya,0.0
+Bongas,2022,Jamur Lainnya,0.0
+Anjatan,2022,Jamur Lainnya,0.0
+Sukra,2022,Jamur Lainnya,0.0
+Patrol,2022,Jamur Lainnya,0.0
+Haurgeulis,2023,Bawang Daun,0.0
+Gantar,2023,Bawang Daun,0.0
+Kroya,2023,Bawang Daun,0.0
+Gabuswetan,2023,Bawang Daun,0.0
+Cikedung,2023,Bawang Daun,0.0
+Terisi,2023,Bawang Daun,0.0
+Lelea,2023,Bawang Daun,0.0
+Bangodua,2023,Bawang Daun,0.0
+Tukdana,2023,Bawang Daun,0.0
+Widasari,2023,Bawang Daun,1.0
+Kertasemaya,2023,Bawang Daun,3.0
+Sukagumiwang,2023,Bawang Daun,0.0
+Krangkeng,2023,Bawang Daun,0.0
+Karangampel,2023,Bawang Daun,0.0
+Kedokan Bunder,2023,Bawang Daun,0.0
+Juntinyuat,2023,Bawang Daun,0.0
+Sliyeg,2023,Bawang Daun,0.0
+Jatibarang,2023,Bawang Daun,0.0
+Balongan,2023,Bawang Daun,0.0
+Indramayu,2023,Bawang Daun,0.0
+Sindang,2023,Bawang Daun,0.0
+Cantigi,2023,Bawang Daun,0.0
+Pasekan,2023,Bawang Daun,0.0
+Lohbener,2023,Bawang Daun,0.0
+Arahan,2023,Bawang Daun,0.0
+Losarang,2023,Bawang Daun,0.0
+Kandanghaur,2023,Bawang Daun,0.0
+Bongas,2023,Bawang Daun,0.0
+Anjatan,2023,Bawang Daun,0.0
+Sukra,2023,Bawang Daun,0.0
+Patrol,2023,Bawang Daun,0.0
+Haurgeulis,2023,Bawang Merah,0.0
+Gantar,2023,Bawang Merah,0.0
+Kroya,2023,Bawang Merah,0.0
+Gabuswetan,2023,Bawang Merah,40.0
+Cikedung,2023,Bawang Merah,0.0
+Terisi,2023,Bawang Merah,0.0
+Lelea,2023,Bawang Merah,0.0
+Bangodua,2023,Bawang Merah,16.0
+Tukdana,2023,Bawang Merah,0.0
+Widasari,2023,Bawang Merah,2.0
+Kertasemaya,2023,Bawang Merah,0.0
+Sukagumiwang,2023,Bawang Merah,0.0
+Krangkeng,2023,Bawang Merah,20.0
+Karangampel,2023,Bawang Merah,1.0
+Kedokan Bunder,2023,Bawang Merah,0.0
+Juntinyuat,2023,Bawang Merah,16.0
+Sliyeg,2023,Bawang Merah,0.0
+Jatibarang,2023,Bawang Merah,0.0
+Balongan,2023,Bawang Merah,2.0
+Indramayu,2023,Bawang Merah,0.0
+Sindang,2023,Bawang Merah,0.0
+Cantigi,2023,Bawang Merah,0.0
+Pasekan,2023,Bawang Merah,0.0
+Lohbener,2023,Bawang Merah,0.0
+Arahan,2023,Bawang Merah,0.0
+Losarang,2023,Bawang Merah,6.0
+Kandanghaur,2023,Bawang Merah,0.0
+Bongas,2023,Bawang Merah,23.0
+Anjatan,2023,Bawang Merah,57.0
+Sukra,2023,Bawang Merah,3.0
+Patrol,2023,Bawang Merah,50.0
+Haurgeulis,2023,Bawang Putih,0.0
+Gantar,2023,Bawang Putih,0.0
+Kroya,2023,Bawang Putih,0.0
+Gabuswetan,2023,Bawang Putih,0.0
+Cikedung,2023,Bawang Putih,0.0
+Terisi,2023,Bawang Putih,0.0
+Lelea,2023,Bawang Putih,0.0
+Bangodua,2023,Bawang Putih,0.0
+Tukdana,2023,Bawang Putih,0.0
+Widasari,2023,Bawang Putih,0.0
+Kertasemaya,2023,Bawang Putih,0.0
+Sukagumiwang,2023,Bawang Putih,0.0
+Krangkeng,2023,Bawang Putih,0.0
+Karangampel,2023,Bawang Putih,0.0
+Kedokan Bunder,2023,Bawang Putih,0.0
+Juntinyuat,2023,Bawang Putih,0.0
+Sliyeg,2023,Bawang Putih,0.0
+Jatibarang,2023,Bawang Putih,0.0
+Balongan,2023,Bawang Putih,0.0
+Indramayu,2023,Bawang Putih,0.0
+Sindang,2023,Bawang Putih,0.0
+Cantigi,2023,Bawang Putih,0.0
+Pasekan,2023,Bawang Putih,0.0
+Lohbener,2023,Bawang Putih,0.0
+Arahan,2023,Bawang Putih,0.0
+Losarang,2023,Bawang Putih,0.0
+Kandanghaur,2023,Bawang Putih,0.0
+Bongas,2023,Bawang Putih,0.0
+Anjatan,2023,Bawang Putih,0.0
+Sukra,2023,Bawang Putih,0.0
+Patrol,2023,Bawang Putih,0.0
+Haurgeulis,2023,Bayam,0.0
+Gantar,2023,Bayam,0.0
+Kroya,2023,Bayam,0.0
+Gabuswetan,2023,Bayam,2.0
+Cikedung,2023,Bayam,0.0
+Terisi,2023,Bayam,0.0
+Lelea,2023,Bayam,0.0
+Bangodua,2023,Bayam,23.0
+Tukdana,2023,Bayam,0.0
+Widasari,2023,Bayam,0.0
+Kertasemaya,2023,Bayam,7.0
+Sukagumiwang,2023,Bayam,0.0
+Krangkeng,2023,Bayam,0.0
+Karangampel,2023,Bayam,0.0
+Kedokan Bunder,2023,Bayam,0.0
+Juntinyuat,2023,Bayam,0.0
+Sliyeg,2023,Bayam,20.0
+Jatibarang,2023,Bayam,9.0
+Balongan,2023,Bayam,0.0
+Indramayu,2023,Bayam,0.0
+Sindang,2023,Bayam,0.0
+Cantigi,2023,Bayam,0.0
+Pasekan,2023,Bayam,0.0
+Lohbener,2023,Bayam,0.0
+Arahan,2023,Bayam,0.0
+Losarang,2023,Bayam,0.0
+Kandanghaur,2023,Bayam,0.0
+Bongas,2023,Bayam,9.0
+Anjatan,2023,Bayam,6.0
+Sukra,2023,Bayam,0.0
+Patrol,2023,Bayam,0.0
+Haurgeulis,2023,Buncis,0.0
+Gantar,2023,Buncis,0.0
+Kroya,2023,Buncis,0.0
+Gabuswetan,2023,Buncis,0.0
+Cikedung,2023,Buncis,0.0
+Terisi,2023,Buncis,0.0
+Lelea,2023,Buncis,0.0
+Bangodua,2023,Buncis,0.0
+Tukdana,2023,Buncis,0.0
+Widasari,2023,Buncis,0.0
+Kertasemaya,2023,Buncis,0.0
+Sukagumiwang,2023,Buncis,0.0
+Krangkeng,2023,Buncis,0.0
+Karangampel,2023,Buncis,0.0
+Kedokan Bunder,2023,Buncis,0.0
+Juntinyuat,2023,Buncis,0.0
+Sliyeg,2023,Buncis,0.0
+Jatibarang,2023,Buncis,0.0
+Balongan,2023,Buncis,0.0
+Indramayu,2023,Buncis,0.0
+Sindang,2023,Buncis,0.0
+Cantigi,2023,Buncis,0.0
+Pasekan,2023,Buncis,0.0
+Lohbener,2023,Buncis,0.0
+Arahan,2023,Buncis,0.0
+Losarang,2023,Buncis,0.0
+Kandanghaur,2023,Buncis,0.0
+Bongas,2023,Buncis,0.0
+Anjatan,2023,Buncis,0.0
+Sukra,2023,Buncis,0.0
+Patrol,2023,Buncis,0.0
+Haurgeulis,2023,Cabai Rawit,1.0
+Gantar,2023,Cabai Rawit,0.0
+Kroya,2023,Cabai Rawit,0.0
+Gabuswetan,2023,Cabai Rawit,2.0
+Cikedung,2023,Cabai Rawit,2.0
+Terisi,2023,Cabai Rawit,0.0
+Lelea,2023,Cabai Rawit,0.0
+Bangodua,2023,Cabai Rawit,0.0
+Tukdana,2023,Cabai Rawit,1.0
+Widasari,2023,Cabai Rawit,3.0
+Kertasemaya,2023,Cabai Rawit,2.0
+Sukagumiwang,2023,Cabai Rawit,0.0
+Krangkeng,2023,Cabai Rawit,6.0
+Karangampel,2023,Cabai Rawit,2.0
+Kedokan Bunder,2023,Cabai Rawit,9.0
+Juntinyuat,2023,Cabai Rawit,5.0
+Sliyeg,2023,Cabai Rawit,23.0
+Jatibarang,2023,Cabai Rawit,5.0
+Balongan,2023,Cabai Rawit,1.0
+Indramayu,2023,Cabai Rawit,0.0
+Sindang,2023,Cabai Rawit,1.0
+Cantigi,2023,Cabai Rawit,0.0
+Pasekan,2023,Cabai Rawit,1.0
+Lohbener,2023,Cabai Rawit,0.0
+Arahan,2023,Cabai Rawit,0.0
+Losarang,2023,Cabai Rawit,2.0
+Kandanghaur,2023,Cabai Rawit,2.0
+Bongas,2023,Cabai Rawit,2.0
+Anjatan,2023,Cabai Rawit,8.0
+Sukra,2023,Cabai Rawit,0.0
+Patrol,2023,Cabai Rawit,4.0
+Haurgeulis,2023,Kacang Panjang,1.0
+Gantar,2023,Kacang Panjang,3.0
+Kroya,2023,Kacang Panjang,12.0
+Gabuswetan,2023,Kacang Panjang,8.0
+Cikedung,2023,Kacang Panjang,3.0
+Terisi,2023,Kacang Panjang,20.0
+Lelea,2023,Kacang Panjang,1.0
+Bangodua,2023,Kacang Panjang,7.0
+Tukdana,2023,Kacang Panjang,2.0
+Widasari,2023,Kacang Panjang,0.0
+Kertasemaya,2023,Kacang Panjang,2.0
+Sukagumiwang,2023,Kacang Panjang,0.0
+Krangkeng,2023,Kacang Panjang,12.0
+Karangampel,2023,Kacang Panjang,2.0
+Kedokan Bunder,2023,Kacang Panjang,22.0
+Juntinyuat,2023,Kacang Panjang,24.0
+Sliyeg,2023,Kacang Panjang,26.0
+Jatibarang,2023,Kacang Panjang,18.0
+Balongan,2023,Kacang Panjang,0.0
+Indramayu,2023,Kacang Panjang,0.0
+Sindang,2023,Kacang Panjang,0.0
+Cantigi,2023,Kacang Panjang,0.0
+Pasekan,2023,Kacang Panjang,0.0
+Lohbener,2023,Kacang Panjang,0.0
+Arahan,2023,Kacang Panjang,0.0
+Losarang,2023,Kacang Panjang,1.0
+Kandanghaur,2023,Kacang Panjang,2.0
+Bongas,2023,Kacang Panjang,6.0
+Anjatan,2023,Kacang Panjang,38.0
+Sukra,2023,Kacang Panjang,1.0
+Patrol,2023,Kacang Panjang,22.0
+Haurgeulis,2023,Kangkung,0.0
+Gantar,2023,Kangkung,5.0
+Kroya,2023,Kangkung,0.0
+Gabuswetan,2023,Kangkung,2.0
+Cikedung,2023,Kangkung,0.0
+Terisi,2023,Kangkung,5.0
+Lelea,2023,Kangkung,0.0
+Bangodua,2023,Kangkung,26.0
+Tukdana,2023,Kangkung,3.0
+Widasari,2023,Kangkung,12.0
+Kertasemaya,2023,Kangkung,11.0
+Sukagumiwang,2023,Kangkung,0.0
+Krangkeng,2023,Kangkung,0.0
+Karangampel,2023,Kangkung,1.0
+Kedokan Bunder,2023,Kangkung,33.0
+Juntinyuat,2023,Kangkung,8.0
+Sliyeg,2023,Kangkung,0.0
+Jatibarang,2023,Kangkung,21.0
+Balongan,2023,Kangkung,0.0
+Indramayu,2023,Kangkung,0.0
+Sindang,2023,Kangkung,0.0
+Cantigi,2023,Kangkung,0.0
+Pasekan,2023,Kangkung,0.0
+Lohbener,2023,Kangkung,0.0
+Arahan,2023,Kangkung,0.0
+Losarang,2023,Kangkung,1.0
+Kandanghaur,2023,Kangkung,4.0
+Bongas,2023,Kangkung,8.0
+Anjatan,2023,Kangkung,6.0
+Sukra,2023,Kangkung,0.0
+Patrol,2023,Kangkung,3.0
+Haurgeulis,2023,Kembang Kol,0.0
+Gantar,2023,Kembang Kol,0.0
+Kroya,2023,Kembang Kol,0.0
+Gabuswetan,2023,Kembang Kol,0.0
+Cikedung,2023,Kembang Kol,0.0
+Terisi,2023,Kembang Kol,0.0
+Lelea,2023,Kembang Kol,0.0
+Bangodua,2023,Kembang Kol,1.0
+Tukdana,2023,Kembang Kol,0.0
+Widasari,2023,Kembang Kol,1.0
+Kertasemaya,2023,Kembang Kol,0.0
+Sukagumiwang,2023,Kembang Kol,0.0
+Krangkeng,2023,Kembang Kol,0.0
+Karangampel,2023,Kembang Kol,3.0
+Kedokan Bunder,2023,Kembang Kol,18.0
+Juntinyuat,2023,Kembang Kol,11.0
+Sliyeg,2023,Kembang Kol,0.0
+Jatibarang,2023,Kembang Kol,0.0
+Balongan,2023,Kembang Kol,1.0
+Indramayu,2023,Kembang Kol,0.0
+Sindang,2023,Kembang Kol,0.0
+Cantigi,2023,Kembang Kol,0.0
+Pasekan,2023,Kembang Kol,0.0
+Lohbener,2023,Kembang Kol,0.0
+Arahan,2023,Kembang Kol,0.0
+Losarang,2023,Kembang Kol,2.0
+Kandanghaur,2023,Kembang Kol,1.0
+Bongas,2023,Kembang Kol,0.0
+Anjatan,2023,Kembang Kol,16.0
+Sukra,2023,Kembang Kol,0.0
+Patrol,2023,Kembang Kol,3.0
+Haurgeulis,2023,Kentang,0.0
+Gantar,2023,Kentang,0.0
+Kroya,2023,Kentang,0.0
+Gabuswetan,2023,Kentang,0.0
+Cikedung,2023,Kentang,0.0
+Terisi,2023,Kentang,0.0
+Lelea,2023,Kentang,0.0
+Bangodua,2023,Kentang,0.0
+Tukdana,2023,Kentang,0.0
+Widasari,2023,Kentang,0.0
+Kertasemaya,2023,Kentang,0.0
+Sukagumiwang,2023,Kentang,0.0
+Krangkeng,2023,Kentang,0.0
+Karangampel,2023,Kentang,0.0
+Kedokan Bunder,2023,Kentang,0.0
+Juntinyuat,2023,Kentang,0.0
+Sliyeg,2023,Kentang,0.0
+Jatibarang,2023,Kentang,0.0
+Balongan,2023,Kentang,0.0
+Indramayu,2023,Kentang,0.0
+Sindang,2023,Kentang,0.0
+Cantigi,2023,Kentang,0.0
+Pasekan,2023,Kentang,0.0
+Lohbener,2023,Kentang,0.0
+Arahan,2023,Kentang,0.0
+Losarang,2023,Kentang,0.0
+Kandanghaur,2023,Kentang,0.0
+Bongas,2023,Kentang,0.0
+Anjatan,2023,Kentang,0.0
+Sukra,2023,Kentang,0.0
+Patrol,2023,Kentang,0.0
+Haurgeulis,2023,Ketimun,1.0
+Gantar,2023,Ketimun,3.0
+Kroya,2023,Ketimun,12.0
+Gabuswetan,2023,Ketimun,5.0
+Cikedung,2023,Ketimun,4.0
+Terisi,2023,Ketimun,16.0
+Lelea,2023,Ketimun,1.0
+Bangodua,2023,Ketimun,6.0
+Tukdana,2023,Ketimun,16.0
+Widasari,2023,Ketimun,0.0
+Kertasemaya,2023,Ketimun,2.0
+Sukagumiwang,2023,Ketimun,0.0
+Krangkeng,2023,Ketimun,17.0
+Karangampel,2023,Ketimun,1.0
+Kedokan Bunder,2023,Ketimun,0.0
+Juntinyuat,2023,Ketimun,9.0
+Sliyeg,2023,Ketimun,25.0
+Jatibarang,2023,Ketimun,7.0
+Balongan,2023,Ketimun,0.0
+Indramayu,2023,Ketimun,0.0
+Sindang,2023,Ketimun,0.0
+Cantigi,2023,Ketimun,0.0
+Pasekan,2023,Ketimun,0.0
+Lohbener,2023,Ketimun,0.0
+Arahan,2023,Ketimun,0.0
+Losarang,2023,Ketimun,2.0
+Kandanghaur,2023,Ketimun,0.0
+Bongas,2023,Ketimun,2.0
+Anjatan,2023,Ketimun,25.0
+Sukra,2023,Ketimun,0.0
+Patrol,2023,Ketimun,25.0
+Haurgeulis,2023,Kubis,0.0
+Gantar,2023,Kubis,0.0
+Kroya,2023,Kubis,0.0
+Gabuswetan,2023,Kubis,0.0
+Cikedung,2023,Kubis,0.0
+Terisi,2023,Kubis,0.0
+Lelea,2023,Kubis,0.0
+Bangodua,2023,Kubis,0.0
+Tukdana,2023,Kubis,0.0
+Widasari,2023,Kubis,1.0
+Kertasemaya,2023,Kubis,0.0
+Sukagumiwang,2023,Kubis,0.0
+Krangkeng,2023,Kubis,0.0
+Karangampel,2023,Kubis,0.0
+Kedokan Bunder,2023,Kubis,0.0
+Juntinyuat,2023,Kubis,0.0
+Sliyeg,2023,Kubis,0.0
+Jatibarang,2023,Kubis,0.0
+Balongan,2023,Kubis,0.0
+Indramayu,2023,Kubis,0.0
+Sindang,2023,Kubis,0.0
+Cantigi,2023,Kubis,0.0
+Pasekan,2023,Kubis,0.0
+Lohbener,2023,Kubis,0.0
+Arahan,2023,Kubis,0.0
+Losarang,2023,Kubis,0.0
+Kandanghaur,2023,Kubis,0.0
+Bongas,2023,Kubis,0.0
+Anjatan,2023,Kubis,0.0
+Sukra,2023,Kubis,0.0
+Patrol,2023,Kubis,0.0
+Haurgeulis,2023,Labu Siam,0.0
+Gantar,2023,Labu Siam,0.0
+Kroya,2023,Labu Siam,8.0
+Gabuswetan,2023,Labu Siam,0.0
+Cikedung,2023,Labu Siam,0.0
+Terisi,2023,Labu Siam,0.0
+Lelea,2023,Labu Siam,0.0
+Bangodua,2023,Labu Siam,0.0
+Tukdana,2023,Labu Siam,0.0
+Widasari,2023,Labu Siam,0.0
+Kertasemaya,2023,Labu Siam,0.0
+Sukagumiwang,2023,Labu Siam,0.0
+Krangkeng,2023,Labu Siam,0.0
+Karangampel,2023,Labu Siam,0.0
+Kedokan Bunder,2023,Labu Siam,8.0
+Juntinyuat,2023,Labu Siam,11.0
+Sliyeg,2023,Labu Siam,0.0
+Jatibarang,2023,Labu Siam,1.0
+Balongan,2023,Labu Siam,0.0
+Indramayu,2023,Labu Siam,0.0
+Sindang,2023,Labu Siam,0.0
+Cantigi,2023,Labu Siam,0.0
+Pasekan,2023,Labu Siam,0.0
+Lohbener,2023,Labu Siam,0.0
+Arahan,2023,Labu Siam,0.0
+Losarang,2023,Labu Siam,0.0
+Kandanghaur,2023,Labu Siam,0.0
+Bongas,2023,Labu Siam,0.0
+Anjatan,2023,Labu Siam,2.0
+Sukra,2023,Labu Siam,0.0
+Patrol,2023,Labu Siam,0.0
+Haurgeulis,2023,Melon,0.0
+Gantar,2023,Melon,2.0
+Kroya,2023,Melon,0.0
+Gabuswetan,2023,Melon,1.0
+Cikedung,2023,Melon,0.0
+Terisi,2023,Melon,0.0
+Lelea,2023,Melon,0.0
+Bangodua,2023,Melon,1.0
+Tukdana,2023,Melon,0.0
+Widasari,2023,Melon,0.0
+Kertasemaya,2023,Melon,0.0
+Sukagumiwang,2023,Melon,0.0
+Krangkeng,2023,Melon,0.0
+Karangampel,2023,Melon,0.0
+Kedokan Bunder,2023,Melon,0.0
+Juntinyuat,2023,Melon,0.0
+Sliyeg,2023,Melon,0.0
+Jatibarang,2023,Melon,1.0
+Balongan,2023,Melon,0.0
+Indramayu,2023,Melon,1.0
+Sindang,2023,Melon,0.0
+Cantigi,2023,Melon,0.0
+Pasekan,2023,Melon,0.0
+Lohbener,2023,Melon,0.0
+Arahan,2023,Melon,0.0
+Losarang,2023,Melon,0.0
+Kandanghaur,2023,Melon,0.0
+Bongas,2023,Melon,0.0
+Anjatan,2023,Melon,0.0
+Sukra,2023,Melon,0.0
+Patrol,2023,Melon,0.0
+Haurgeulis,2023,Paprika,0.0
+Gantar,2023,Paprika,0.0
+Kroya,2023,Paprika,9.0
+Gabuswetan,2023,Paprika,0.0
+Cikedung,2023,Paprika,0.0
+Terisi,2023,Paprika,0.0
+Lelea,2023,Paprika,0.0
+Bangodua,2023,Paprika,0.0
+Tukdana,2023,Paprika,0.0
+Widasari,2023,Paprika,0.0
+Kertasemaya,2023,Paprika,0.0
+Sukagumiwang,2023,Paprika,0.0
+Krangkeng,2023,Paprika,0.0
+Karangampel,2023,Paprika,0.0
+Kedokan Bunder,2023,Paprika,0.0
+Juntinyuat,2023,Paprika,0.0
+Sliyeg,2023,Paprika,0.0
+Jatibarang,2023,Paprika,1.0
+Balongan,2023,Paprika,0.0
+Indramayu,2023,Paprika,0.0
+Sindang,2023,Paprika,0.0
+Cantigi,2023,Paprika,0.0
+Pasekan,2023,Paprika,0.0
+Lohbener,2023,Paprika,0.0
+Arahan,2023,Paprika,0.0
+Losarang,2023,Paprika,0.0
+Kandanghaur,2023,Paprika,0.0
+Bongas,2023,Paprika,0.0
+Anjatan,2023,Paprika,0.0
+Sukra,2023,Paprika,0.0
+Patrol,2023,Paprika,0.0
+Haurgeulis,2023,Petsai/Sawi,0.0
+Gantar,2023,Petsai/Sawi,0.0
+Kroya,2023,Petsai/Sawi,0.0
+Gabuswetan,2023,Petsai/Sawi,2.0
+Cikedung,2023,Petsai/Sawi,0.0
+Terisi,2023,Petsai/Sawi,0.0
+Lelea,2023,Petsai/Sawi,0.0
+Bangodua,2023,Petsai/Sawi,1.0
+Tukdana,2023,Petsai/Sawi,0.0
+Widasari,2023,Petsai/Sawi,2.0
+Kertasemaya,2023,Petsai/Sawi,11.0
+Sukagumiwang,2023,Petsai/Sawi,0.0
+Krangkeng,2023,Petsai/Sawi,0.0
+Karangampel,2023,Petsai/Sawi,0.0
+Kedokan Bunder,2023,Petsai/Sawi,14.0
+Juntinyuat,2023,Petsai/Sawi,7.0
+Sliyeg,2023,Petsai/Sawi,0.0
+Jatibarang,2023,Petsai/Sawi,7.0
+Balongan,2023,Petsai/Sawi,0.0
+Indramayu,2023,Petsai/Sawi,0.0
+Sindang,2023,Petsai/Sawi,0.0
+Cantigi,2023,Petsai/Sawi,0.0
+Pasekan,2023,Petsai/Sawi,0.0
+Lohbener,2023,Petsai/Sawi,0.0
+Arahan,2023,Petsai/Sawi,65.0
+Losarang,2023,Petsai/Sawi,0.0
+Kandanghaur,2023,Petsai/Sawi,2.0
+Bongas,2023,Petsai/Sawi,0.0
+Anjatan,2023,Petsai/Sawi,2.0
+Sukra,2023,Petsai/Sawi,1.0
+Patrol,2023,Petsai/Sawi,3.0
+Haurgeulis,2023,Semangka,0.0
+Gantar,2023,Semangka,7.0
+Kroya,2023,Semangka,0.0
+Gabuswetan,2023,Semangka,3.0
+Cikedung,2023,Semangka,0.0
+Terisi,2023,Semangka,5.0
+Lelea,2023,Semangka,0.0
+Bangodua,2023,Semangka,0.0
+Tukdana,2023,Semangka,0.0
+Widasari,2023,Semangka,0.0
+Kertasemaya,2023,Semangka,0.0
+Sukagumiwang,2023,Semangka,0.0
+Krangkeng,2023,Semangka,11.0
+Karangampel,2023,Semangka,3.0
+Kedokan Bunder,2023,Semangka,0.0
+Juntinyuat,2023,Semangka,27.0
+Sliyeg,2023,Semangka,0.0
+Jatibarang,2023,Semangka,0.0
+Balongan,2023,Semangka,1.0
+Indramayu,2023,Semangka,5.0
+Sindang,2023,Semangka,0.0
+Cantigi,2023,Semangka,13.0
+Pasekan,2023,Semangka,27.0
+Lohbener,2023,Semangka,0.0
+Arahan,2023,Semangka,0.0
+Losarang,2023,Semangka,0.0
+Kandanghaur,2023,Semangka,0.0
+Bongas,2023,Semangka,0.0
+Anjatan,2023,Semangka,0.0
+Sukra,2023,Semangka,0.0
+Patrol,2023,Semangka,0.0
+Haurgeulis,2023,Stroberi,0.0
+Gantar,2023,Stroberi,0.0
+Kroya,2023,Stroberi,0.0
+Gabuswetan,2023,Stroberi,0.0
+Cikedung,2023,Stroberi,0.0
+Terisi,2023,Stroberi,0.0
+Lelea,2023,Stroberi,0.0
+Bangodua,2023,Stroberi,0.0
+Tukdana,2023,Stroberi,0.0
+Widasari,2023,Stroberi,0.0
+Kertasemaya,2023,Stroberi,0.0
+Sukagumiwang,2023,Stroberi,0.0
+Krangkeng,2023,Stroberi,0.0
+Karangampel,2023,Stroberi,0.0
+Kedokan Bunder,2023,Stroberi,0.0
+Juntinyuat,2023,Stroberi,0.0
+Sliyeg,2023,Stroberi,0.0
+Jatibarang,2023,Stroberi,0.0
+Balongan,2023,Stroberi,0.0
+Indramayu,2023,Stroberi,0.0
+Sindang,2023,Stroberi,0.0
+Cantigi,2023,Stroberi,0.0
+Pasekan,2023,Stroberi,0.0
+Lohbener,2023,Stroberi,0.0
+Arahan,2023,Stroberi,0.0
+Losarang,2023,Stroberi,0.0
+Kandanghaur,2023,Stroberi,0.0
+Bongas,2023,Stroberi,0.0
+Anjatan,2023,Stroberi,0.0
+Sukra,2023,Stroberi,0.0
+Patrol,2023,Stroberi,0.0
+Haurgeulis,2023,Terung,0.0
+Gantar,2023,Terung,2.0
+Kroya,2023,Terung,3.0
+Gabuswetan,2023,Terung,2.0
+Cikedung,2023,Terung,3.0
+Terisi,2023,Terung,13.0
+Lelea,2023,Terung,2.0
+Bangodua,2023,Terung,0.0
+Tukdana,2023,Terung,0.0
+Widasari,2023,Terung,0.0
+Kertasemaya,2023,Terung,2.0
+Sukagumiwang,2023,Terung,0.0
+Krangkeng,2023,Terung,4.0
+Karangampel,2023,Terung,2.0
+Kedokan Bunder,2023,Terung,14.0
+Juntinyuat,2023,Terung,11.0
+Sliyeg,2023,Terung,26.0
+Jatibarang,2023,Terung,8.0
+Balongan,2023,Terung,0.0
+Indramayu,2023,Terung,0.0
+Sindang,2023,Terung,0.0
+Cantigi,2023,Terung,0.0
+Pasekan,2023,Terung,0.0
+Lohbener,2023,Terung,0.0
+Arahan,2023,Terung,0.0
+Losarang,2023,Terung,3.0
+Kandanghaur,2023,Terung,2.0
+Bongas,2023,Terung,7.0
+Anjatan,2023,Terung,22.0
+Sukra,2023,Terung,0.0
+Patrol,2023,Terung,18.0
+Haurgeulis,2023,Tomat,0.0
+Gantar,2023,Tomat,0.0
+Kroya,2023,Tomat,0.0
+Gabuswetan,2023,Tomat,2.0
+Cikedung,2023,Tomat,0.0
+Terisi,2023,Tomat,0.0
+Lelea,2023,Tomat,0.0
+Bangodua,2023,Tomat,2.0
+Tukdana,2023,Tomat,0.0
+Widasari,2023,Tomat,2.0
+Kertasemaya,2023,Tomat,3.0
+Sukagumiwang,2023,Tomat,0.0
+Krangkeng,2023,Tomat,6.0
+Karangampel,2023,Tomat,3.0
+Kedokan Bunder,2023,Tomat,12.0
+Juntinyuat,2023,Tomat,10.0
+Sliyeg,2023,Tomat,0.0
+Jatibarang,2023,Tomat,0.0
+Balongan,2023,Tomat,0.0
+Indramayu,2023,Tomat,0.0
+Sindang,2023,Tomat,0.0
+Cantigi,2023,Tomat,0.0
+Pasekan,2023,Tomat,0.0
+Lohbener,2023,Tomat,0.0
+Arahan,2023,Tomat,0.0
+Losarang,2023,Tomat,2.0
+Kandanghaur,2023,Tomat,1.0
+Bongas,2023,Tomat,4.0
+Anjatan,2023,Tomat,2.0
+Sukra,2023,Tomat,1.0
+Patrol,2023,Tomat,17.0
+Haurgeulis,2023,Wortel,0.0
+Gantar,2023,Wortel,0.0
+Kroya,2023,Wortel,0.0
+Gabuswetan,2023,Wortel,0.0
+Cikedung,2023,Wortel,0.0
+Terisi,2023,Wortel,0.0
+Lelea,2023,Wortel,0.0
+Bangodua,2023,Wortel,0.0
+Tukdana,2023,Wortel,0.0
+Widasari,2023,Wortel,0.0
+Kertasemaya,2023,Wortel,0.0
+Sukagumiwang,2023,Wortel,0.0
+Krangkeng,2023,Wortel,0.0
+Karangampel,2023,Wortel,0.0
+Kedokan Bunder,2023,Wortel,0.0
+Juntinyuat,2023,Wortel,0.0
+Sliyeg,2023,Wortel,0.0
+Jatibarang,2023,Wortel,0.0
+Balongan,2023,Wortel,0.0
+Indramayu,2023,Wortel,0.0
+Sindang,2023,Wortel,0.0
+Cantigi,2023,Wortel,0.0
+Pasekan,2023,Wortel,0.0
+Lohbener,2023,Wortel,0.0
+Arahan,2023,Wortel,0.0
+Losarang,2023,Wortel,0.0
+Kandanghaur,2023,Wortel,0.0
+Bongas,2023,Wortel,0.0
+Anjatan,2023,Wortel,0.0
+Sukra,2023,Wortel,0.0
+Patrol,2023,Wortel,0.0
+Haurgeulis,2023,Cabai Besar/TW/Teropong,3.0
+Gantar,2023,Cabai Besar/TW/Teropong,608.0
+Kroya,2023,Cabai Besar/TW/Teropong,65.0
+Gabuswetan,2023,Cabai Besar/TW/Teropong,8.0
+Cikedung,2023,Cabai Besar/TW/Teropong,2.0
+Terisi,2023,Cabai Besar/TW/Teropong,50.0
+Lelea,2023,Cabai Besar/TW/Teropong,0.0
+Bangodua,2023,Cabai Besar/TW/Teropong,5.0
+Tukdana,2023,Cabai Besar/TW/Teropong,1.0
+Widasari,2023,Cabai Besar/TW/Teropong,6.0
+Kertasemaya,2023,Cabai Besar/TW/Teropong,6.0
+Sukagumiwang,2023,Cabai Besar/TW/Teropong,0.0
+Krangkeng,2023,Cabai Besar/TW/Teropong,8.0
+Karangampel,2023,Cabai Besar/TW/Teropong,3.0
+Kedokan Bunder,2023,Cabai Besar/TW/Teropong,7.0
+Juntinyuat,2023,Cabai Besar/TW/Teropong,0.0
+Sliyeg,2023,Cabai Besar/TW/Teropong,0.0
+Jatibarang,2023,Cabai Besar/TW/Teropong,0.0
+Balongan,2023,Cabai Besar/TW/Teropong,0.0
+Indramayu,2023,Cabai Besar/TW/Teropong,0.0
+Sindang,2023,Cabai Besar/TW/Teropong,0.0
+Cantigi,2023,Cabai Besar/TW/Teropong,0.0
+Pasekan,2023,Cabai Besar/TW/Teropong,1.0
+Lohbener,2023,Cabai Besar/TW/Teropong,0.0
+Arahan,2023,Cabai Besar/TW/Teropong,0.0
+Losarang,2023,Cabai Besar/TW/Teropong,2.0
+Kandanghaur,2023,Cabai Besar/TW/Teropong,2.0
+Bongas,2023,Cabai Besar/TW/Teropong,2.0
+Anjatan,2023,Cabai Besar/TW/Teropong,20.0
+Sukra,2023,Cabai Besar/TW/Teropong,0.0
+Patrol,2023,Cabai Besar/TW/Teropong,0.0
+Haurgeulis,2023,Cabai Keriting,0.0
+Gantar,2023,Cabai Keriting,50.0
+Kroya,2023,Cabai Keriting,3.0
+Gabuswetan,2023,Cabai Keriting,3.0
+Cikedung,2023,Cabai Keriting,0.0
+Terisi,2023,Cabai Keriting,0.0
+Lelea,2023,Cabai Keriting,0.0
+Bangodua,2023,Cabai Keriting,7.0
+Tukdana,2023,Cabai Keriting,0.0
+Widasari,2023,Cabai Keriting,1.0
+Kertasemaya,2023,Cabai Keriting,0.0
+Sukagumiwang,2023,Cabai Keriting,0.0
+Krangkeng,2023,Cabai Keriting,0.0
+Karangampel,2023,Cabai Keriting,0.0
+Kedokan Bunder,2023,Cabai Keriting,0.0
+Juntinyuat,2023,Cabai Keriting,0.0
+Sliyeg,2023,Cabai Keriting,0.0
+Jatibarang,2023,Cabai Keriting,0.0
+Balongan,2023,Cabai Keriting,0.0
+Indramayu,2023,Cabai Keriting,0.0
+Sindang,2023,Cabai Keriting,0.0
+Cantigi,2023,Cabai Keriting,0.0
+Pasekan,2023,Cabai Keriting,0.0
+Lohbener,2023,Cabai Keriting,0.0
+Arahan,2023,Cabai Keriting,0.0
+Losarang,2023,Cabai Keriting,0.0
+Kandanghaur,2023,Cabai Keriting,2.0
+Bongas,2023,Cabai Keriting,0.0
+Anjatan,2023,Cabai Keriting,0.0
+Sukra,2023,Cabai Keriting,0.0
+Patrol,2023,Cabai Keriting,3.0
+Haurgeulis,2023,Jamur tiram,791.0
+Gantar,2023,Jamur tiram,0.0
+Kroya,2023,Jamur tiram,0.0
+Gabuswetan,2023,Jamur tiram,0.0
+Cikedung,2023,Jamur tiram,800.0
+Terisi,2023,Jamur tiram,100.0
+Lelea,2023,Jamur tiram,0.0
+Bangodua,2023,Jamur tiram,0.0
+Tukdana,2023,Jamur tiram,0.0
+Widasari,2023,Jamur tiram,0.0
+Kertasemaya,2023,Jamur tiram,2.7
+Sukagumiwang,2023,Jamur tiram,480.0
+Krangkeng,2023,Jamur tiram,0.0
+Karangampel,2023,Jamur tiram,0.0
+Kedokan Bunder,2023,Jamur tiram,0.0
+Juntinyuat,2023,Jamur tiram,0.0
+Sliyeg,2023,Jamur tiram,0.0
+Jatibarang,2023,Jamur tiram,563.0
+Balongan,2023,Jamur tiram,0.0
+Indramayu,2023,Jamur tiram,0.0
+Sindang,2023,Jamur tiram,0.0
+Cantigi,2023,Jamur tiram,0.0
+Pasekan,2023,Jamur tiram,0.0
+Lohbener,2023,Jamur tiram,557.0
+Arahan,2023,Jamur tiram,0.0
+Losarang,2023,Jamur tiram,0.0
+Kandanghaur,2023,Jamur tiram,0.0
+Bongas,2023,Jamur tiram,0.0
+Anjatan,2023,Jamur tiram,4.16
+Sukra,2023,Jamur tiram,832.0
+Patrol,2023,Jamur tiram,0.0
+Haurgeulis,2023,Jamur Merang,0.0
+Gantar,2023,Jamur Merang,1.0
+Kroya,2023,Jamur Merang,0.0
+Gabuswetan,2023,Jamur Merang,0.0
+Cikedung,2023,Jamur Merang,0.0
+Terisi,2023,Jamur Merang,0.0
+Lelea,2023,Jamur Merang,0.0
+Bangodua,2023,Jamur Merang,0.0
+Tukdana,2023,Jamur Merang,0.0
+Widasari,2023,Jamur Merang,0.0
+Kertasemaya,2023,Jamur Merang,9.6
+Sukagumiwang,2023,Jamur Merang,0.0
+Krangkeng,2023,Jamur Merang,0.0
+Karangampel,2023,Jamur Merang,0.0
+Kedokan Bunder,2023,Jamur Merang,0.0
+Juntinyuat,2023,Jamur Merang,0.0
+Sliyeg,2023,Jamur Merang,0.0
+Jatibarang,2023,Jamur Merang,0.0
+Balongan,2023,Jamur Merang,0.0
+Indramayu,2023,Jamur Merang,0.0
+Sindang,2023,Jamur Merang,0.0
+Cantigi,2023,Jamur Merang,0.0
+Pasekan,2023,Jamur Merang,0.0
+Lohbener,2023,Jamur Merang,0.0
+Arahan,2023,Jamur Merang,0.0
+Losarang,2023,Jamur Merang,0.0
+Kandanghaur,2023,Jamur Merang,0.0
+Bongas,2023,Jamur Merang,0.0
+Anjatan,2023,Jamur Merang,0.0
+Sukra,2023,Jamur Merang,0.0
+Patrol,2023,Jamur Merang,0.0
+Haurgeulis,2023,Jamur Lainnya,0.0
+Gantar,2023,Jamur Lainnya,0.0
+Kroya,2023,Jamur Lainnya,0.0
+Gabuswetan,2023,Jamur Lainnya,0.0
+Cikedung,2023,Jamur Lainnya,0.0
+Terisi,2023,Jamur Lainnya,0.0
+Lelea,2023,Jamur Lainnya,0.0
+Bangodua,2023,Jamur Lainnya,0.0
+Tukdana,2023,Jamur Lainnya,0.0
+Widasari,2023,Jamur Lainnya,0.0
+Kertasemaya,2023,Jamur Lainnya,0.0
+Sukagumiwang,2023,Jamur Lainnya,0.0
+Krangkeng,2023,Jamur Lainnya,0.0
+Karangampel,2023,Jamur Lainnya,0.0
+Kedokan Bunder,2023,Jamur Lainnya,0.0
+Juntinyuat,2023,Jamur Lainnya,0.0
+Sliyeg,2023,Jamur Lainnya,0.0
+Jatibarang,2023,Jamur Lainnya,0.0
+Balongan,2023,Jamur Lainnya,0.0
+Indramayu,2023,Jamur Lainnya,0.0
+Sindang,2023,Jamur Lainnya,0.0
+Cantigi,2023,Jamur Lainnya,0.0
+Pasekan,2023,Jamur Lainnya,0.0
+Lohbener,2023,Jamur Lainnya,0.0
+Arahan,2023,Jamur Lainnya,0.0
+Losarang,2023,Jamur Lainnya,0.0
+Kandanghaur,2023,Jamur Lainnya,0.0
+Bongas,2023,Jamur Lainnya,0.0
+Anjatan,2023,Jamur Lainnya,0.0
+Sukra,2023,Jamur Lainnya,0.0
+Patrol,2023,Jamur Lainnya,0.0
+Haurgeulis,2024,Bawang Daun,0.0
+Gantar,2024,Bawang Daun,0.0
+Kroya,2024,Bawang Daun,0.0
+Gabuswetan,2024,Bawang Daun,0.0
+Cikedung,2024,Bawang Daun,0.0
+Terisi,2024,Bawang Daun,0.0
+Lelea,2024,Bawang Daun,0.0
+Bangodua,2024,Bawang Daun,0.0
+Tukdana,2024,Bawang Daun,0.0
+Widasari,2024,Bawang Daun,1000.0
+Kertasemaya,2024,Bawang Daun,1200.0
+Sukagumiwang,2024,Bawang Daun,213.0
+Krangkeng,2024,Bawang Daun,0.0
+Karangampel,2024,Bawang Daun,0.0
+Kedokan Bunder,2024,Bawang Daun,0.0
+Juntinyuat,2024,Bawang Daun,0.0
+Sliyeg,2024,Bawang Daun,0.0
+Jatibarang,2024,Bawang Daun,0.0
+Balongan,2024,Bawang Daun,0.0
+Indramayu,2024,Bawang Daun,0.0
+Sindang,2024,Bawang Daun,0.0
+Cantigi,2024,Bawang Daun,0.0
+Pasekan,2024,Bawang Daun,0.0
+Lohbener,2024,Bawang Daun,0.0
+Arahan,2024,Bawang Daun,0.0
+Losarang,2024,Bawang Daun,0.0
+Kandanghaur,2024,Bawang Daun,0.0
+Bongas,2024,Bawang Daun,0.0
+Anjatan,2024,Bawang Daun,0.0
+Sukra,2024,Bawang Daun,0.0
+Patrol,2024,Bawang Daun,0.0
+Haurgeulis,2024,Bawang Merah,0.0
+Gantar,2024,Bawang Merah,0.0
+Kroya,2024,Bawang Merah,50.0
+Gabuswetan,2024,Bawang Merah,1750.0
+Cikedung,2024,Bawang Merah,0.0
+Terisi,2024,Bawang Merah,0.0
+Lelea,2024,Bawang Merah,0.0
+Bangodua,2024,Bawang Merah,1900.0
+Tukdana,2024,Bawang Merah,0.0
+Widasari,2024,Bawang Merah,250.0
+Kertasemaya,2024,Bawang Merah,0.0
+Sukagumiwang,2024,Bawang Merah,0.0
+Krangkeng,2024,Bawang Merah,6250.0
+Karangampel,2024,Bawang Merah,133.0
+Kedokan Bunder,2024,Bawang Merah,0.0
+Juntinyuat,2024,Bawang Merah,710.0
+Sliyeg,2024,Bawang Merah,0.0
+Jatibarang,2024,Bawang Merah,75.0
+Balongan,2024,Bawang Merah,299.0
+Indramayu,2024,Bawang Merah,0.0
+Sindang,2024,Bawang Merah,0.0
+Cantigi,2024,Bawang Merah,0.0
+Pasekan,2024,Bawang Merah,0.0
+Lohbener,2024,Bawang Merah,0.0
+Arahan,2024,Bawang Merah,0.0
+Losarang,2024,Bawang Merah,1010.0
+Kandanghaur,2024,Bawang Merah,100.0
+Bongas,2024,Bawang Merah,800.0
+Anjatan,2024,Bawang Merah,2200.0
+Sukra,2024,Bawang Merah,190.0
+Patrol,2024,Bawang Merah,13400.0
+Haurgeulis,2024,Bawang Putih,0.0
+Gantar,2024,Bawang Putih,0.0
+Kroya,2024,Bawang Putih,0.0
+Gabuswetan,2024,Bawang Putih,0.0
+Cikedung,2024,Bawang Putih,0.0
+Terisi,2024,Bawang Putih,0.0
+Lelea,2024,Bawang Putih,0.0
+Bangodua,2024,Bawang Putih,0.0
+Tukdana,2024,Bawang Putih,0.0
+Widasari,2024,Bawang Putih,0.0
+Kertasemaya,2024,Bawang Putih,0.0
+Sukagumiwang,2024,Bawang Putih,0.0
+Krangkeng,2024,Bawang Putih,0.0
+Karangampel,2024,Bawang Putih,0.0
+Kedokan Bunder,2024,Bawang Putih,0.0
+Juntinyuat,2024,Bawang Putih,0.0
+Sliyeg,2024,Bawang Putih,0.0
+Jatibarang,2024,Bawang Putih,0.0
+Balongan,2024,Bawang Putih,0.0
+Indramayu,2024,Bawang Putih,0.0
+Sindang,2024,Bawang Putih,0.0
+Cantigi,2024,Bawang Putih,0.0
+Pasekan,2024,Bawang Putih,0.0
+Lohbener,2024,Bawang Putih,0.0
+Arahan,2024,Bawang Putih,0.0
+Losarang,2024,Bawang Putih,0.0
+Kandanghaur,2024,Bawang Putih,0.0
+Bongas,2024,Bawang Putih,0.0
+Anjatan,2024,Bawang Putih,0.0
+Sukra,2024,Bawang Putih,0.0
+Patrol,2024,Bawang Putih,0.0
+Haurgeulis,2024,Bayam,0.0
+Gantar,2024,Bayam,0.0
+Kroya,2024,Bayam,0.0
+Gabuswetan,2024,Bayam,150.0
+Cikedung,2024,Bayam,0.0
+Terisi,2024,Bayam,0.0
+Lelea,2024,Bayam,0.0
+Bangodua,2024,Bayam,3000.0
+Tukdana,2024,Bayam,0.0
+Widasari,2024,Bayam,0.0
+Kertasemaya,2024,Bayam,0.0
+Sukagumiwang,2024,Bayam,0.0
+Krangkeng,2024,Bayam,0.0
+Karangampel,2024,Bayam,0.0
+Kedokan Bunder,2024,Bayam,0.0
+Juntinyuat,2024,Bayam,0.0
+Sliyeg,2024,Bayam,2600.0
+Jatibarang,2024,Bayam,150.0
+Balongan,2024,Bayam,0.0
+Indramayu,2024,Bayam,0.0
+Sindang,2024,Bayam,0.0
+Cantigi,2024,Bayam,0.0
+Pasekan,2024,Bayam,0.0
+Lohbener,2024,Bayam,0.0
+Arahan,2024,Bayam,0.0
+Losarang,2024,Bayam,0.0
+Kandanghaur,2024,Bayam,0.0
+Bongas,2024,Bayam,600.0
+Anjatan,2024,Bayam,0.0
+Sukra,2024,Bayam,0.0
+Patrol,2024,Bayam,0.0
+Haurgeulis,2024,Buncis,0.0
+Gantar,2024,Buncis,0.0
+Kroya,2024,Buncis,0.0
+Gabuswetan,2024,Buncis,0.0
+Cikedung,2024,Buncis,0.0
+Terisi,2024,Buncis,9000.0
+Lelea,2024,Buncis,0.0
+Bangodua,2024,Buncis,0.0
+Tukdana,2024,Buncis,0.0
+Widasari,2024,Buncis,0.0
+Kertasemaya,2024,Buncis,0.0
+Sukagumiwang,2024,Buncis,0.0
+Krangkeng,2024,Buncis,0.0
+Karangampel,2024,Buncis,0.0
+Kedokan Bunder,2024,Buncis,0.0
+Juntinyuat,2024,Buncis,0.0
+Sliyeg,2024,Buncis,0.0
+Jatibarang,2024,Buncis,0.0
+Balongan,2024,Buncis,0.0
+Indramayu,2024,Buncis,0.0
+Sindang,2024,Buncis,0.0
+Cantigi,2024,Buncis,0.0
+Pasekan,2024,Buncis,0.0
+Lohbener,2024,Buncis,0.0
+Arahan,2024,Buncis,0.0
+Losarang,2024,Buncis,0.0
+Kandanghaur,2024,Buncis,0.0
+Bongas,2024,Buncis,0.0
+Anjatan,2024,Buncis,0.0
+Sukra,2024,Buncis,0.0
+Patrol,2024,Buncis,0.0
+Haurgeulis,2024,Cabai Rawit,146.0
+Gantar,2024,Cabai Rawit,550.0
+Kroya,2024,Cabai Rawit,0.0
+Gabuswetan,2024,Cabai Rawit,180.0
+Cikedung,2024,Cabai Rawit,0.0
+Terisi,2024,Cabai Rawit,0.0
+Lelea,2024,Cabai Rawit,0.0
+Bangodua,2024,Cabai Rawit,0.0
+Tukdana,2024,Cabai Rawit,0.0
+Widasari,2024,Cabai Rawit,100.0
+Kertasemaya,2024,Cabai Rawit,300.0
+Sukagumiwang,2024,Cabai Rawit,469.0
+Krangkeng,2024,Cabai Rawit,742.0
+Karangampel,2024,Cabai Rawit,79.0
+Kedokan Bunder,2024,Cabai Rawit,1200.0
+Juntinyuat,2024,Cabai Rawit,210.0
+Sliyeg,2024,Cabai Rawit,3200.0
+Jatibarang,2024,Cabai Rawit,0.0
+Balongan,2024,Cabai Rawit,78.0
+Indramayu,2024,Cabai Rawit,50.0
+Sindang,2024,Cabai Rawit,0.0
+Cantigi,2024,Cabai Rawit,337.0
+Pasekan,2024,Cabai Rawit,100.0
+Lohbener,2024,Cabai Rawit,22.0
+Arahan,2024,Cabai Rawit,6900.0
+Losarang,2024,Cabai Rawit,920.0
+Kandanghaur,2024,Cabai Rawit,350.0
+Bongas,2024,Cabai Rawit,0.0
+Anjatan,2024,Cabai Rawit,200.0
+Sukra,2024,Cabai Rawit,10.0
+Patrol,2024,Cabai Rawit,1400.0
+Haurgeulis,2024,Kacang Panjang,111.0
+Gantar,2024,Kacang Panjang,400.0
+Kroya,2024,Kacang Panjang,4442.0
+Gabuswetan,2024,Kacang Panjang,500.0
+Cikedung,2024,Kacang Panjang,500.0
+Terisi,2024,Kacang Panjang,300.0
+Lelea,2024,Kacang Panjang,100.0
+Bangodua,2024,Kacang Panjang,1600.0
+Tukdana,2024,Kacang Panjang,300.0
+Widasari,2024,Kacang Panjang,150.0
+Kertasemaya,2024,Kacang Panjang,150.0
+Sukagumiwang,2024,Kacang Panjang,410.0
+Krangkeng,2024,Kacang Panjang,713.0
+Karangampel,2024,Kacang Panjang,179.0
+Kedokan Bunder,2024,Kacang Panjang,2800.0
+Juntinyuat,2024,Kacang Panjang,1630.0
+Sliyeg,2024,Kacang Panjang,4100.0
+Jatibarang,2024,Kacang Panjang,0.0
+Balongan,2024,Kacang Panjang,14.0
+Indramayu,2024,Kacang Panjang,400.0
+Sindang,2024,Kacang Panjang,0.0
+Cantigi,2024,Kacang Panjang,50.0
+Pasekan,2024,Kacang Panjang,0.0
+Lohbener,2024,Kacang Panjang,0.0
+Arahan,2024,Kacang Panjang,0.0
+Losarang,2024,Kacang Panjang,50.0
+Kandanghaur,2024,Kacang Panjang,250.0
+Bongas,2024,Kacang Panjang,400.0
+Anjatan,2024,Kacang Panjang,1600.0
+Sukra,2024,Kacang Panjang,60.0
+Patrol,2024,Kacang Panjang,2100.0
+Haurgeulis,2024,Kangkung,134.0
+Gantar,2024,Kangkung,200.0
+Kroya,2024,Kangkung,0.0
+Gabuswetan,2024,Kangkung,130.0
+Cikedung,2024,Kangkung,0.0
+Terisi,2024,Kangkung,300.0
+Lelea,2024,Kangkung,0.0
+Bangodua,2024,Kangkung,3800.0
+Tukdana,2024,Kangkung,400.0
+Widasari,2024,Kangkung,700.0
+Kertasemaya,2024,Kangkung,900.0
+Sukagumiwang,2024,Kangkung,720.0
+Krangkeng,2024,Kangkung,121.0
+Karangampel,2024,Kangkung,100.0
+Kedokan Bunder,2024,Kangkung,3500.0
+Juntinyuat,2024,Kangkung,90.0
+Sliyeg,2024,Kangkung,0.0
+Jatibarang,2024,Kangkung,2300.0
+Balongan,2024,Kangkung,0.0
+Indramayu,2024,Kangkung,150.0
+Sindang,2024,Kangkung,0.0
+Cantigi,2024,Kangkung,0.0
+Pasekan,2024,Kangkung,0.0
+Lohbener,2024,Kangkung,3.0
+Arahan,2024,Kangkung,0.0
+Losarang,2024,Kangkung,160.0
+Kandanghaur,2024,Kangkung,350.0
+Bongas,2024,Kangkung,400.0
+Anjatan,2024,Kangkung,0.0
+Sukra,2024,Kangkung,40.0
+Patrol,2024,Kangkung,1600.0
+Haurgeulis,2024,Kembang Kol,0.0
+Gantar,2024,Kembang Kol,0.0
+Kroya,2024,Kembang Kol,0.0
+Gabuswetan,2024,Kembang Kol,0.0
+Cikedung,2024,Kembang Kol,0.0
+Terisi,2024,Kembang Kol,0.0
+Lelea,2024,Kembang Kol,0.0
+Bangodua,2024,Kembang Kol,700.0
+Tukdana,2024,Kembang Kol,0.0
+Widasari,2024,Kembang Kol,210.0
+Kertasemaya,2024,Kembang Kol,0.0
+Sukagumiwang,2024,Kembang Kol,0.0
+Krangkeng,2024,Kembang Kol,0.0
+Karangampel,2024,Kembang Kol,121.0
+Kedokan Bunder,2024,Kembang Kol,1700.0
+Juntinyuat,2024,Kembang Kol,1330.0
+Sliyeg,2024,Kembang Kol,0.0
+Jatibarang,2024,Kembang Kol,0.0
+Balongan,2024,Kembang Kol,0.0
+Indramayu,2024,Kembang Kol,0.0
+Sindang,2024,Kembang Kol,0.0
+Cantigi,2024,Kembang Kol,76.0
+Pasekan,2024,Kembang Kol,0.0
+Lohbener,2024,Kembang Kol,0.0
+Arahan,2024,Kembang Kol,500.0
+Losarang,2024,Kembang Kol,0.0
+Kandanghaur,2024,Kembang Kol,50.0
+Bongas,2024,Kembang Kol,0.0
+Anjatan,2024,Kembang Kol,800.0
+Sukra,2024,Kembang Kol,20.0
+Patrol,2024,Kembang Kol,2000.0
+Haurgeulis,2024,Kentang,0.0
+Gantar,2024,Kentang,0.0
+Kroya,2024,Kentang,0.0
+Gabuswetan,2024,Kentang,0.0
+Cikedung,2024,Kentang,0.0
+Terisi,2024,Kentang,0.0
+Lelea,2024,Kentang,0.0
+Bangodua,2024,Kentang,0.0
+Tukdana,2024,Kentang,0.0
+Widasari,2024,Kentang,0.0
+Kertasemaya,2024,Kentang,0.0
+Sukagumiwang,2024,Kentang,0.0
+Krangkeng,2024,Kentang,0.0
+Karangampel,2024,Kentang,0.0
+Kedokan Bunder,2024,Kentang,0.0
+Juntinyuat,2024,Kentang,0.0
+Sliyeg,2024,Kentang,0.0
+Jatibarang,2024,Kentang,0.0
+Balongan,2024,Kentang,0.0
+Indramayu,2024,Kentang,0.0
+Sindang,2024,Kentang,0.0
+Cantigi,2024,Kentang,0.0
+Pasekan,2024,Kentang,0.0
+Lohbener,2024,Kentang,0.0
+Arahan,2024,Kentang,0.0
+Losarang,2024,Kentang,0.0
+Kandanghaur,2024,Kentang,0.0
+Bongas,2024,Kentang,0.0
+Anjatan,2024,Kentang,0.0
+Sukra,2024,Kentang,0.0
+Patrol,2024,Kentang,0.0
+Haurgeulis,2024,Ketimun,280.0
+Gantar,2024,Ketimun,250.0
+Kroya,2024,Ketimun,500.0
+Gabuswetan,2024,Ketimun,250.0
+Cikedung,2024,Ketimun,400.0
+Terisi,2024,Ketimun,300.0
+Lelea,2024,Ketimun,100.0
+Bangodua,2024,Ketimun,1400.0
+Tukdana,2024,Ketimun,900.0
+Widasari,2024,Ketimun,50.0
+Kertasemaya,2024,Ketimun,200.0
+Sukagumiwang,2024,Ketimun,2200.0
+Krangkeng,2024,Ketimun,687.0
+Karangampel,2024,Ketimun,0.0
+Kedokan Bunder,2024,Ketimun,1900.0
+Juntinyuat,2024,Ketimun,950.0
+Sliyeg,2024,Ketimun,3500.0
+Jatibarang,2024,Ketimun,0.0
+Balongan,2024,Ketimun,0.0
+Indramayu,2024,Ketimun,300.0
+Sindang,2024,Ketimun,0.0
+Cantigi,2024,Ketimun,0.0
+Pasekan,2024,Ketimun,0.0
+Lohbener,2024,Ketimun,0.0
+Arahan,2024,Ketimun,0.0
+Losarang,2024,Ketimun,20.0
+Kandanghaur,2024,Ketimun,650.0
+Bongas,2024,Ketimun,0.0
+Anjatan,2024,Ketimun,2400.0
+Sukra,2024,Ketimun,40.0
+Patrol,2024,Ketimun,2300.0
+Haurgeulis,2024,Kubis,0.0
+Gantar,2024,Kubis,0.0
+Kroya,2024,Kubis,0.0
+Gabuswetan,2024,Kubis,0.0
+Cikedung,2024,Kubis,0.0
+Terisi,2024,Kubis,0.0
+Lelea,2024,Kubis,0.0
+Bangodua,2024,Kubis,0.0
+Tukdana,2024,Kubis,0.0
+Widasari,2024,Kubis,0.0
+Kertasemaya,2024,Kubis,0.0
+Sukagumiwang,2024,Kubis,0.0
+Krangkeng,2024,Kubis,0.0
+Karangampel,2024,Kubis,0.0
+Kedokan Bunder,2024,Kubis,300.0
+Juntinyuat,2024,Kubis,0.0
+Sliyeg,2024,Kubis,0.0
+Jatibarang,2024,Kubis,0.0
+Balongan,2024,Kubis,0.0
+Indramayu,2024,Kubis,0.0
+Sindang,2024,Kubis,0.0
+Cantigi,2024,Kubis,0.0
+Pasekan,2024,Kubis,0.0
+Lohbener,2024,Kubis,0.0
+Arahan,2024,Kubis,0.0
+Losarang,2024,Kubis,0.0
+Kandanghaur,2024,Kubis,0.0
+Bongas,2024,Kubis,0.0
+Anjatan,2024,Kubis,0.0
+Sukra,2024,Kubis,0.0
+Patrol,2024,Kubis,0.0
+Haurgeulis,2024,Labu Siam,0.0
+Gantar,2024,Labu Siam,0.0
+Kroya,2024,Labu Siam,14.0
+Gabuswetan,2024,Labu Siam,0.0
+Cikedung,2024,Labu Siam,0.0
+Terisi,2024,Labu Siam,0.0
+Lelea,2024,Labu Siam,0.0
+Bangodua,2024,Labu Siam,0.0
+Tukdana,2024,Labu Siam,0.0
+Widasari,2024,Labu Siam,0.0
+Kertasemaya,2024,Labu Siam,0.0
+Sukagumiwang,2024,Labu Siam,0.0
+Krangkeng,2024,Labu Siam,0.0
+Karangampel,2024,Labu Siam,0.0
+Kedokan Bunder,2024,Labu Siam,0.0
+Juntinyuat,2024,Labu Siam,1020.0
+Sliyeg,2024,Labu Siam,0.0
+Jatibarang,2024,Labu Siam,0.0
+Balongan,2024,Labu Siam,0.0
+Indramayu,2024,Labu Siam,0.0
+Sindang,2024,Labu Siam,0.0
+Cantigi,2024,Labu Siam,0.0
+Pasekan,2024,Labu Siam,0.0
+Lohbener,2024,Labu Siam,0.0
+Arahan,2024,Labu Siam,0.0
+Losarang,2024,Labu Siam,0.0
+Kandanghaur,2024,Labu Siam,0.0
+Bongas,2024,Labu Siam,0.0
+Anjatan,2024,Labu Siam,0.0
+Sukra,2024,Labu Siam,0.0
+Patrol,2024,Labu Siam,0.0
+Haurgeulis,2024,Melon,28.0
+Gantar,2024,Melon,150.0
+Kroya,2024,Melon,0.0
+Gabuswetan,2024,Melon,0.0
+Cikedung,2024,Melon,0.0
+Terisi,2024,Melon,300.0
+Lelea,2024,Melon,0.0
+Bangodua,2024,Melon,800.0
+Tukdana,2024,Melon,0.0
+Widasari,2024,Melon,0.0
+Kertasemaya,2024,Melon,0.0
+Sukagumiwang,2024,Melon,0.0
+Krangkeng,2024,Melon,0.0
+Karangampel,2024,Melon,0.0
+Kedokan Bunder,2024,Melon,0.0
+Juntinyuat,2024,Melon,160.0
+Sliyeg,2024,Melon,0.0
+Jatibarang,2024,Melon,150.0
+Balongan,2024,Melon,0.0
+Indramayu,2024,Melon,150.0
+Sindang,2024,Melon,0.0
+Cantigi,2024,Melon,0.0
+Pasekan,2024,Melon,1000.0
+Lohbener,2024,Melon,64.0
+Arahan,2024,Melon,0.0
+Losarang,2024,Melon,0.0
+Kandanghaur,2024,Melon,0.0
+Bongas,2024,Melon,0.0
+Anjatan,2024,Melon,0.0
+Sukra,2024,Melon,0.0
+Patrol,2024,Melon,0.0
+Haurgeulis,2024,Paprika,0.0
+Gantar,2024,Paprika,0.0
+Kroya,2024,Paprika,87.0
+Gabuswetan,2024,Paprika,0.0
+Cikedung,2024,Paprika,0.0
+Terisi,2024,Paprika,0.0
+Lelea,2024,Paprika,0.0
+Bangodua,2024,Paprika,0.0
+Tukdana,2024,Paprika,0.0
+Widasari,2024,Paprika,0.0
+Kertasemaya,2024,Paprika,0.0
+Sukagumiwang,2024,Paprika,0.0
+Krangkeng,2024,Paprika,0.0
+Karangampel,2024,Paprika,0.0
+Kedokan Bunder,2024,Paprika,0.0
+Juntinyuat,2024,Paprika,0.0
+Sliyeg,2024,Paprika,0.0
+Jatibarang,2024,Paprika,0.0
+Balongan,2024,Paprika,0.0
+Indramayu,2024,Paprika,0.0
+Sindang,2024,Paprika,0.0
+Cantigi,2024,Paprika,0.0
+Pasekan,2024,Paprika,0.0
+Lohbener,2024,Paprika,0.0
+Arahan,2024,Paprika,0.0
+Losarang,2024,Paprika,450.0
+Kandanghaur,2024,Paprika,0.0
+Bongas,2024,Paprika,0.0
+Anjatan,2024,Paprika,0.0
+Sukra,2024,Paprika,0.0
+Patrol,2024,Paprika,0.0
+Haurgeulis,2024,Petsai/Sawi,64.0
+Gantar,2024,Petsai/Sawi,0.0
+Kroya,2024,Petsai/Sawi,40.0
+Gabuswetan,2024,Petsai/Sawi,650.0
+Cikedung,2024,Petsai/Sawi,0.0
+Terisi,2024,Petsai/Sawi,100.0
+Lelea,2024,Petsai/Sawi,0.0
+Bangodua,2024,Petsai/Sawi,2300.0
+Tukdana,2024,Petsai/Sawi,100.0
+Widasari,2024,Petsai/Sawi,410.0
+Kertasemaya,2024,Petsai/Sawi,1200.0
+Sukagumiwang,2024,Petsai/Sawi,0.0
+Krangkeng,2024,Petsai/Sawi,0.0
+Karangampel,2024,Petsai/Sawi,0.0
+Kedokan Bunder,2024,Petsai/Sawi,2600.0
+Juntinyuat,2024,Petsai/Sawi,540.0
+Sliyeg,2024,Petsai/Sawi,0.0
+Jatibarang,2024,Petsai/Sawi,650.0
+Balongan,2024,Petsai/Sawi,0.0
+Indramayu,2024,Petsai/Sawi,0.0
+Sindang,2024,Petsai/Sawi,0.0
+Cantigi,2024,Petsai/Sawi,0.0
+Pasekan,2024,Petsai/Sawi,0.0
+Lohbener,2024,Petsai/Sawi,0.0
+Arahan,2024,Petsai/Sawi,17914.0
+Losarang,2024,Petsai/Sawi,0.0
+Kandanghaur,2024,Petsai/Sawi,0.0
+Bongas,2024,Petsai/Sawi,100.0
+Anjatan,2024,Petsai/Sawi,0.0
+Sukra,2024,Petsai/Sawi,80.0
+Patrol,2024,Petsai/Sawi,2700.0
+Haurgeulis,2024,Semangka,0.0
+Gantar,2024,Semangka,100.0
+Kroya,2024,Semangka,150.0
+Gabuswetan,2024,Semangka,300.0
+Cikedung,2024,Semangka,0.0
+Terisi,2024,Semangka,0.0
+Lelea,2024,Semangka,0.0
+Bangodua,2024,Semangka,0.0
+Tukdana,2024,Semangka,0.0
+Widasari,2024,Semangka,0.0
+Kertasemaya,2024,Semangka,0.0
+Sukagumiwang,2024,Semangka,0.0
+Krangkeng,2024,Semangka,721.0
+Karangampel,2024,Semangka,72.0
+Kedokan Bunder,2024,Semangka,300.0
+Juntinyuat,2024,Semangka,450.0
+Sliyeg,2024,Semangka,0.0
+Jatibarang,2024,Semangka,0.0
+Balongan,2024,Semangka,85.0
+Indramayu,2024,Semangka,400.0
+Sindang,2024,Semangka,0.0
+Cantigi,2024,Semangka,600.0
+Pasekan,2024,Semangka,10000.0
+Lohbener,2024,Semangka,1.0
+Arahan,2024,Semangka,0.0
+Losarang,2024,Semangka,0.0
+Kandanghaur,2024,Semangka,900.0
+Bongas,2024,Semangka,0.0
+Anjatan,2024,Semangka,0.0
+Sukra,2024,Semangka,0.0
+Patrol,2024,Semangka,0.0
+Haurgeulis,2024,Stroberi,0.0
+Gantar,2024,Stroberi,0.0
+Kroya,2024,Stroberi,0.0
+Gabuswetan,2024,Stroberi,0.0
+Cikedung,2024,Stroberi,0.0
+Terisi,2024,Stroberi,0.0
+Lelea,2024,Stroberi,0.0
+Bangodua,2024,Stroberi,0.0
+Tukdana,2024,Stroberi,0.0
+Widasari,2024,Stroberi,0.0
+Kertasemaya,2024,Stroberi,0.0
+Sukagumiwang,2024,Stroberi,0.0
+Krangkeng,2024,Stroberi,0.0
+Karangampel,2024,Stroberi,0.0
+Kedokan Bunder,2024,Stroberi,0.0
+Juntinyuat,2024,Stroberi,0.0
+Sliyeg,2024,Stroberi,0.0
+Jatibarang,2024,Stroberi,0.0
+Balongan,2024,Stroberi,0.0
+Indramayu,2024,Stroberi,0.0
+Sindang,2024,Stroberi,0.0
+Cantigi,2024,Stroberi,0.0
+Pasekan,2024,Stroberi,0.0
+Lohbener,2024,Stroberi,0.0
+Arahan,2024,Stroberi,0.0
+Losarang,2024,Stroberi,0.0
+Kandanghaur,2024,Stroberi,0.0
+Bongas,2024,Stroberi,0.0
+Anjatan,2024,Stroberi,0.0
+Sukra,2024,Stroberi,0.0
+Patrol,2024,Stroberi,0.0
+Haurgeulis,2024,Terung,52.0
+Gantar,2024,Terung,150.0
+Kroya,2024,Terung,1845.0
+Gabuswetan,2024,Terung,370.0
+Cikedung,2024,Terung,300.0
+Terisi,2024,Terung,100.0
+Lelea,2024,Terung,100.0
+Bangodua,2024,Terung,300.0
+Tukdana,2024,Terung,0.0
+Widasari,2024,Terung,10.0
+Kertasemaya,2024,Terung,500.0
+Sukagumiwang,2024,Terung,864.0
+Krangkeng,2024,Terung,816.0
+Karangampel,2024,Terung,221.0
+Kedokan Bunder,2024,Terung,2500.0
+Juntinyuat,2024,Terung,1480.0
+Sliyeg,2024,Terung,3800.0
+Jatibarang,2024,Terung,0.0
+Balongan,2024,Terung,0.0
+Indramayu,2024,Terung,0.0
+Sindang,2024,Terung,0.0
+Cantigi,2024,Terung,14.0
+Pasekan,2024,Terung,0.0
+Lohbener,2024,Terung,0.0
+Arahan,2024,Terung,5500.0
+Losarang,2024,Terung,115.0
+Kandanghaur,2024,Terung,170.0
+Bongas,2024,Terung,200.0
+Anjatan,2024,Terung,1000.0
+Sukra,2024,Terung,20.0
+Patrol,2024,Terung,1800.0
+Haurgeulis,2024,Tomat,0.0
+Gantar,2024,Tomat,150.0
+Kroya,2024,Tomat,51.0
+Gabuswetan,2024,Tomat,370.0
+Cikedung,2024,Tomat,0.0
+Terisi,2024,Tomat,0.0
+Lelea,2024,Tomat,0.0
+Bangodua,2024,Tomat,700.0
+Tukdana,2024,Tomat,0.0
+Widasari,2024,Tomat,200.0
+Kertasemaya,2024,Tomat,350.0
+Sukagumiwang,2024,Tomat,0.0
+Krangkeng,2024,Tomat,0.0
+Karangampel,2024,Tomat,200.0
+Kedokan Bunder,2024,Tomat,1100.0
+Juntinyuat,2024,Tomat,1370.0
+Sliyeg,2024,Tomat,0.0
+Jatibarang,2024,Tomat,0.0
+Balongan,2024,Tomat,0.0
+Indramayu,2024,Tomat,150.0
+Sindang,2024,Tomat,0.0
+Cantigi,2024,Tomat,110.0
+Pasekan,2024,Tomat,0.0
+Lohbener,2024,Tomat,2.0
+Arahan,2024,Tomat,0.0
+Losarang,2024,Tomat,840.0
+Kandanghaur,2024,Tomat,350.0
+Bongas,2024,Tomat,300.0
+Anjatan,2024,Tomat,0.0
+Sukra,2024,Tomat,80.0
+Patrol,2024,Tomat,2500.0
+Haurgeulis,2024,Wortel,0.0
+Gantar,2024,Wortel,0.0
+Kroya,2024,Wortel,0.0
+Gabuswetan,2024,Wortel,0.0
+Cikedung,2024,Wortel,0.0
+Terisi,2024,Wortel,0.0
+Lelea,2024,Wortel,0.0
+Bangodua,2024,Wortel,0.0
+Tukdana,2024,Wortel,0.0
+Widasari,2024,Wortel,0.0
+Kertasemaya,2024,Wortel,0.0
+Sukagumiwang,2024,Wortel,0.0
+Krangkeng,2024,Wortel,0.0
+Karangampel,2024,Wortel,0.0
+Kedokan Bunder,2024,Wortel,0.0
+Juntinyuat,2024,Wortel,0.0
+Sliyeg,2024,Wortel,0.0
+Jatibarang,2024,Wortel,0.0
+Balongan,2024,Wortel,0.0
+Indramayu,2024,Wortel,0.0
+Sindang,2024,Wortel,0.0
+Cantigi,2024,Wortel,0.0
+Pasekan,2024,Wortel,0.0
+Lohbener,2024,Wortel,0.0
+Arahan,2024,Wortel,0.0
+Losarang,2024,Wortel,0.0
+Kandanghaur,2024,Wortel,0.0
+Bongas,2024,Wortel,0.0
+Anjatan,2024,Wortel,0.0
+Sukra,2024,Wortel,0.0
+Patrol,2024,Wortel,0.0
+Haurgeulis,2024,Cabai Besar/TW/Teropong,0.0
+Gantar,2024,Cabai Besar/TW/Teropong,24500.0
+Kroya,2024,Cabai Besar/TW/Teropong,6707.0
+Gabuswetan,2024,Cabai Besar/TW/Teropong,450.0
+Cikedung,2024,Cabai Besar/TW/Teropong,0.0
+Terisi,2024,Cabai Besar/TW/Teropong,200.0
+Lelea,2024,Cabai Besar/TW/Teropong,0.0
+Bangodua,2024,Cabai Besar/TW/Teropong,1800.0
+Tukdana,2024,Cabai Besar/TW/Teropong,0.0
+Widasari,2024,Cabai Besar/TW/Teropong,1400.0
+Kertasemaya,2024,Cabai Besar/TW/Teropong,525.0
+Sukagumiwang,2024,Cabai Besar/TW/Teropong,518.0
+Krangkeng,2024,Cabai Besar/TW/Teropong,0.0
+Karangampel,2024,Cabai Besar/TW/Teropong,157.0
+Kedokan Bunder,2024,Cabai Besar/TW/Teropong,1100.0
+Juntinyuat,2024,Cabai Besar/TW/Teropong,50.0
+Sliyeg,2024,Cabai Besar/TW/Teropong,0.0
+Jatibarang,2024,Cabai Besar/TW/Teropong,0.0
+Balongan,2024,Cabai Besar/TW/Teropong,0.0
+Indramayu,2024,Cabai Besar/TW/Teropong,0.0
+Sindang,2024,Cabai Besar/TW/Teropong,0.0
+Cantigi,2024,Cabai Besar/TW/Teropong,0.0
+Pasekan,2024,Cabai Besar/TW/Teropong,100.0
+Lohbener,2024,Cabai Besar/TW/Teropong,0.0
+Arahan,2024,Cabai Besar/TW/Teropong,5000.0
+Losarang,2024,Cabai Besar/TW/Teropong,860.0
+Kandanghaur,2024,Cabai Besar/TW/Teropong,0.0
+Bongas,2024,Cabai Besar/TW/Teropong,100.0
+Anjatan,2024,Cabai Besar/TW/Teropong,300.0
+Sukra,2024,Cabai Besar/TW/Teropong,50.0
+Patrol,2024,Cabai Besar/TW/Teropong,700.0
+Haurgeulis,2024,Cabai Keriting,0.0
+Gantar,2024,Cabai Keriting,0.0
+Kroya,2024,Cabai Keriting,14.0
+Gabuswetan,2024,Cabai Keriting,100.0
+Cikedung,2024,Cabai Keriting,0.0
+Terisi,2024,Cabai Keriting,0.0
+Lelea,2024,Cabai Keriting,0.0
+Bangodua,2024,Cabai Keriting,900.0
+Tukdana,2024,Cabai Keriting,0.0
+Widasari,2024,Cabai Keriting,20.0
+Kertasemaya,2024,Cabai Keriting,0.0
+Sukagumiwang,2024,Cabai Keriting,28.0
+Krangkeng,2024,Cabai Keriting,0.0
+Karangampel,2024,Cabai Keriting,0.0
+Kedokan Bunder,2024,Cabai Keriting,0.0
+Juntinyuat,2024,Cabai Keriting,0.0
+Sliyeg,2024,Cabai Keriting,0.0
+Jatibarang,2024,Cabai Keriting,0.0
+Balongan,2024,Cabai Keriting,0.0
+Indramayu,2024,Cabai Keriting,0.0
+Sindang,2024,Cabai Keriting,0.0
+Cantigi,2024,Cabai Keriting,0.0
+Pasekan,2024,Cabai Keriting,100.0
+Lohbener,2024,Cabai Keriting,0.0
+Arahan,2024,Cabai Keriting,0.0
+Losarang,2024,Cabai Keriting,0.0
+Kandanghaur,2024,Cabai Keriting,250.0
+Bongas,2024,Cabai Keriting,0.0
+Anjatan,2024,Cabai Keriting,0.0
+Sukra,2024,Cabai Keriting,0.0
+Patrol,2024,Cabai Keriting,900.0
+Haurgeulis,2024,Jamur tiram,21400.0
+Gantar,2024,Jamur tiram,0.0
+Kroya,2024,Jamur tiram,0.0
+Gabuswetan,2024,Jamur tiram,0.0
+Cikedung,2024,Jamur tiram,0.0
+Terisi,2024,Jamur tiram,0.0
+Lelea,2024,Jamur tiram,0.0
+Bangodua,2024,Jamur tiram,0.0
+Tukdana,2024,Jamur tiram,0.0
+Widasari,2024,Jamur tiram,0.0
+Kertasemaya,2024,Jamur tiram,2.65
+Sukagumiwang,2024,Jamur tiram,13500.0
+Krangkeng,2024,Jamur tiram,0.0
+Karangampel,2024,Jamur tiram,0.0
+Kedokan Bunder,2024,Jamur tiram,0.0
+Juntinyuat,2024,Jamur tiram,0.0
+Sliyeg,2024,Jamur tiram,0.0
+Jatibarang,2024,Jamur tiram,13600.0
+Balongan,2024,Jamur tiram,0.0
+Indramayu,2024,Jamur tiram,0.0
+Sindang,2024,Jamur tiram,0.0
+Cantigi,2024,Jamur tiram,0.0
+Pasekan,2024,Jamur tiram,0.0
+Lohbener,2024,Jamur tiram,0.0
+Arahan,2024,Jamur tiram,0.0
+Losarang,2024,Jamur tiram,0.0
+Kandanghaur,2024,Jamur tiram,0.0
+Bongas,2024,Jamur tiram,100.0
+Anjatan,2024,Jamur tiram,3.48
+Sukra,2024,Jamur tiram,50000.0
+Patrol,2024,Jamur tiram,0.0
+Haurgeulis,2024,Jamur Merang,0.0
+Gantar,2024,Jamur Merang,0.0
+Kroya,2024,Jamur Merang,0.0
+Gabuswetan,2024,Jamur Merang,0.0
+Cikedung,2024,Jamur Merang,0.0
+Terisi,2024,Jamur Merang,0.0
+Lelea,2024,Jamur Merang,0.0
+Bangodua,2024,Jamur Merang,0.0
+Tukdana,2024,Jamur Merang,0.0
+Widasari,2024,Jamur Merang,0.0
+Kertasemaya,2024,Jamur Merang,3.9
+Sukagumiwang,2024,Jamur Merang,0.0
+Krangkeng,2024,Jamur Merang,0.0
+Karangampel,2024,Jamur Merang,0.0
+Kedokan Bunder,2024,Jamur Merang,0.0
+Juntinyuat,2024,Jamur Merang,0.0
+Sliyeg,2024,Jamur Merang,0.0
+Jatibarang,2024,Jamur Merang,0.0
+Balongan,2024,Jamur Merang,0.0
+Indramayu,2024,Jamur Merang,0.0
+Sindang,2024,Jamur Merang,0.0
+Cantigi,2024,Jamur Merang,0.0
+Pasekan,2024,Jamur Merang,0.0
+Lohbener,2024,Jamur Merang,0.0
+Arahan,2024,Jamur Merang,0.0
+Losarang,2024,Jamur Merang,0.0
+Kandanghaur,2024,Jamur Merang,0.0
+Bongas,2024,Jamur Merang,0.0
+Anjatan,2024,Jamur Merang,0.0
+Sukra,2024,Jamur Merang,0.0
+Patrol,2024,Jamur Merang,0.0
+Haurgeulis,2024,Jamur Lainnya,0.0
+Gantar,2024,Jamur Lainnya,0.0
+Kroya,2024,Jamur Lainnya,0.0
+Gabuswetan,2024,Jamur Lainnya,0.0
+Cikedung,2024,Jamur Lainnya,0.0
+Terisi,2024,Jamur Lainnya,0.0
+Lelea,2024,Jamur Lainnya,0.0
+Bangodua,2024,Jamur Lainnya,0.0
+Tukdana,2024,Jamur Lainnya,0.0
+Widasari,2024,Jamur Lainnya,0.0
+Kertasemaya,2024,Jamur Lainnya,0.0
+Sukagumiwang,2024,Jamur Lainnya,0.0
+Krangkeng,2024,Jamur Lainnya,0.0
+Karangampel,2024,Jamur Lainnya,0.0
+Kedokan Bunder,2024,Jamur Lainnya,0.0
+Juntinyuat,2024,Jamur Lainnya,0.0
+Sliyeg,2024,Jamur Lainnya,0.0
+Jatibarang,2024,Jamur Lainnya,0.0
+Balongan,2024,Jamur Lainnya,0.0
+Indramayu,2024,Jamur Lainnya,0.0
+Sindang,2024,Jamur Lainnya,0.0
+Cantigi,2024,Jamur Lainnya,0.0
+Pasekan,2024,Jamur Lainnya,0.0
+Lohbener,2024,Jamur Lainnya,0.0
+Arahan,2024,Jamur Lainnya,0.0
+Losarang,2024,Jamur Lainnya,0.0
+Kandanghaur,2024,Jamur Lainnya,0.0
+Bongas,2024,Jamur Lainnya,0.0
+Anjatan,2024,Jamur Lainnya,0.0
+Sukra,2024,Jamur Lainnya,0.0
+Patrol,2024,Jamur Lainnya,0.0
+Haurgeulis,2025,Bawang Daun,0.0
+Gantar,2025,Bawang Daun,0.0
+Kroya,2025,Bawang Daun,0.0
+Gabuswetan,2025,Bawang Daun,0.0
+Cikedung,2025,Bawang Daun,0.0
+Terisi,2025,Bawang Daun,0.0
+Lelea,2025,Bawang Daun,0.0
+Bangodua,2025,Bawang Daun,0.0
+Tukdana,2025,Bawang Daun,0.0
+Widasari,2025,Bawang Daun,800.0
+Kertasemaya,2025,Bawang Daun,1200.0
+Sukagumiwang,2025,Bawang Daun,183.0
+Krangkeng,2025,Bawang Daun,0.0
+Karangampel,2025,Bawang Daun,0.0
+Kedokan Bunder,2025,Bawang Daun,0.0
+Juntinyuat,2025,Bawang Daun,0.0
+Sliyeg,2025,Bawang Daun,0.0
+Jatibarang,2025,Bawang Daun,0.0
+Balongan,2025,Bawang Daun,0.0
+Indramayu,2025,Bawang Daun,0.0
+Sindang,2025,Bawang Daun,0.0
+Cantigi,2025,Bawang Daun,0.0
+Pasekan,2025,Bawang Daun,0.0
+Lohbener,2025,Bawang Daun,0.0
+Arahan,2025,Bawang Daun,0.0
+Losarang,2025,Bawang Daun,0.0
+Kandanghaur,2025,Bawang Daun,0.0
+Bongas,2025,Bawang Daun,0.0
+Anjatan,2025,Bawang Daun,0.0
+Sukra,2025,Bawang Daun,0.0
+Patrol,2025,Bawang Daun,0.0
+Haurgeulis,2025,Bawang Merah,0.0
+Gantar,2025,Bawang Merah,0.0
+Kroya,2025,Bawang Merah,200.0
+Gabuswetan,2025,Bawang Merah,1800.0
+Cikedung,2025,Bawang Merah,0.0
+Terisi,2025,Bawang Merah,0.0
+Lelea,2025,Bawang Merah,28.0
+Bangodua,2025,Bawang Merah,1200.0
+Tukdana,2025,Bawang Merah,0.0
+Widasari,2025,Bawang Merah,400.0
+Kertasemaya,2025,Bawang Merah,0.0
+Sukagumiwang,2025,Bawang Merah,0.0
+Krangkeng,2025,Bawang Merah,6600.0
+Karangampel,2025,Bawang Merah,560.0
+Kedokan Bunder,2025,Bawang Merah,0.0
+Juntinyuat,2025,Bawang Merah,800.0
+Sliyeg,2025,Bawang Merah,100.0
+Jatibarang,2025,Bawang Merah,0.0
+Balongan,2025,Bawang Merah,57.0
+Indramayu,2025,Bawang Merah,0.0
+Sindang,2025,Bawang Merah,0.0
+Cantigi,2025,Bawang Merah,0.0
+Pasekan,2025,Bawang Merah,0.0
+Lohbener,2025,Bawang Merah,0.0
+Arahan,2025,Bawang Merah,0.0
+Losarang,2025,Bawang Merah,530.0
+Kandanghaur,2025,Bawang Merah,150.0
+Bongas,2025,Bawang Merah,1050.0
+Anjatan,2025,Bawang Merah,3200.0
+Sukra,2025,Bawang Merah,230.0
+Patrol,2025,Bawang Merah,34400.0
+Haurgeulis,2025,Bawang Putih,0.0
+Gantar,2025,Bawang Putih,0.0
+Kroya,2025,Bawang Putih,0.0
+Gabuswetan,2025,Bawang Putih,0.0
+Cikedung,2025,Bawang Putih,0.0
+Terisi,2025,Bawang Putih,0.0
+Lelea,2025,Bawang Putih,0.0
+Bangodua,2025,Bawang Putih,0.0
+Tukdana,2025,Bawang Putih,0.0
+Widasari,2025,Bawang Putih,0.0
+Kertasemaya,2025,Bawang Putih,0.0
+Sukagumiwang,2025,Bawang Putih,0.0
+Krangkeng,2025,Bawang Putih,0.0
+Karangampel,2025,Bawang Putih,0.0
+Kedokan Bunder,2025,Bawang Putih,0.0
+Juntinyuat,2025,Bawang Putih,0.0
+Sliyeg,2025,Bawang Putih,0.0
+Jatibarang,2025,Bawang Putih,0.0
+Balongan,2025,Bawang Putih,0.0
+Indramayu,2025,Bawang Putih,0.0
+Sindang,2025,Bawang Putih,0.0
+Cantigi,2025,Bawang Putih,0.0
+Pasekan,2025,Bawang Putih,0.0
+Lohbener,2025,Bawang Putih,0.0
+Arahan,2025,Bawang Putih,0.0
+Losarang,2025,Bawang Putih,0.0
+Kandanghaur,2025,Bawang Putih,0.0
+Bongas,2025,Bawang Putih,0.0
+Anjatan,2025,Bawang Putih,0.0
+Sukra,2025,Bawang Putih,0.0
+Patrol,2025,Bawang Putih,0.0
+Haurgeulis,2025,Bayam,0.0
+Gantar,2025,Bayam,0.0
+Kroya,2025,Bayam,0.0
+Gabuswetan,2025,Bayam,0.0
+Cikedung,2025,Bayam,0.0
+Terisi,2025,Bayam,0.0
+Lelea,2025,Bayam,0.0
+Bangodua,2025,Bayam,1000.0
+Tukdana,2025,Bayam,0.0
+Widasari,2025,Bayam,0.0
+Kertasemaya,2025,Bayam,0.0
+Sukagumiwang,2025,Bayam,0.0
+Krangkeng,2025,Bayam,0.0
+Karangampel,2025,Bayam,0.0
+Kedokan Bunder,2025,Bayam,0.0
+Juntinyuat,2025,Bayam,0.0
+Sliyeg,2025,Bayam,1100.0
+Jatibarang,2025,Bayam,0.0
+Balongan,2025,Bayam,0.0
+Indramayu,2025,Bayam,0.0
+Sindang,2025,Bayam,0.0
+Cantigi,2025,Bayam,0.0
+Pasekan,2025,Bayam,0.0
+Lohbener,2025,Bayam,0.0
+Arahan,2025,Bayam,0.0
+Losarang,2025,Bayam,0.0
+Kandanghaur,2025,Bayam,0.0
+Bongas,2025,Bayam,0.0
+Anjatan,2025,Bayam,0.0
+Sukra,2025,Bayam,0.0
+Patrol,2025,Bayam,0.0
+Haurgeulis,2025,Buncis,0.0
+Gantar,2025,Buncis,0.0
+Kroya,2025,Buncis,0.0
+Gabuswetan,2025,Buncis,0.0
+Cikedung,2025,Buncis,0.0
+Terisi,2025,Buncis,0.0
+Lelea,2025,Buncis,0.0
+Bangodua,2025,Buncis,0.0
+Tukdana,2025,Buncis,0.0
+Widasari,2025,Buncis,0.0
+Kertasemaya,2025,Buncis,0.0
+Sukagumiwang,2025,Buncis,0.0
+Krangkeng,2025,Buncis,0.0
+Karangampel,2025,Buncis,0.0
+Kedokan Bunder,2025,Buncis,0.0
+Juntinyuat,2025,Buncis,0.0
+Sliyeg,2025,Buncis,0.0
+Jatibarang,2025,Buncis,0.0
+Balongan,2025,Buncis,0.0
+Indramayu,2025,Buncis,0.0
+Sindang,2025,Buncis,0.0
+Cantigi,2025,Buncis,0.0
+Pasekan,2025,Buncis,0.0
+Lohbener,2025,Buncis,0.0
+Arahan,2025,Buncis,0.0
+Losarang,2025,Buncis,0.0
+Kandanghaur,2025,Buncis,0.0
+Bongas,2025,Buncis,0.0
+Anjatan,2025,Buncis,0.0
+Sukra,2025,Buncis,0.0
+Patrol,2025,Buncis,0.0
+Haurgeulis,2025,Cabai Rawit,178.0
+Gantar,2025,Cabai Rawit,0.0
+Kroya,2025,Cabai Rawit,0.0
+Gabuswetan,2025,Cabai Rawit,280.0
+Cikedung,2025,Cabai Rawit,200.0
+Terisi,2025,Cabai Rawit,0.0
+Lelea,2025,Cabai Rawit,0.0
+Bangodua,2025,Cabai Rawit,0.0
+Tukdana,2025,Cabai Rawit,75.0
+Widasari,2025,Cabai Rawit,150.0
+Kertasemaya,2025,Cabai Rawit,1300.0
+Sukagumiwang,2025,Cabai Rawit,928.0
+Krangkeng,2025,Cabai Rawit,733.0
+Karangampel,2025,Cabai Rawit,261.0
+Kedokan Bunder,2025,Cabai Rawit,2400.0
+Juntinyuat,2025,Cabai Rawit,120.0
+Sliyeg,2025,Cabai Rawit,2000.0
+Jatibarang,2025,Cabai Rawit,14.0
+Balongan,2025,Cabai Rawit,0.0
+Indramayu,2025,Cabai Rawit,70.0
+Sindang,2025,Cabai Rawit,0.0
+Cantigi,2025,Cabai Rawit,4.0
+Pasekan,2025,Cabai Rawit,200.0
+Lohbener,2025,Cabai Rawit,41.0
+Arahan,2025,Cabai Rawit,3480.0
+Losarang,2025,Cabai Rawit,840.0
+Kandanghaur,2025,Cabai Rawit,230.0
+Bongas,2025,Cabai Rawit,100.0
+Anjatan,2025,Cabai Rawit,200.0
+Sukra,2025,Cabai Rawit,0.0
+Patrol,2025,Cabai Rawit,4000.0
+Haurgeulis,2025,Kacang Panjang,133.0
+Gantar,2025,Kacang Panjang,500.0
+Kroya,2025,Kacang Panjang,6570.0
+Gabuswetan,2025,Kacang Panjang,460.0
+Cikedung,2025,Kacang Panjang,700.0
+Terisi,2025,Kacang Panjang,1000.0
+Lelea,2025,Kacang Panjang,0.0
+Bangodua,2025,Kacang Panjang,1200.0
+Tukdana,2025,Kacang Panjang,1700.0
+Widasari,2025,Kacang Panjang,250.0
+Kertasemaya,2025,Kacang Panjang,350.0
+Sukagumiwang,2025,Kacang Panjang,1392.0
+Krangkeng,2025,Kacang Panjang,1478.0
+Karangampel,2025,Kacang Panjang,56.0
+Kedokan Bunder,2025,Kacang Panjang,1300.0
+Juntinyuat,2025,Kacang Panjang,700.0
+Sliyeg,2025,Kacang Panjang,2500.0
+Jatibarang,2025,Kacang Panjang,56.0
+Balongan,2025,Kacang Panjang,77.0
+Indramayu,2025,Kacang Panjang,0.0
+Sindang,2025,Kacang Panjang,0.0
+Cantigi,2025,Kacang Panjang,0.0
+Pasekan,2025,Kacang Panjang,0.0
+Lohbener,2025,Kacang Panjang,0.0
+Arahan,2025,Kacang Panjang,0.0
+Losarang,2025,Kacang Panjang,50.0
+Kandanghaur,2025,Kacang Panjang,100.0
+Bongas,2025,Kacang Panjang,250.0
+Anjatan,2025,Kacang Panjang,3300.0
+Sukra,2025,Kacang Panjang,30.0
+Patrol,2025,Kacang Panjang,2600.0
+Haurgeulis,2025,Kangkung,124.0
+Gantar,2025,Kangkung,250.0
+Kroya,2025,Kangkung,0.0
+Gabuswetan,2025,Kangkung,50.0
+Cikedung,2025,Kangkung,0.0
+Terisi,2025,Kangkung,2200.0
+Lelea,2025,Kangkung,0.0
+Bangodua,2025,Kangkung,5200.0
+Tukdana,2025,Kangkung,250.0
+Widasari,2025,Kangkung,400.0
+Kertasemaya,2025,Kangkung,1200.0
+Sukagumiwang,2025,Kangkung,1364.0
+Krangkeng,2025,Kangkung,71.0
+Karangampel,2025,Kangkung,360.0
+Kedokan Bunder,2025,Kangkung,3600.0
+Juntinyuat,2025,Kangkung,50.0
+Sliyeg,2025,Kangkung,0.0
+Jatibarang,2025,Kangkung,2200.0
+Balongan,2025,Kangkung,0.0
+Indramayu,2025,Kangkung,0.0
+Sindang,2025,Kangkung,0.0
+Cantigi,2025,Kangkung,0.0
+Pasekan,2025,Kangkung,0.0
+Lohbener,2025,Kangkung,53.0
+Arahan,2025,Kangkung,0.0
+Losarang,2025,Kangkung,110.0
+Kandanghaur,2025,Kangkung,150.0
+Bongas,2025,Kangkung,100.0
+Anjatan,2025,Kangkung,0.0
+Sukra,2025,Kangkung,0.0
+Patrol,2025,Kangkung,2200.0
+Haurgeulis,2025,Kembang Kol,0.0
+Gantar,2025,Kembang Kol,0.0
+Kroya,2025,Kembang Kol,0.0
+Gabuswetan,2025,Kembang Kol,0.0
+Cikedung,2025,Kembang Kol,0.0
+Terisi,2025,Kembang Kol,0.0
+Lelea,2025,Kembang Kol,0.0
+Bangodua,2025,Kembang Kol,0.0
+Tukdana,2025,Kembang Kol,0.0
+Widasari,2025,Kembang Kol,80.0
+Kertasemaya,2025,Kembang Kol,0.0
+Sukagumiwang,2025,Kembang Kol,0.0
+Krangkeng,2025,Kembang Kol,0.0
+Karangampel,2025,Kembang Kol,84.0
+Kedokan Bunder,2025,Kembang Kol,400.0
+Juntinyuat,2025,Kembang Kol,600.0
+Sliyeg,2025,Kembang Kol,0.0
+Jatibarang,2025,Kembang Kol,7.0
+Balongan,2025,Kembang Kol,39.0
+Indramayu,2025,Kembang Kol,0.0
+Sindang,2025,Kembang Kol,0.0
+Cantigi,2025,Kembang Kol,0.0
+Pasekan,2025,Kembang Kol,0.0
+Lohbener,2025,Kembang Kol,0.0
+Arahan,2025,Kembang Kol,40.0
+Losarang,2025,Kembang Kol,10.0
+Kandanghaur,2025,Kembang Kol,50.0
+Bongas,2025,Kembang Kol,0.0
+Anjatan,2025,Kembang Kol,300.0
+Sukra,2025,Kembang Kol,0.0
+Patrol,2025,Kembang Kol,4000.0
+Haurgeulis,2025,Kentang,0.0
+Gantar,2025,Kentang,0.0
+Kroya,2025,Kentang,0.0
+Gabuswetan,2025,Kentang,0.0
+Cikedung,2025,Kentang,0.0
+Terisi,2025,Kentang,0.0
+Lelea,2025,Kentang,0.0
+Bangodua,2025,Kentang,0.0
+Tukdana,2025,Kentang,0.0
+Widasari,2025,Kentang,0.0
+Kertasemaya,2025,Kentang,0.0
+Sukagumiwang,2025,Kentang,0.0
+Krangkeng,2025,Kentang,0.0
+Karangampel,2025,Kentang,0.0
+Kedokan Bunder,2025,Kentang,0.0
+Juntinyuat,2025,Kentang,0.0
+Sliyeg,2025,Kentang,0.0
+Jatibarang,2025,Kentang,0.0
+Balongan,2025,Kentang,0.0
+Indramayu,2025,Kentang,0.0
+Sindang,2025,Kentang,0.0
+Cantigi,2025,Kentang,0.0
+Pasekan,2025,Kentang,0.0
+Lohbener,2025,Kentang,0.0
+Arahan,2025,Kentang,0.0
+Losarang,2025,Kentang,0.0
+Kandanghaur,2025,Kentang,0.0
+Bongas,2025,Kentang,0.0
+Anjatan,2025,Kentang,0.0
+Sukra,2025,Kentang,0.0
+Patrol,2025,Kentang,0.0
+Haurgeulis,2025,Ketimun,305.0
+Gantar,2025,Ketimun,700.0
+Kroya,2025,Ketimun,600.0
+Gabuswetan,2025,Ketimun,500.0
+Cikedung,2025,Ketimun,700.0
+Terisi,2025,Ketimun,500.0
+Lelea,2025,Ketimun,0.0
+Bangodua,2025,Ketimun,900.0
+Tukdana,2025,Ketimun,3300.0
+Widasari,2025,Ketimun,10.0
+Kertasemaya,2025,Ketimun,200.0
+Sukagumiwang,2025,Ketimun,3900.0
+Krangkeng,2025,Ketimun,1134.0
+Karangampel,2025,Ketimun,28.0
+Kedokan Bunder,2025,Ketimun,300.0
+Juntinyuat,2025,Ketimun,540.0
+Sliyeg,2025,Ketimun,2500.0
+Jatibarang,2025,Ketimun,14.0
+Balongan,2025,Ketimun,28.0
+Indramayu,2025,Ketimun,0.0
+Sindang,2025,Ketimun,0.0
+Cantigi,2025,Ketimun,0.0
+Pasekan,2025,Ketimun,0.0
+Lohbener,2025,Ketimun,0.0
+Arahan,2025,Ketimun,0.0
+Losarang,2025,Ketimun,40.0
+Kandanghaur,2025,Ketimun,50.0
+Bongas,2025,Ketimun,0.0
+Anjatan,2025,Ketimun,4200.0
+Sukra,2025,Ketimun,0.0
+Patrol,2025,Ketimun,3100.0
+Haurgeulis,2025,Kubis,0.0
+Gantar,2025,Kubis,0.0
+Kroya,2025,Kubis,0.0
+Gabuswetan,2025,Kubis,0.0
+Cikedung,2025,Kubis,0.0
+Terisi,2025,Kubis,0.0
+Lelea,2025,Kubis,0.0
+Bangodua,2025,Kubis,0.0
+Tukdana,2025,Kubis,0.0
+Widasari,2025,Kubis,0.0
+Kertasemaya,2025,Kubis,0.0
+Sukagumiwang,2025,Kubis,0.0
+Krangkeng,2025,Kubis,0.0
+Karangampel,2025,Kubis,0.0
+Kedokan Bunder,2025,Kubis,0.0
+Juntinyuat,2025,Kubis,0.0
+Sliyeg,2025,Kubis,0.0
+Jatibarang,2025,Kubis,0.0
+Balongan,2025,Kubis,0.0
+Indramayu,2025,Kubis,0.0
+Sindang,2025,Kubis,0.0
+Cantigi,2025,Kubis,0.0
+Pasekan,2025,Kubis,0.0
+Lohbener,2025,Kubis,0.0
+Arahan,2025,Kubis,80.0
+Losarang,2025,Kubis,0.0
+Kandanghaur,2025,Kubis,0.0
+Bongas,2025,Kubis,0.0
+Anjatan,2025,Kubis,0.0
+Sukra,2025,Kubis,0.0
+Patrol,2025,Kubis,0.0
+Haurgeulis,2025,Labu Siam,0.0
+Gantar,2025,Labu Siam,0.0
+Kroya,2025,Labu Siam,0.0
+Gabuswetan,2025,Labu Siam,0.0
+Cikedung,2025,Labu Siam,0.0
+Terisi,2025,Labu Siam,0.0
+Lelea,2025,Labu Siam,0.0
+Bangodua,2025,Labu Siam,0.0
+Tukdana,2025,Labu Siam,0.0
+Widasari,2025,Labu Siam,0.0
+Kertasemaya,2025,Labu Siam,0.0
+Sukagumiwang,2025,Labu Siam,0.0
+Krangkeng,2025,Labu Siam,0.0
+Karangampel,2025,Labu Siam,10.0
+Kedokan Bunder,2025,Labu Siam,0.0
+Juntinyuat,2025,Labu Siam,280.0
+Sliyeg,2025,Labu Siam,0.0
+Jatibarang,2025,Labu Siam,0.0
+Balongan,2025,Labu Siam,0.0
+Indramayu,2025,Labu Siam,0.0
+Sindang,2025,Labu Siam,0.0
+Cantigi,2025,Labu Siam,0.0
+Pasekan,2025,Labu Siam,0.0
+Lohbener,2025,Labu Siam,0.0
+Arahan,2025,Labu Siam,0.0
+Losarang,2025,Labu Siam,60.0
+Kandanghaur,2025,Labu Siam,50.0
+Bongas,2025,Labu Siam,0.0
+Anjatan,2025,Labu Siam,0.0
+Sukra,2025,Labu Siam,0.0
+Patrol,2025,Labu Siam,0.0
+Haurgeulis,2025,Melon,0.0
+Gantar,2025,Melon,600.0
+Kroya,2025,Melon,0.0
+Gabuswetan,2025,Melon,0.0
+Cikedung,2025,Melon,0.0
+Terisi,2025,Melon,300.0
+Lelea,2025,Melon,0.0
+Bangodua,2025,Melon,200.0
+Tukdana,2025,Melon,0.0
+Widasari,2025,Melon,0.0
+Kertasemaya,2025,Melon,0.0
+Sukagumiwang,2025,Melon,0.0
+Krangkeng,2025,Melon,0.0
+Karangampel,2025,Melon,14.0
+Kedokan Bunder,2025,Melon,0.0
+Juntinyuat,2025,Melon,10.0
+Sliyeg,2025,Melon,0.0
+Jatibarang,2025,Melon,71.0
+Balongan,2025,Melon,529.0
+Indramayu,2025,Melon,25.0
+Sindang,2025,Melon,0.0
+Cantigi,2025,Melon,0.0
+Pasekan,2025,Melon,0.0
+Lohbener,2025,Melon,0.0
+Arahan,2025,Melon,0.0
+Losarang,2025,Melon,0.0
+Kandanghaur,2025,Melon,0.0
+Bongas,2025,Melon,0.0
+Anjatan,2025,Melon,0.0
+Sukra,2025,Melon,0.0
+Patrol,2025,Melon,0.0
+Haurgeulis,2025,Paprika,0.0
+Gantar,2025,Paprika,0.0
+Kroya,2025,Paprika,0.0
+Gabuswetan,2025,Paprika,0.0
+Cikedung,2025,Paprika,0.0
+Terisi,2025,Paprika,0.0
+Lelea,2025,Paprika,0.0
+Bangodua,2025,Paprika,0.0
+Tukdana,2025,Paprika,0.0
+Widasari,2025,Paprika,0.0
+Kertasemaya,2025,Paprika,0.0
+Sukagumiwang,2025,Paprika,0.0
+Krangkeng,2025,Paprika,0.0
+Karangampel,2025,Paprika,0.0
+Kedokan Bunder,2025,Paprika,0.0
+Juntinyuat,2025,Paprika,0.0
+Sliyeg,2025,Paprika,0.0
+Jatibarang,2025,Paprika,0.0
+Balongan,2025,Paprika,0.0
+Indramayu,2025,Paprika,0.0
+Sindang,2025,Paprika,0.0
+Cantigi,2025,Paprika,0.0
+Pasekan,2025,Paprika,0.0
+Lohbener,2025,Paprika,0.0
+Arahan,2025,Paprika,0.0
+Losarang,2025,Paprika,120.0
+Kandanghaur,2025,Paprika,0.0
+Bongas,2025,Paprika,0.0
+Anjatan,2025,Paprika,0.0
+Sukra,2025,Paprika,0.0
+Patrol,2025,Paprika,0.0
+Haurgeulis,2025,Petsai/Sawi,306.0
+Gantar,2025,Petsai/Sawi,0.0
+Kroya,2025,Petsai/Sawi,0.0
+Gabuswetan,2025,Petsai/Sawi,910.0
+Cikedung,2025,Petsai/Sawi,0.0
+Terisi,2025,Petsai/Sawi,0.0
+Lelea,2025,Petsai/Sawi,7.0
+Bangodua,2025,Petsai/Sawi,1200.0
+Tukdana,2025,Petsai/Sawi,0.0
+Widasari,2025,Petsai/Sawi,300.0
+Kertasemaya,2025,Petsai/Sawi,1200.0
+Sukagumiwang,2025,Petsai/Sawi,133.0
+Krangkeng,2025,Petsai/Sawi,0.0
+Karangampel,2025,Petsai/Sawi,126.0
+Kedokan Bunder,2025,Petsai/Sawi,3500.0
+Juntinyuat,2025,Petsai/Sawi,260.0
+Sliyeg,2025,Petsai/Sawi,0.0
+Jatibarang,2025,Petsai/Sawi,100.0
+Balongan,2025,Petsai/Sawi,0.0
+Indramayu,2025,Petsai/Sawi,0.0
+Sindang,2025,Petsai/Sawi,0.0
+Cantigi,2025,Petsai/Sawi,0.0
+Pasekan,2025,Petsai/Sawi,0.0
+Lohbener,2025,Petsai/Sawi,0.0
+Arahan,2025,Petsai/Sawi,0.0
+Losarang,2025,Petsai/Sawi,0.0
+Kandanghaur,2025,Petsai/Sawi,50.0
+Bongas,2025,Petsai/Sawi,0.0
+Anjatan,2025,Petsai/Sawi,200.0
+Sukra,2025,Petsai/Sawi,40.0
+Patrol,2025,Petsai/Sawi,2400.0
+Haurgeulis,2025,Semangka,0.0
+Gantar,2025,Semangka,1900.0
+Kroya,2025,Semangka,0.0
+Gabuswetan,2025,Semangka,0.0
+Cikedung,2025,Semangka,0.0
+Terisi,2025,Semangka,1400.0
+Lelea,2025,Semangka,0.0
+Bangodua,2025,Semangka,0.0
+Tukdana,2025,Semangka,0.0
+Widasari,2025,Semangka,0.0
+Kertasemaya,2025,Semangka,0.0
+Sukagumiwang,2025,Semangka,0.0
+Krangkeng,2025,Semangka,0.0
+Karangampel,2025,Semangka,14.0
+Kedokan Bunder,2025,Semangka,0.0
+Juntinyuat,2025,Semangka,0.0
+Sliyeg,2025,Semangka,0.0
+Jatibarang,2025,Semangka,0.0
+Balongan,2025,Semangka,0.0
+Indramayu,2025,Semangka,25.0
+Sindang,2025,Semangka,0.0
+Cantigi,2025,Semangka,0.0
+Pasekan,2025,Semangka,2200.0
+Lohbener,2025,Semangka,0.0
+Arahan,2025,Semangka,0.0
+Losarang,2025,Semangka,100.0
+Kandanghaur,2025,Semangka,100.0
+Bongas,2025,Semangka,0.0
+Anjatan,2025,Semangka,0.0
+Sukra,2025,Semangka,0.0
+Patrol,2025,Semangka,0.0
+Haurgeulis,2025,Stroberi,0.0
+Gantar,2025,Stroberi,0.0
+Kroya,2025,Stroberi,0.0
+Gabuswetan,2025,Stroberi,0.0
+Cikedung,2025,Stroberi,0.0
+Terisi,2025,Stroberi,0.0
+Lelea,2025,Stroberi,0.0
+Bangodua,2025,Stroberi,0.0
+Tukdana,2025,Stroberi,0.0
+Widasari,2025,Stroberi,0.0
+Kertasemaya,2025,Stroberi,0.0
+Sukagumiwang,2025,Stroberi,0.0
+Krangkeng,2025,Stroberi,0.0
+Karangampel,2025,Stroberi,0.0
+Kedokan Bunder,2025,Stroberi,0.0
+Juntinyuat,2025,Stroberi,0.0
+Sliyeg,2025,Stroberi,0.0
+Jatibarang,2025,Stroberi,0.0
+Balongan,2025,Stroberi,0.0
+Indramayu,2025,Stroberi,0.0
+Sindang,2025,Stroberi,0.0
+Cantigi,2025,Stroberi,0.0
+Pasekan,2025,Stroberi,0.0
+Lohbener,2025,Stroberi,0.0
+Arahan,2025,Stroberi,0.0
+Losarang,2025,Stroberi,0.0
+Kandanghaur,2025,Stroberi,0.0
+Bongas,2025,Stroberi,0.0
+Anjatan,2025,Stroberi,0.0
+Sukra,2025,Stroberi,0.0
+Patrol,2025,Stroberi,0.0
+Haurgeulis,2025,Terung,120.0
+Gantar,2025,Terung,400.0
+Kroya,2025,Terung,800.0
+Gabuswetan,2025,Terung,400.0
+Cikedung,2025,Terung,500.0
+Terisi,2025,Terung,4300.0
+Lelea,2025,Terung,0.0
+Bangodua,2025,Terung,100.0
+Tukdana,2025,Terung,0.0
+Widasari,2025,Terung,10.0
+Kertasemaya,2025,Terung,800.0
+Sukagumiwang,2025,Terung,714.0
+Krangkeng,2025,Terung,1220.0
+Karangampel,2025,Terung,156.0
+Kedokan Bunder,2025,Terung,600.0
+Juntinyuat,2025,Terung,610.0
+Sliyeg,2025,Terung,2600.0
+Jatibarang,2025,Terung,14.0
+Balongan,2025,Terung,0.0
+Indramayu,2025,Terung,0.0
+Sindang,2025,Terung,0.0
+Cantigi,2025,Terung,0.0
+Pasekan,2025,Terung,0.0
+Lohbener,2025,Terung,0.0
+Arahan,2025,Terung,2200.0
+Losarang,2025,Terung,130.0
+Kandanghaur,2025,Terung,150.0
+Bongas,2025,Terung,100.0
+Anjatan,2025,Terung,2900.0
+Sukra,2025,Terung,20.0
+Patrol,2025,Terung,3100.0
+Haurgeulis,2025,Tomat,0.0
+Gantar,2025,Tomat,450.0
+Kroya,2025,Tomat,50.0
+Gabuswetan,2025,Tomat,700.0
+Cikedung,2025,Tomat,0.0
+Terisi,2025,Tomat,700.0
+Lelea,2025,Tomat,0.0
+Bangodua,2025,Tomat,400.0
+Tukdana,2025,Tomat,0.0
+Widasari,2025,Tomat,100.0
+Kertasemaya,2025,Tomat,600.0
+Sukagumiwang,2025,Tomat,0.0
+Krangkeng,2025,Tomat,71.0
+Karangampel,2025,Tomat,28.0
+Kedokan Bunder,2025,Tomat,300.0
+Juntinyuat,2025,Tomat,650.0
+Sliyeg,2025,Tomat,0.0
+Jatibarang,2025,Tomat,0.0
+Balongan,2025,Tomat,0.0
+Indramayu,2025,Tomat,0.0
+Sindang,2025,Tomat,0.0
+Cantigi,2025,Tomat,0.0
+Pasekan,2025,Tomat,0.0
+Lohbener,2025,Tomat,16.0
+Arahan,2025,Tomat,250.0
+Losarang,2025,Tomat,620.0
+Kandanghaur,2025,Tomat,150.0
+Bongas,2025,Tomat,150.0
+Anjatan,2025,Tomat,300.0
+Sukra,2025,Tomat,30.0
+Patrol,2025,Tomat,4500.0
+Haurgeulis,2025,Wortel,0.0
+Gantar,2025,Wortel,0.0
+Kroya,2025,Wortel,0.0
+Gabuswetan,2025,Wortel,0.0
+Cikedung,2025,Wortel,0.0
+Terisi,2025,Wortel,0.0
+Lelea,2025,Wortel,0.0
+Bangodua,2025,Wortel,0.0
+Tukdana,2025,Wortel,0.0
+Widasari,2025,Wortel,0.0
+Kertasemaya,2025,Wortel,0.0
+Sukagumiwang,2025,Wortel,0.0
+Krangkeng,2025,Wortel,0.0
+Karangampel,2025,Wortel,0.0
+Kedokan Bunder,2025,Wortel,0.0
+Juntinyuat,2025,Wortel,0.0
+Sliyeg,2025,Wortel,0.0
+Jatibarang,2025,Wortel,0.0
+Balongan,2025,Wortel,0.0
+Indramayu,2025,Wortel,0.0
+Sindang,2025,Wortel,0.0
+Cantigi,2025,Wortel,0.0
+Pasekan,2025,Wortel,0.0
+Lohbener,2025,Wortel,0.0
+Arahan,2025,Wortel,0.0
+Losarang,2025,Wortel,0.0
+Kandanghaur,2025,Wortel,0.0
+Bongas,2025,Wortel,0.0
+Anjatan,2025,Wortel,0.0
+Sukra,2025,Wortel,0.0
+Patrol,2025,Wortel,0.0
+Haurgeulis,2025,Cabai Besar/TW/Teropong,80.0
+Gantar,2025,Cabai Besar/TW/Teropong,21500.0
+Kroya,2025,Cabai Besar/TW/Teropong,11900.0
+Gabuswetan,2025,Cabai Besar/TW/Teropong,210.0
+Cikedung,2025,Cabai Besar/TW/Teropong,100.0
+Terisi,2025,Cabai Besar/TW/Teropong,17800.0
+Lelea,2025,Cabai Besar/TW/Teropong,34.0
+Bangodua,2025,Cabai Besar/TW/Teropong,930.0
+Tukdana,2025,Cabai Besar/TW/Teropong,137.0
+Widasari,2025,Cabai Besar/TW/Teropong,1000.0
+Kertasemaya,2025,Cabai Besar/TW/Teropong,600.0
+Sukagumiwang,2025,Cabai Besar/TW/Teropong,728.0
+Krangkeng,2025,Cabai Besar/TW/Teropong,0.0
+Karangampel,2025,Cabai Besar/TW/Teropong,325.0
+Kedokan Bunder,2025,Cabai Besar/TW/Teropong,500.0
+Juntinyuat,2025,Cabai Besar/TW/Teropong,0.0
+Sliyeg,2025,Cabai Besar/TW/Teropong,0.0
+Jatibarang,2025,Cabai Besar/TW/Teropong,0.0
+Balongan,2025,Cabai Besar/TW/Teropong,29.0
+Indramayu,2025,Cabai Besar/TW/Teropong,0.0
+Sindang,2025,Cabai Besar/TW/Teropong,0.0
+Cantigi,2025,Cabai Besar/TW/Teropong,0.0
+Pasekan,2025,Cabai Besar/TW/Teropong,200.0
+Lohbener,2025,Cabai Besar/TW/Teropong,0.0
+Arahan,2025,Cabai Besar/TW/Teropong,20.0
+Losarang,2025,Cabai Besar/TW/Teropong,780.0
+Kandanghaur,2025,Cabai Besar/TW/Teropong,120.0
+Bongas,2025,Cabai Besar/TW/Teropong,250.0
+Anjatan,2025,Cabai Besar/TW/Teropong,400.0
+Sukra,2025,Cabai Besar/TW/Teropong,20.0
+Patrol,2025,Cabai Besar/TW/Teropong,1500.0
+Haurgeulis,2025,Cabai Keriting,0.0
+Gantar,2025,Cabai Keriting,0.0
+Kroya,2025,Cabai Keriting,0.0
+Gabuswetan,2025,Cabai Keriting,400.0
+Cikedung,2025,Cabai Keriting,0.0
+Terisi,2025,Cabai Keriting,0.0
+Lelea,2025,Cabai Keriting,0.0
+Bangodua,2025,Cabai Keriting,200.0
+Tukdana,2025,Cabai Keriting,75.0
+Widasari,2025,Cabai Keriting,0.0
+Kertasemaya,2025,Cabai Keriting,0.0
+Sukagumiwang,2025,Cabai Keriting,0.0
+Krangkeng,2025,Cabai Keriting,0.0
+Karangampel,2025,Cabai Keriting,0.0
+Kedokan Bunder,2025,Cabai Keriting,0.0
+Juntinyuat,2025,Cabai Keriting,0.0
+Sliyeg,2025,Cabai Keriting,0.0
+Jatibarang,2025,Cabai Keriting,0.0
+Balongan,2025,Cabai Keriting,0.0
+Indramayu,2025,Cabai Keriting,0.0
+Sindang,2025,Cabai Keriting,0.0
+Cantigi,2025,Cabai Keriting,0.0
+Pasekan,2025,Cabai Keriting,0.0
+Lohbener,2025,Cabai Keriting,0.0
+Arahan,2025,Cabai Keriting,0.0
+Losarang,2025,Cabai Keriting,0.0
+Kandanghaur,2025,Cabai Keriting,120.0
+Bongas,2025,Cabai Keriting,0.0
+Anjatan,2025,Cabai Keriting,1150.0
+Sukra,2025,Cabai Keriting,0.0
+Patrol,2025,Cabai Keriting,2100.0
+Haurgeulis,2025,Jamur tiram,26200.0
+Gantar,2025,Jamur tiram,1.5
+Kroya,2025,Jamur tiram,0.0
+Gabuswetan,2025,Jamur tiram,0.0
+Cikedung,2025,Jamur tiram,0.0
+Terisi,2025,Jamur tiram,0.0
+Lelea,2025,Jamur tiram,0.0
+Bangodua,2025,Jamur tiram,0.0
+Tukdana,2025,Jamur tiram,0.0
+Widasari,2025,Jamur tiram,0.0
+Kertasemaya,2025,Jamur tiram,2.2
+Sukagumiwang,2025,Jamur tiram,41000.0
+Krangkeng,2025,Jamur tiram,0.0
+Karangampel,2025,Jamur tiram,0.0
+Kedokan Bunder,2025,Jamur tiram,0.0
+Juntinyuat,2025,Jamur tiram,0.0
+Sliyeg,2025,Jamur tiram,0.0
+Jatibarang,2025,Jamur tiram,23000.0
+Balongan,2025,Jamur tiram,0.0
+Indramayu,2025,Jamur tiram,0.0
+Sindang,2025,Jamur tiram,0.0
+Cantigi,2025,Jamur tiram,0.0
+Pasekan,2025,Jamur tiram,0.0
+Lohbener,2025,Jamur tiram,0.0
+Arahan,2025,Jamur tiram,0.0
+Losarang,2025,Jamur tiram,0.0
+Kandanghaur,2025,Jamur tiram,0.0
+Bongas,2025,Jamur tiram,0.0
+Anjatan,2025,Jamur tiram,7.237
+Sukra,2025,Jamur tiram,60000.0
+Patrol,2025,Jamur tiram,0.0
+Haurgeulis,2025,Jamur Merang,0.0
+Gantar,2025,Jamur Merang,0.0
+Kroya,2025,Jamur Merang,0.0
+Gabuswetan,2025,Jamur Merang,0.0
+Cikedung,2025,Jamur Merang,0.0
+Terisi,2025,Jamur Merang,0.0
+Lelea,2025,Jamur Merang,0.0
+Bangodua,2025,Jamur Merang,0.0
+Tukdana,2025,Jamur Merang,0.0
+Widasari,2025,Jamur Merang,0.0
+Kertasemaya,2025,Jamur Merang,3.25
+Sukagumiwang,2025,Jamur Merang,0.0
+Krangkeng,2025,Jamur Merang,0.0
+Karangampel,2025,Jamur Merang,40000.0
+Kedokan Bunder,2025,Jamur Merang,0.0
+Juntinyuat,2025,Jamur Merang,0.0
+Sliyeg,2025,Jamur Merang,0.0
+Jatibarang,2025,Jamur Merang,0.0
+Balongan,2025,Jamur Merang,0.0
+Indramayu,2025,Jamur Merang,0.0
+Sindang,2025,Jamur Merang,0.0
+Cantigi,2025,Jamur Merang,0.0
+Pasekan,2025,Jamur Merang,0.0
+Lohbener,2025,Jamur Merang,0.0
+Arahan,2025,Jamur Merang,0.0
+Losarang,2025,Jamur Merang,0.0
+Kandanghaur,2025,Jamur Merang,0.0
+Bongas,2025,Jamur Merang,0.0
+Anjatan,2025,Jamur Merang,0.0
+Sukra,2025,Jamur Merang,0.0
+Patrol,2025,Jamur Merang,0.0
+Haurgeulis,2025,Jamur Lainnya,0.0
+Gantar,2025,Jamur Lainnya,50000.0
+Kroya,2025,Jamur Lainnya,0.0
+Gabuswetan,2025,Jamur Lainnya,0.0
+Cikedung,2025,Jamur Lainnya,0.0
+Terisi,2025,Jamur Lainnya,0.0
+Lelea,2025,Jamur Lainnya,0.0
+Bangodua,2025,Jamur Lainnya,0.0
+Tukdana,2025,Jamur Lainnya,0.0
+Widasari,2025,Jamur Lainnya,0.0
+Kertasemaya,2025,Jamur Lainnya,0.0
+Sukagumiwang,2025,Jamur Lainnya,0.0
+Krangkeng,2025,Jamur Lainnya,0.0
+Karangampel,2025,Jamur Lainnya,0.0
+Kedokan Bunder,2025,Jamur Lainnya,0.0
+Juntinyuat,2025,Jamur Lainnya,0.0
+Sliyeg,2025,Jamur Lainnya,0.0
+Jatibarang,2025,Jamur Lainnya,0.0
+Balongan,2025,Jamur Lainnya,0.0
+Indramayu,2025,Jamur Lainnya,0.0
+Sindang,2025,Jamur Lainnya,0.0
+Cantigi,2025,Jamur Lainnya,0.0
+Pasekan,2025,Jamur Lainnya,0.0
+Lohbener,2025,Jamur Lainnya,0.0
+Arahan,2025,Jamur Lainnya,0.0
+Losarang,2025,Jamur Lainnya,0.0
+Kandanghaur,2025,Jamur Lainnya,0.0
+Bongas,2025,Jamur Lainnya,0.0
+Anjatan,2025,Jamur Lainnya,0.0
+Sukra,2025,Jamur Lainnya,0.0
+Patrol,2025,Jamur Lainnya,0.0
